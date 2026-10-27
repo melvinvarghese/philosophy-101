@@ -4,3 +4,9 @@ vendor/bundle/
 __pycache__/
 *.py[cod]
 .superpowers/
+node_modules/
+.env
+.env.*
+*.log
+*.zip
+.openai/
