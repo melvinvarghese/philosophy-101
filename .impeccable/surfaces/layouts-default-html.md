@@ -9,6 +9,9 @@ related_targets: ["_layouts/home.html","_layouts/volume.html","_layouts/article.
 
 Scope: every page of the Jekyll site. Mode: Read (the home page is the contents of a short book, not a landing page).
 Audience and job: curious beginners and students, phone and desktop equally; read one idea in a minute, then think about its question.
+Constraints: keep all chapter content, URLs and front matter; one distinct colour per volume (`_data/volumes.yml`); plain Jekyll on GitHub Pages. Avoid: academic stiffness, childish/gamified, the old flat-saturated-blocks look, busy decoration.
+Memorable moment: the question card, dealt in the volume's colour at the end of each chapter, is the biggest type on the page.
+
 ## Direction contract
 
 THESIS: Every chapter is a card you draw. The explanation is the card's face; the question is a second card, dealt in its volume's stock. Refuses the course/docs default (sidebar, white column, tinted callout).
