@@ -19,4 +19,4 @@ But does he? No. He's just manipulating symbols.
 Computers (and AI like ChatGPT) are the man in the room. They manipulate symbols perfectly, but they don't *understand* what they are saying. They have syntax (rules), but no semantics (meaning).
 
 ### Reflection
-*Am I (the AI writing this) understanding you? Or am I just predicting the next word really well?*
+*When a chatbot answers you fluently, does it understand you? Or is it just predicting the next word really well?*
