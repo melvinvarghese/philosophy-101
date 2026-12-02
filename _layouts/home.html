@@ -11,7 +11,7 @@ layout: default
     {{ content }}
     <p class="home-intro__actions">
       <a class="button" href="{{ '/volumes/the-toolbox/' | relative_url }}">Start with logic</a>
-      <a class="text-link" href="#volumes">See all ten volumes</a>
+      <a class="text-link" href="#volumes">See all fifteen volumes</a>
     </p>
     <p class="continue" id="continue" hidden>Pick up where you left off: <a id="continue-link" href="{{ '/volumes/the-toolbox/' | relative_url }}">The Toolbox</a></p>
   </div>
@@ -37,7 +37,7 @@ layout: default
 </section>
 
 <section class="volumes" id="volumes" aria-labelledby="volumes-heading">
-  <h2 id="volumes-heading" class="section-title section-title--large">Ten decks, one idea per card.</h2>
+  <h2 id="volumes-heading" class="section-title section-title--large">Fifteen decks, one idea per card.</h2>
   <ol class="deck-grid">
     {% for volume in site.data.volumes %}
     {% assign chapters = all_articles | where: "volume_id", volume.id | sort: "order" %}

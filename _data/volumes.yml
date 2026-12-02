@@ -78,3 +78,43 @@
   ink: "#1d1d1b"
   description: "Existentialism, Nihilism, and Eastern Wisdom."
   source_dir: Vol-10-Meaning-of-Life
+- id: vol-11-science
+  number: 11
+  title: Philosophy of Science
+  slug: philosophy-of-science
+  color: "#3d8fd1"
+  ink: "#1d1d1b"
+  description: "How science works, and what it can't tell us."
+  source_dir: Vol-11-Philosophy-of-Science
+- id: vol-12-religion
+  number: 12
+  title: Philosophy of Religion
+  slug: philosophy-of-religion
+  color: "#8a5a2b"
+  ink: "#ffffff"
+  description: "God, faith, and the big arguments."
+  source_dir: Vol-12-Philosophy-of-Religion
+- id: vol-13-language
+  number: 13
+  title: Philosophy of Language
+  slug: philosophy-of-language
+  color: "#b4306f"
+  ink: "#ffffff"
+  description: "Words, meaning, and what we really say."
+  source_dir: Vol-13-Philosophy-of-Language
+- id: vol-14-technology
+  number: 14
+  title: Philosophy of Technology
+  slug: philosophy-of-technology
+  color: "#e8843f"
+  ink: "#1d1d1b"
+  description: "Machines, screens, and being human."
+  source_dir: Vol-14-Philosophy-of-Technology
+- id: vol-15-law
+  number: 15
+  title: Philosophy of Law
+  slug: philosophy-of-law
+  color: "#6e6a1f"
+  ink: "#ffffff"
+  description: "Rules, rights, and what makes a law fair."
+  source_dir: Vol-15-Philosophy-of-Law

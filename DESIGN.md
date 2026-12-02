@@ -18,6 +18,11 @@ colors:
   stock-ancients: "#5d4187"
   stock-moderns: "#283d4d"
   stock-meaning: "#a8d15a"
+  stock-science: "#3d8fd1"
+  stock-religion: "#8a5a2b"
+  stock-language: "#b4306f"
+  stock-technology: "#e8843f"
+  stock-law: "#6e6a1f"
   stock-ink-light: "#ffffff"
 typography:
   display:
@@ -136,7 +141,7 @@ Density is low and the pace is one idea at a time. Reading text lives on white c
 The system refuses the course and docs default: no sidebar, no bare white column on a white page, no tinted callout boxes, and none of the previous flat, saturated full-bleed blocks.
 
 **Key Characteristics:**
-- Cool grey table, white card faces, ten deep volume stocks each paired with its own ink.
+- Cool grey table, white card faces, fifteen volume stocks each paired with its own ink.
 - Bricolage Grotesque for titles, questions, indices and controls; Atkinson Hyperlegible for reading.
 - Rounded card stock with soft two-layer shadows; only dealt cards tilt.
 - Playing-card corner indices (volume.chapter plus diamond pip) replace labels and eyebrows.
@@ -144,10 +149,10 @@ The system refuses the course and docs default: no sidebar, no bare white column
 
 ## Colors
 
-A neutral grey-and-white table that lets ten saturated card stocks carry all of the colour.
+A neutral grey-and-white table that lets fifteen saturated card stocks carry all of the colour.
 
 ### Primary
-- **Volume Stock** (per volume, `--stock`; ten values from Fiery Clay to Spring Lime in the frontmatter): the face of the question card, the volume hero card, the fanned cards under each deck, the deck chip, the deck and chapter number badges, and the index pip on white cards. Set per page or per deck by `_data/volumes.yml` (`color`), which is the source of truth; the frontmatter mirrors it. `--stock` defaults to Metaphysics Cobalt when no volume is in scope.
+- **Volume Stock** (per volume, `--stock`; fifteen values from Fiery Clay to Law Olive in the frontmatter): the face of the question card, the volume hero card, the fanned cards under each deck, the deck chip, the deck and chapter number badges, and the index pip on white cards. Set per page or per deck by `_data/volumes.yml` (`color`), which is the source of truth; the frontmatter mirrors it. `--stock` defaults to Metaphysics Cobalt when no volume is in scope.
 - **Stock Ink** (per volume, `--stock-ink`): the text colour on a stock, from `volumes.yml` (`ink`). Pure white on the deep stocks; Card Ink on the three light stocks (The Mind pink, Aesthetics mustard, Search for Meaning lime).
 
 ### Neutral
