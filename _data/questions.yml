@@ -62,6 +62,10 @@
   title: 'Sunk Costs: Why We Finish Bad Films'
   idea: What's spent is gone either way. Decide by the future, not the past.
   question: What are you continuing mainly because you've already invested so much in it? Would you start it again today?
+/reading/the-toolbox/compared-to-what/:
+  title: '''Compared to What?'' The Question That Beats Headlines'
+  idea: A number means little until you ask what it's being compared with.
+  question: What is one comparison you make about your own life that might be unfair? What would happen if you compared yourself with your past self instead?
 /reading/metaphysics/materialism-vs-dualism/:
   title: 'Materialism vs. Dualism: What Are We Made Of?'
   idea: 'Are you only atoms, or is there something more: a mind or soul?'
@@ -126,6 +130,10 @@
   title: 'Time Travel: The Grandfather Paradox'
   idea: Stop your grandparents meeting and you'd never be born to go back. So can it happen?
   question: If you could go back and change one moment in your past, would you? What might you lose along with the regret?
+/reading/metaphysics/is-anything-random/:
+  title: 'Chance: Is Anything Truly Random?'
+  idea: Is chance real, or just the name for what we can't predict?
+  question: Think of a "chance" event that changed your life. Do you see it as luck, fate, or something you helped bring about?
 /reading/epistemology/rationalism-vs-empiricism/:
   title: 'Rationalism vs. Empiricism: The Source of Truth'
   idea: Do we learn truth by pure thinking, or only through the senses?
@@ -190,6 +198,10 @@
   title: 'Gut Feelings: Is Intuition a Kind of Knowledge?'
   idea: Gut feelings can be trained expertise or bias in disguise. Here's how to tell.
   question: Think of a time your gut was right and a time it was wrong. What was different about the two situations?
+/reading/epistemology/knowing-how/:
+  title: Knowing How vs. Knowing That
+  idea: You know how to ride a bike but can't explain it. Not all knowledge fits in sentences.
+  question: What is something you know how to do really well but would struggle to teach in words? How did you learn it?
 /reading/the-mind/consciousness-and-qualia/:
   title: Consciousness and Qualia
   idea: Science can describe the brain, but can it explain what red feels like?
@@ -254,6 +266,10 @@
   title: 'Pain: Is It All in Your Head?'
   idea: People feel pain in limbs they've lost. All pain is in your head, and all of it is real.
   question: Have you ever noticed pain getting worse when you focused on it, or vanishing when you were distracted? What does that suggest about where pain lives?
+/reading/the-mind/do-you-know-your-own-mind/:
+  title: Do You Know Your Own Mind?
+  idea: We often don't know why we act, and invent convincing reasons afterwards.
+  question: 'Think of a recent decision. What reasons would you give for it? Now ask: could something else have been doing the deciding?'
 /reading/ethics/utilitarianism-vs-deontology/:
   title: 'The Heavyweights: Outcome vs. Duty'
   idea: Judge actions by their results, or by rules you must never break?
@@ -322,6 +338,10 @@
   title: What Do We Owe Future Generations?
   idea: People not yet born can't vote or complain. Do we still owe them a livable world?
   question: What is one choice you make regularly that future people would thank you for? What is one they might blame you for?
+/reading/ethics/victimless-wrongs/:
+  title: Is It Wrong If No One Gets Hurt?
+  idea: Can something be wrong if no one is ever harmed or finds out?
+  question: Is there something you'd feel guilty doing even if no one would ever know or be hurt? Where do you think that feeling comes from?
 /reading/politics/the-social-contract/:
   title: 'The Social Contract: Why We Have Laws'
   idea: We give up some freedom to the state in exchange for safety and order.
@@ -386,6 +406,10 @@
   title: 'Privacy: ''I Have Nothing to Hide'''
   idea: Privacy isn't about hiding wrongdoing. It's about who gets to know you, and how.
   question: What is one thing about you that's not wrong but that you'd still want to keep private? Why does it matter to you?
+/reading/politics/tolerance/:
+  title: 'Tolerance: Should We Tolerate the Intolerant?'
+  idea: A society that tolerates everything may be destroyed by those who tolerate nothing.
+  question: What is something you disagree with strongly but think others should still be free to do or say? Where would your tolerance stop?
 /reading/aesthetics/what-is-art/:
   title: What is Art? (The Toilet Problem)
   idea: 'A signed urinal in a gallery forced the question: who decides what counts as art?'
@@ -442,6 +466,18 @@
   title: 'Architecture: Can a Building Change How You Feel?'
   idea: 'The art you can''t avoid: buildings shape how we feel and act.'
   question: Which room or building has made you feel most at peace? What was it about the space itself that did it?
+/reading/aesthetics/can-photography-be-art/:
+  title: Can a Photograph Be Art?
+  idea: A camera records, but every choice of frame, moment and light is the photographer's.
+  question: Which photograph, of anything, has moved you most? Was it the beauty of the image, or the fact that it really happened?
+/reading/aesthetics/can-food-be-art/:
+  title: Can Food Be Art?
+  idea: Taste was called a 'lower' sense. A great meal can still move you like music.
+  question: What is the most memorable meal of your life? Was it the food itself, or who you shared it with?
+/reading/aesthetics/can-ugly-be-beautiful/:
+  title: Can Something Ugly Be Beautiful?
+  idea: Great art isn't always pretty. Why do we value what disturbs us?
+  question: Is there a song, image or place you found ugly at first and later came to love? What changed?
 /reading/the-ancients/the-pre-socratics/:
   title: 'The Pre-Socratics: The First Scientists'
   idea: The first thinkers to explain nature without blaming the gods.
@@ -502,6 +538,14 @@
   title: 'Heraclitus: Everything Flows'
   idea: You can't step into the same river twice. Everything flows, with a hidden order.
   question: In what ways are you a different person from who you were five years ago? What, if anything, has stayed the same?
+/reading/the-ancients/aristotle-on-friendship/:
+  title: 'Aristotle on Friendship: Three Kinds of Friends'
+  idea: Friends for use, for fun, or for who they are. Only the last kind lasts.
+  question: Think of your friends. Which kind is each friendship? Which ones do you want to grow into the third kind?
+/reading/the-ancients/lucretius/:
+  title: 'Lucretius: A Universe of Atoms'
+  idea: Everything is atoms and empty space, and knowing it can free you from fear.
+  question: Does knowing that you're made of the same atoms as stars and oceans make you feel smaller, or more connected?
 /reading/the-moderns/descartes-spinoza-leibniz/:
   title: 'The Rationalists: Math and God'
   idea: Three thinkers who tried to explain the world through reason alone.
@@ -546,6 +590,10 @@
   title: 'Wittgenstein: The Limits of Language'
   idea: Words get their meaning from how we use them, and confusion starts when we forget.
   question: Is there a feeling you've had that words never quite captured? Did saying it "wrong" help or hurt?
+/reading/the-moderns/hannah-arendt/:
+  title: 'Hannah Arendt: The Banality of Evil'
+  idea: Great evil can come from ordinary people who simply stop thinking.
+  question: Is there anything you do at school, work or online simply because "that's how it's done"? Have you ever stopped to think about where it leads?
 /reading/the-moderns/bertrand-russell/:
   title: 'Bertrand Russell: The Value of Philosophy'
   idea: Philosophy's value lies in its questions, not its final answers.
@@ -610,6 +658,14 @@
   title: 'Play: Childish, or the Point of Life?'
   idea: Maybe play isn't a break from serious life but a glimpse of what life is for.
   question: When did you last lose track of time doing something just for fun? What stops you from doing it more often?
+/reading/meaning-of-life/regret/:
+  title: 'Regret: Should You Live Without Regrets?'
+  idea: Regret hurts, but it teaches, and it shows your choices mattered.
+  question: What is one thing you haven't done yet that you think you'd regret never doing? What's stopping you?
+/reading/meaning-of-life/enough/:
+  title: How Much Is Enough?
+  idea: 'We''re taught to want more. The wise have long said: learn what''s enough.'
+  question: If you had "enough" right now, what would you stop chasing? What would you do instead?
 /reading/meaning-of-life/the-meaning-of-life/:
   title: The Meaning of Life (Summary)
   idea: Philosophy doesn't hand you the meaning of life. It hands you the menu.

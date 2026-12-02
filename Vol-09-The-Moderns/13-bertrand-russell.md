@@ -3,7 +3,7 @@ layout: article
 title: "Bertrand Russell: The Value of Philosophy"
 description: "If philosophy rarely gives final answers, what is it for? Russell's answer is a good way to end the Moderns."
 volume_id: "vol-09-the-moderns"
-order: 12
+order: 13
 permalink: "/reading/the-moderns/bertrand-russell/"
 ---
 
