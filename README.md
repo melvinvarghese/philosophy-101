@@ -6,16 +6,16 @@ Philosophy explained simply. Short, plain-English chapters on the big questions,
 
 ## What's inside
 
-Ten volumes, 32 short chapters:
+Ten volumes, 42 short chapters:
 
 1. The Toolbox: logic, fallacies, and how to think clearly
-2. Metaphysics: free will, simulations, God
+2. Metaphysics: free will, simulations, God, personal identity
 3. Epistemology: what counts as knowledge
 4. The Mind: consciousness, AI, the self
 5. Ethics: right, wrong, and the gray areas
-6. Politics: power, justice, freedom
-7. Aesthetics: art and the sublime
-8. The Ancients: the Greeks
+6. Politics: power, justice, freedom, fairness
+7. Aesthetics: art, the sublime, and taste
+8. The Ancients: the Greeks and the Stoics
 9. The Moderns: Descartes to Nietzsche
 10. The Search for Meaning: existentialism, Eastern thought, and the big question
 

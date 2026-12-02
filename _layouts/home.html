@@ -15,18 +15,23 @@ layout: default
     </p>
   </div>
 
-  <div class="draw" aria-labelledby="ask-heading">
+  <div class="draw" aria-labelledby="ask-heading" aria-live="polite">
     <h2 id="ask-heading" class="visually-hidden">A question to think about</h2>
     <div class="draw__table">
       <div class="draw__pile" aria-hidden="true"></div>
       <figure class="qcard qcard--drawn" id="ask-card" style="--stock: {{ sample_volume.color }}; --stock-ink: {{ sample_volume.ink }}">
         <span class="card-index" aria-hidden="true"><span data-ask="index">{{ sample_volume.number }}.{{ sample_page.order }}</span><span class="card-index__pip"></span></span>
-        <blockquote class="qcard__question" id="ask-question" aria-live="polite">{{ sample.question | escape }}</blockquote>
-        <figcaption class="qcard__source">From <a id="ask-link" href="{{ sample_url | relative_url }}">{{ sample.title | escape }}</a></figcaption>
+        <blockquote class="qcard__question" id="ask-question">{{ sample.question | escape }}</blockquote>
+        <figcaption class="qcard__source">
+          <span class="qcard__idea" id="ask-idea">{{ sample.idea | escape }}</span>
+          <span class="qcard__from"><span id="ask-volume">{{ sample_volume.title | escape }}</span> · <a id="ask-link" href="{{ sample_url | relative_url }}">{{ sample.title | escape }}</a></span>
+        </figcaption>
         <span class="card-index card-index--flip" aria-hidden="true"><span data-ask="index">{{ sample_volume.number }}.{{ sample_page.order }}</span><span class="card-index__pip"></span></span>
       </figure>
     </div>
     <button class="button button--quiet" id="ask-button" type="button" hidden>Draw another card</button>
+    <script type="application/json" id="question-data">[{% assign first_item = true %}{% for volume in site.data.volumes %}{% assign chapters = all_articles | where: "volume_id", volume.id | sort: "order" %}{% for chapter in chapters %}{% assign entry = site.data.questions[chapter.url] %}{% if entry.question %}{% unless first_item %},{% endunless %}{% assign first_item = false %}{"url": {{ chapter.url | relative_url | jsonify }}, "title": {{ entry.title | jsonify }}, "idea": {{ entry.idea | jsonify }}, "volume": {{ volume.title | jsonify }}, "question": {{ entry.question | jsonify }}, "index": {{ volume.number | append: '.' | append: chapter.order | jsonify }}, "stock": {{ volume.color | jsonify }}, "ink": {{ volume.ink | jsonify }}}{% endif %}{% endfor %}{% endfor %}]</script>
+    <script src="{{ '/assets/js/ask.js' | relative_url }}"></script>
   </div>
 </section>
 
@@ -56,5 +61,3 @@ layout: default
   <p>It is careful thinking about big questions. Here every idea gets one card: one page, one everyday example and one question to answer for yourself.</p>
 </section>
 
-<script type="application/json" id="question-data">[{% assign first_item = true %}{% for volume in site.data.volumes %}{% assign chapters = all_articles | where: "volume_id", volume.id | sort: "order" %}{% for chapter in chapters %}{% assign entry = site.data.questions[chapter.url] %}{% if entry.question %}{% unless first_item %},{% endunless %}{% assign first_item = false %}{"url": {{ chapter.url | relative_url | jsonify }}, "title": {{ entry.title | jsonify }}, "question": {{ entry.question | jsonify }}, "index": {{ volume.number | append: '.' | append: chapter.order | jsonify }}, "stock": {{ volume.color | jsonify }}, "ink": {{ volume.ink | jsonify }}}{% endif %}{% endfor %}{% endfor %}]</script>
-<script src="{{ '/assets/js/ask.js' | relative_url }}" defer></script>

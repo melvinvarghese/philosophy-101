@@ -1,95 +1,167 @@
 /reading/the-toolbox/logic-101-validity/:
   title: 'Logic 101: Validity vs. Truth'
+  idea: An argument can be perfectly logical and still wrong, if its facts are false.
   question: 'Next time you hear a politician, ask: "Is their logic broken, or are their facts wrong?" Usually, it''s one or the other.'
 /reading/the-toolbox/logical-fallacies/:
   title: Logical Fallacies
+  idea: 'Fallacies are bugs in reasoning: tricks that feel convincing but don''t prove anything.'
 /reading/the-toolbox/razors-occam-hanlon/:
   title: 'Mental Razors: Occam and Hanlon'
+  idea: 'Two shortcuts: prefer the simplest explanation, and don''t blame malice when mistakes will do.'
   question: How much anger could you save if you assumed people were just clumsy/forgetful rather than evil?
 /reading/the-toolbox/steel-manning/:
   title: 'Steel-Manning: The Ultimate Power Move'
+  idea: Argue against the strongest version of a view, not a cartoon of it.
   question: Pick an opinion you hate. Try to write a paragraph defending it so well that a believer would say, "Yes, exactly!"
+/reading/the-toolbox/thought-experiments/:
+  title: 'Thought Experiments: The Philosopher''s Lab'
+  idea: Philosophers test ideas by imagining strange, simple situations and checking their gut.
+  question: Think of a rule you live by. Can you imagine one strange situation where you'd break it? What does that tell you about the rule?
 /reading/metaphysics/materialism-vs-dualism/:
   title: 'Materialism vs. Dualism: What Are We Made Of?'
+  idea: 'Are you only atoms, or is there something more: a mind or soul?'
   question: If scientists could upload your brain to a computer, would you still be you? Or just a copy? Your answer tells you which team you're on.
 /reading/metaphysics/determinism-vs-free-will/:
   title: 'Free Will: Do You Have a Choice?'
+  idea: If every event has a cause, can any of your choices really be yours?
   question: If a murderer was destined to kill because of his brain chemistry, should we punish him?
 /reading/metaphysics/simulation-theory/:
   title: 'The Simulation Theory: Are We in a Video Game?'
+  idea: A serious argument that we may be living inside a computer simulation.
   question: If you found out this was a simulation, would you live your life differently? Would you stop paying taxes?
 /reading/metaphysics/the-problem-of-god/:
   title: The Problem of God
+  idea: The classic arguments for God, and the problem of suffering against.
   question: Is it possible for a "good" God to allow suffering to teach us lessons? Or is that just an excuse?
+/reading/metaphysics/ship-of-theseus/:
+  title: 'The Ship of Theseus: Are You Still You?'
+  idea: If every part of a thing is replaced, is it still the same thing? Are you?
+  question: If you lost all your memories tomorrow but kept your body, would you still be you? Would the people who love you agree?
 /reading/epistemology/rationalism-vs-empiricism/:
   title: 'Rationalism vs. Empiricism: The Source of Truth'
+  idea: Do we learn truth by pure thinking, or only through the senses?
   question: Are you more likely to trust a scientific study (Empiricism) or your own logical gut feeling (Rationalism)?
 /reading/epistemology/the-gettier-problem/:
   title: 'The Gettier Problem: Is "Justified True Belief" Enough?'
+  idea: A true belief with good reasons can still be lucky, so is it knowledge?
   question: How many things do you "know" that might just be lucky guesses?
 /reading/epistemology/falsifiability/:
   title: Science and Falsifiability
+  idea: A theory is scientific only if some evidence could prove it wrong.
   question: Are you holding onto any beliefs that are "unfalsifiable"—beliefs that no amount of evidence could ever change?
+/reading/epistemology/the-problem-of-induction/:
+  title: 'The Problem of Induction: Will the Sun Rise Tomorrow?'
+  idea: We expect the future to be like the past, but we can't prove it will be.
+  question: What is one thing you are certain about only because "it has always been that way"? Are you the turkey?
 /reading/the-mind/consciousness-and-qualia/:
   title: Consciousness and Qualia
+  idea: Science can describe the brain, but can it explain what red feels like?
   question: Do you think your dog feels "sadness" the same way you do, or does it just act sad?
 /reading/the-mind/the-chinese-room/:
   title: 'The Chinese Room: Can AI Understand?'
+  idea: Following rules for symbols perfectly isn't the same as understanding them.
   question: When a chatbot answers you fluently, does it understand you? Or is it just predicting the next word really well?
 /reading/the-mind/panpsychism/:
   title: 'Panpsychism: Is Everything Conscious?'
+  idea: Maybe consciousness isn't rare. Maybe it's a basic feature of all matter.
   question: Does the idea of the universe being "alive" make you feel less lonely, or just weirded out?
+/reading/the-mind/other-minds/:
+  title: The Problem of Other Minds
+  idea: You feel your own mind directly. Everyone else's you can only infer.
+  question: What would it take to convince you that a machine really feels something? Would anything be enough?
 /reading/ethics/utilitarianism-vs-deontology/:
   title: 'The Heavyweights: Outcome vs. Duty'
+  idea: Judge actions by their results, or by rules you must never break?
   question: Most of us are Utilitarians about tax policy, but Deontologists about our own families. Why the switch?
 /reading/ethics/virtue-ethics/:
   title: 'Virtue Ethics: Be a Good Person'
+  idea: Instead of asking what to do, ask what kind of person to be.
   question: Who is the most virtuous person you know? What makes them that way? It probably isn't because they memorize rules.
 /reading/ethics/moral-relativism/:
   title: 'Moral Relativism: Is Morality Just Opinion?'
+  idea: Is right and wrong just whatever your culture says it is?
   question: Are there any moral rules that should apply to every human on earth, regardless of their culture? (e.g., Don't torture children?)
+/reading/ethics/the-trolley-problem/:
+  title: The Trolley Problem
+  idea: Saving five by killing one feels fine with a lever and wrong with a push. Why?
+  question: Should a self-driving car be programmed to save its passenger or the five pedestrians? Would you buy the car that sacrifices you?
 /reading/politics/the-social-contract/:
   title: 'The Social Contract: Why We Have Laws'
+  idea: We give up some freedom to the state in exchange for safety and order.
   question: If the government fails to protect you, do you still owe them your tax money?
 /reading/politics/liberty-positive-vs-negative/:
   title: Two Concepts of Liberty
+  idea: Freedom from interference is not the same as the power to act.
   question: Are you truly free if you are homeless? Nobody is stopping you from buying a house (Negative Liberty), but you can't do it (Positive Liberty).
 /reading/politics/marxism-basics/:
   title: 'Marxism 101: Class Struggle'
+  idea: History as a struggle between those who own and those who work.
   question: Do you feel "alienated" at your job? Do you feel like you are selling your time to build someone else's dream?
+/reading/politics/veil-of-ignorance/:
+  title: Rawls and the Veil of Ignorance
+  idea: Design a fair society as if you didn't know who you'd be in it.
+  question: If you didn't know whether you'd be born healthy or disabled, rich or poor, how would you want healthcare to work?
 /reading/aesthetics/what-is-art/:
   title: What is Art? (The Toilet Problem)
+  idea: 'A signed urinal in a gallery forced the question: who decides what counts as art?'
   question: If a monkey paints a canvas by accident, is it art? What if a human sells it for a million dollars?
 /reading/aesthetics/the-sublime/:
   title: 'The Sublime: Beauty that Terrifies'
+  idea: Some things are not pretty but overwhelming, and we love them for it.
   question: When was the last time you looked at something so big it made you feel small?
+/reading/aesthetics/is-beauty-in-the-eye/:
+  title: Is Beauty in the Eye of the Beholder?
+  idea: If taste is personal, how can anyone have good or bad taste?
+  question: Think of something you loved at 14 and find embarrassing now. Did your taste get better, or just different?
 /reading/the-ancients/the-pre-socratics/:
   title: 'The Pre-Socratics: The First Scientists'
+  idea: The first thinkers to explain nature without blaming the gods.
   question: Do you think the world is constant change (Heraclitus) or is there a stable core that stays the same (Parmenides)?
 /reading/the-ancients/socrates-plato-aristotle/:
   title: 'The Big Three: Socrates, Plato, Aristotle'
+  idea: The three Greeks whose questions still shape how we think.
   question: Are you a Platonist (dreamer, looking for perfection) or an Aristotelian (scientist, looking at the data)?
 /reading/the-ancients/epicureanism/:
   title: 'Epicureanism: It''s Not Just About Food'
+  idea: The good life is simple pleasure and peace of mind, not luxury.
   question: What "pleasures" in your life actually cause you more pain in the long run (e.g., doomscrolling, junk food)?
+/reading/the-ancients/stoicism/:
+  title: 'Stoicism: Control What You Can'
+  idea: Put your energy into what you control, and let the rest go.
+  question: What is one thing worrying you this week? Which part of it is actually up to you?
 /reading/the-moderns/descartes-spinoza-leibniz/:
   title: 'The Rationalists: Math and God'
+  idea: Three thinkers who tried to explain the world through reason alone.
   question: Do you find comfort in the idea that everything happens for a reason (Leibniz/Spinoza)?
 /reading/the-moderns/locke-berkeley-hume/:
   title: 'The Empiricists: Experience is King'
+  idea: Three thinkers who said all knowledge starts with experience.
   question: Hume says we feel things more than we think them. "Reason is the slave of the passions." Do you agree?
 /reading/the-moderns/kant-the-bridge/:
   title: 'Immanuel Kant: The System Builder'
+  idea: We never see the world as it is, only as our minds shape it.
   question: The world looks very different to a bat using sonar. Is their world less "real" than yours? Kant would say we are both just trapped in our own perceptions.
+/reading/the-moderns/schopenhauer/:
+  title: 'Arthur Schopenhauer: Life as Wanting'
+  idea: Life swings between the pain of wanting and the boredom of having.
+  question: Think of the last thing you really wanted and finally got. How long did the happiness last?
 /reading/the-moderns/nietzsche/:
   title: 'Friedrich Nietzsche: Dynamite'
+  idea: With old certainties gone, we have to create our own values.
   question: Could you live your life over and over again, exactly the same way, for eternity? If not, change it.
 /reading/meaning-of-life/existentialism-sartre-camus/:
   title: 'Existentialism: Sartre and Camus'
+  idea: There's no blueprint for your life, so you're free and responsible for it.
   question: When do you make excuses for your life? "I can't leave because..." Sartre calls that Bad Faith.
 /reading/meaning-of-life/eastern-buddhism-taoism/:
   title: 'Eastern Wisdom: Letting Go'
+  idea: Suffering comes from clinging, and peace from letting go.
   question: Western philosophy tries to FIX the world. Eastern philosophy tries to ACCEPT it. Which approach do you need right now?
+/reading/meaning-of-life/nihilism/:
+  title: 'Nihilism: What If Nothing Matters?'
+  idea: If life has no built-in meaning, is that a dead end or a starting point?
+  question: If nothing mattered to the universe, what would still matter to you? Write down three things.
 /reading/meaning-of-life/the-meaning-of-life/:
   title: The Meaning of Life (Summary)
+  idea: Philosophy doesn't hand you the meaning of life. It hands you the menu.
   question: If you died today, what would you want written on your tombstone? Not your job title. Your essence.
