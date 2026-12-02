@@ -3,6 +3,8 @@ description: A welcoming guide to philosophy for curious beginners, with concise
 url: https://melvinvarghese.github.io
 baseurl: /philosophy-101
 repository_url: https://github.com/melvinvarghese/philosophy-101
+plugins:
+  - jekyll-sitemap
 exclude:
   - README.md
   - Gemfile

@@ -3,7 +3,7 @@
 // Loaded right after the card (not deferred), so the first card is
 // chosen before the page paints and the server-rendered one never flashes.
 (function () {
-  var data = document.getElementById("question-data");
+  var data = document.getElementById("chapter-data");
   var button = document.getElementById("ask-button");
   var card = document.getElementById("ask-card");
   var text = document.getElementById("ask-question");
@@ -13,6 +13,7 @@
   if (!data || !button || !card || !text || !link) return;
   var items;
   try { items = JSON.parse(data.textContent); } catch (e) { return; }
+  items = items.filter(function (item) { return item.question; });
   if (!items.length) return;
 
   var STORAGE_KEY = "p101-last-card";

@@ -3,7 +3,7 @@ layout: article
 title: "Arthur Schopenhauer: Life as Wanting"
 description: "Schopenhauer said life swings between the pain of wanting and the boredom of having. He also had some ways out."
 volume_id: "vol-09-the-moderns"
-order: 4
+order: 6
 permalink: "/reading/the-moderns/schopenhauer/"
 ---
 

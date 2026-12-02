@@ -26,6 +26,7 @@ layout: default
 <div class="chapter" style="--stock: {{ volume.color }}; --stock-ink: {{ volume.ink }}">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a class="deck-chip" href="{{ volume_url | relative_url }}"><span class="deck-chip__number">{{ volume.number }}</span>{{ volume.title | escape }}</a>
+    <span class="breadcrumb__position">Card {{ current_index | plus: 1 }} of {{ volume_articles.size }}</span>
   </nav>
 
   <article class="read-card" data-volume-id="{{ page.volume_id | escape }}" data-order="{{ page.order }}">
@@ -41,14 +42,20 @@ layout: default
   <section class="qcard qcard--dealt" aria-labelledby="question-heading">
     <span class="card-index" aria-hidden="true">{{ card_index }}<span class="card-index__pip"></span></span>
     <h2 id="question-heading" class="visually-hidden">Your question</h2>
-    <p class="qcard__question">{{ question }}</p>
+    <p class="qcard__question" id="question-text">{{ question }}</p>
+    <p class="qcard__actions">
+      <button class="qcard__share" id="share-button" type="button" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15V3.5M7.5 8 12 3.5 16.5 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 12.5V19a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <span id="share-label">Share this question</span>
+      </button>
+    </p>
     <span class="card-index card-index--flip" aria-hidden="true">{{ card_index }}<span class="card-index__pip"></span></span>
   </section>
   {% endif %}
 
   <nav class="next-cards" aria-label="Chapter navigation">
     {% if current_index > 0 and previous_article %}
-    <a class="next-card next-card--back" href="{{ previous_article.url | relative_url }}">
+    <a class="next-card next-card--back" rel="prev" href="{{ previous_article.url | relative_url }}">
       <span class="next-card__label">Previous card</span>
       <span class="next-card__title">{{ previous_article.title | escape }}</span>
     </a>
@@ -59,7 +66,7 @@ layout: default
     </a>
     {% endif %}
     {% if next_article %}
-    <a class="next-card next-card--forward" href="{{ next_article.url | relative_url }}">
+    <a class="next-card next-card--forward" rel="next" href="{{ next_article.url | relative_url }}">
       <span class="next-card__label">Draw the next card</span>
       <span class="next-card__title">{{ next_article.title | escape }}</span>
     </a>
@@ -71,3 +78,4 @@ layout: default
     {% endif %}
   </nav>
 </div>
+<script src="{{ '/assets/js/chapter.js' | relative_url }}" defer></script>

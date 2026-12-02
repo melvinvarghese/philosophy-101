@@ -1,0 +1,34 @@
+---
+layout: default
+---
+{% assign search_articles = site.pages | where: "layout", "article" %}
+<div class="search-page">
+  <h1>Find a card</h1>
+  <form class="search-form" role="search" action="{{ '/search/' | relative_url }}" method="get">
+    <label class="search-form__label" for="search-input">Search by topic, thinker or question</label>
+    <div class="search-form__row">
+      <svg class="search-form__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <input class="search-form__input" id="search-input" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. free will, Kant, happiness">
+    </div>
+  </form>
+  <p class="search-status" id="search-status" role="status">{{ search_articles.size }} chapters</p>
+
+  <ol class="card-list search-results" id="search-results">
+    {% for volume in site.data.volumes %}
+    {% assign chapters = search_articles | where: "volume_id", volume.id | sort: "order" %}
+    {% for article in chapters %}
+    {% assign entry = site.data.questions[article.url] %}
+    {% assign body_text = article.content | strip_html | replace: '*', '' | replace: '#', '' | strip_newlines %}
+    <li class="search-result" style="--stock: {{ volume.color }}; --stock-ink: {{ volume.ink }}" data-search="{{ article.title | append: ' ' | append: entry.idea | append: ' ' | append: entry.question | append: ' ' | append: volume.title | append: ' ' | append: body_text | downcase | escape }}">
+      <a class="chapter-card" data-track href="{{ article.url | relative_url }}">
+        <span class="chapter-card__meta"><span class="chapter-card__index">{{ volume.number }}.{{ article.order }}</span>{{ volume.title | escape }}</span>
+        <span class="chapter-card__title">{{ article.title | escape }}</span>
+        {% if entry.idea %}<span class="chapter-card__idea">{{ entry.idea | escape }}</span>{% endif %}
+      </a>
+    </li>
+    {% endfor %}
+    {% endfor %}
+  </ol>
+  <p class="search-empty" id="search-empty" hidden>No chapter matches that yet. Try a shorter word, or <a href="{{ '/' | relative_url }}#volumes">browse all volumes</a>.</p>
+</div>
+<script src="{{ '/assets/js/search.js' | relative_url }}" defer></script>

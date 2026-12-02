@@ -450,3 +450,7 @@ A fallacy is a bug in your brain's software. Here are the big ones:
 100. **Fallacy of Relative Privation** ("Not as bad as")
     Dismissing an argument or complaint due to the existence of more important problems in the world.
     > "Why complain about your broken leg? People are starving in Africa."
+
+
+### Reflection
+*Which fallacy from this list do you catch yourself using most often? Be honest. Which one do you fall for most when others use it?*
