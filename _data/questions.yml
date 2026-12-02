@@ -66,6 +66,38 @@
   title: '''Compared to What?'' The Question That Beats Headlines'
   idea: A number means little until you ask what it's being compared with.
   question: What is one comparison you make about your own life that might be unfair? What would happen if you compared yourself with your past self instead?
+/reading/the-toolbox/false-dilemmas/:
+  title: 'False Dilemmas: Is It Really Either/Or?'
+  idea: '''Either/or'' arguments often hide a third, fourth or fifth door.'
+  question: What either/or choice are you facing right now? Can you list three other options you haven't considered?
+/reading/the-toolbox/dare-to-know/:
+  title: 'Dare to Know: Thinking for Yourself'
+  idea: Thinking for yourself takes less brains than courage.
+  question: What is one opinion you hold mainly because people around you hold it? What would you conclude if you worked it out for yourself?
+/reading/the-toolbox/changing-your-mind/:
+  title: How to Change Your Mind Gracefully
+  idea: The only way to become less wrong is to change your mind well.
+  question: 'When did you last change your mind about something important? What finally did it: evidence, a person, or experience?'
+/reading/the-toolbox/thinking-about-thinking/:
+  title: Thinking About Thinking
+  idea: The best thinkers notice how they're thinking, not just what.
+  question: 'What kind of situation makes your thinking worst: tiredness, anger, a deadline, a crowd? What could you do differently next time?'
+/reading/the-toolbox/reading-the-news/:
+  title: How to Read the News Without Being Fooled
+  idea: Eight quick questions that catch most misleading headlines and posts.
+  question: Think of the last news story that made you really angry. How many of these eight questions did you ask before sharing or reacting?
+/reading/the-toolbox/explain-it-simply/:
+  title: 'Explain It Simply: The Test of Understanding'
+  idea: If you can't explain it simply, you may not understand it yet.
+  question: Pick one idea from this site. Can you explain it in three sentences to someone who's never heard of it? Where did you get stuck?
+/reading/the-toolbox/burden-of-proof/:
+  title: 'Burden of Proof: Who Has to Prove It?'
+  idea: '''You can''t prove it''s false'' isn''t evidence it''s true. Who has to prove what.'
+  question: Think of a belief someone tried to get you to accept with "you can't prove it's not true." How should you have responded?
+/reading/the-toolbox/analogies/:
+  title: 'Analogies: When Comparisons Help and When They Mislead'
+  idea: Comparisons make ideas click, and can quietly smuggle in mistakes.
+  question: What's an analogy you use to understand your own life ("life is a race," "a journey," "a game")? What does it make you notice, and what does it hide?
 /reading/metaphysics/materialism-vs-dualism/:
   title: 'Materialism vs. Dualism: What Are We Made Of?'
   idea: 'Are you only atoms, or is there something more: a mind or soul?'
@@ -134,6 +166,38 @@
   title: 'Chance: Is Anything Truly Random?'
   idea: Is chance real, or just the name for what we can't predict?
   question: Think of a "chance" event that changed your life. Do you see it as luck, fate, or something you helped bring about?
+/reading/metaphysics/laws-of-nature/:
+  title: 'Laws of Nature: Why Does the Universe Follow Rules?'
+  idea: The universe follows rules no one wrote. What exactly is a law of nature?
+  question: Why do you think the universe is orderly enough for science to work at all? Does that need an explanation?
+/reading/metaphysics/fate/:
+  title: 'Fate: Is Everything Meant to Be?'
+  idea: Is anything 'meant to be,' and how should you live if it is?
+  question: Is there something in your life that feels "meant to be"? Would it matter less if it had happened by chance?
+/reading/metaphysics/what-is-a-person/:
+  title: What Is a Person?
+  idea: What makes something a 'someone' rather than a 'something'?
+  question: What is the one quality you think something must have to deserve to be treated as "someone"? Does anything surprising qualify under your rule?
+/reading/metaphysics/did-the-universe-begin/:
+  title: Did the Universe Have a Beginning?
+  idea: Philosophers argued about it for 2,000 years before the Big Bang. It's still not simple.
+  question: 'Which feels stranger to you: a universe that began from nothing, or one that has always existed? Why?'
+/reading/metaphysics/idealism/:
+  title: 'Idealism: Is the World Made of Mind?'
+  idea: What if reality is made of mind, not matter? Surprisingly hard to refute.
+  question: Can you describe anything about the world without mentioning how it looks, sounds, feels, smells or tastes? What would be left?
+/reading/metaphysics/foreknowledge/:
+  title: If God Knows the Future, Are You Free?
+  idea: If someone already knows what you'll choose, can you choose otherwise?
+  question: If someone could perfectly predict every choice you'll make, would that make you less free? Or would it just make them a very good predictor?
+/reading/metaphysics/prince-and-cobbler/:
+  title: 'The Prince and the Cobbler: Are You Your Body?'
+  idea: A prince's mind wakes in a shoemaker's body. Who is he now?
+  question: If you woke up in someone else's body with all your memories, would you still be you? Would your family agree?
+/reading/metaphysics/the-butterfly-effect/:
+  title: 'The Butterfly Effect: Tiny Causes, Huge Results'
+  idea: A world can be fully determined and still impossible to predict.
+  question: What tiny, chance moment ended up changing your life in a big way? Did it feel important at the time?
 /reading/epistemology/rationalism-vs-empiricism/:
   title: 'Rationalism vs. Empiricism: The Source of Truth'
   idea: Do we learn truth by pure thinking, or only through the senses?
@@ -202,6 +266,38 @@
   title: Knowing How vs. Knowing That
   idea: You know how to ride a bike but can't explain it. Not all knowledge fits in sentences.
   question: What is something you know how to do really well but would struggle to teach in words? How did you learn it?
+/reading/epistemology/the-value-of-curiosity/:
+  title: 'Curiosity: Why Want to Know?'
+  idea: Once called a vice, curiosity is the engine of every discovery.
+  question: What is a question you've wondered about since childhood but never looked into? What's stopped you?
+/reading/epistemology/what-is-truth/:
+  title: What Is Truth?
+  idea: 'Matching reality, fitting together, or what works: three answers to what makes something true.'
+  question: When people say "my truth," what do they usually mean? Is it the same kind of truth as "water boils at 100°C"?
+/reading/epistemology/knowing-the-past/:
+  title: 'History: Can We Really Know the Past?'
+  idea: History is built from fragments and points of view. How do we know anything about it?
+  question: What is one thing you learned about your own country's history at school that you later found was more complicated? Who told the first version, and why?
+/reading/epistemology/can-science-prove-anything/:
+  title: Can Science Prove Anything?
+  idea: Science doesn't prove like maths. What it gives us is evidence that corrects itself.
+  question: Is there a scientific finding you find hard to believe? What evidence would it take to convince you?
+/reading/epistemology/trusting-ai/:
+  title: Should You Trust What an AI Tells You?
+  idea: Fluent and confident isn't the same as right. How to weigh what an AI tells you.
+  question: When did a fluent, confident answer (from a person or a machine) turn out to be wrong? What clue could have warned you?
+/reading/epistemology/on-bullshit/:
+  title: 'On Bullshit: Worse Than Lying?'
+  idea: The liar hides the truth. The bullshitter doesn't care about it at all.
+  question: When did you last say something confidently without really knowing if it was true? Why did it feel easier than saying "I don't know"?
+/reading/epistemology/false-patterns/:
+  title: Seeing Patterns That Aren't There
+  idea: Our pattern-hungry brains find meaning in randomness. How to tell signal from noise.
+  question: Do you have a small superstition or lucky ritual? Do you believe it works? How would you test it?
+/reading/epistemology/cogito/:
+  title: 'I Think, Therefore I Am: The Search for Certainty'
+  idea: 'Doubt everything you can, and one thing remains: something is doing the doubting.'
+  question: Try Descartes' experiment. What is one thing you're absolutely, 100% certain of? Could any possible scenario make you wrong?
 /reading/the-mind/consciousness-and-qualia/:
   title: Consciousness and Qualia
   idea: Science can describe the brain, but can it explain what red feels like?
@@ -270,6 +366,38 @@
   title: Do You Know Your Own Mind?
   idea: We often don't know why we act, and invent convincing reasons afterwards.
   question: 'Think of a recent decision. What reasons would you give for it? Now ask: could something else have been doing the deciding?'
+/reading/the-mind/weakness-of-will/:
+  title: 'Weakness of Will: Why Do We Do What We Know Is Wrong?'
+  idea: Why we do what we know we shouldn't, and what actually helps.
+  question: What is one thing you keep doing even though you've decided not to? What "mast" could you tie yourself to?
+/reading/the-mind/imagination/:
+  title: 'Imagination: Seeing What Isn''t There'
+  idea: 'The power to see what isn''t there: for planning, empathy, science and art.'
+  question: 'What do you imagine most often: good futures or bad ones? How does it change how you feel today?'
+/reading/the-mind/is-the-mind-a-computer/:
+  title: Is Your Mind a Computer?
+  idea: Every era compares the mind to its best technology. Is the computer the right picture?
+  question: In what ways do you feel like a computer? In what ways do you feel nothing like one?
+/reading/the-mind/empathy/:
+  title: 'Empathy: Can You Feel What Others Feel?'
+  idea: Feeling what others feel is powerful, but biased. Is compassion the better guide?
+  question: Who do you find it easy to empathize with, and who is harder? What makes the difference?
+/reading/the-mind/loneliness/:
+  title: 'Loneliness: Why Disconnection Hurts'
+  idea: The painful gap between the connection you have and the connection you need.
+  question: When did you last feel truly understood by someone? What made that moment possible?
+/reading/the-mind/flow/:
+  title: 'Flow: Losing Yourself in What You Do'
+  idea: Time disappears and the self goes quiet when you're fully absorbed in a challenge.
+  question: When do you most often lose track of time? What would your life look like with more of that and less of the rest?
+/reading/the-mind/many-selves/:
+  title: Are You the Same Person Everywhere?
+  idea: You're different with family, friends and at work. Which one is the real you?
+  question: In which group do you feel most like yourself? What is it about those people that lets you be that way?
+/reading/the-mind/animal-intelligence/:
+  title: 'Animal Minds: Crows, Octopuses and Us'
+  idea: Crows, octopuses and chimps show intelligence isn't a ladder but many branches.
+  question: Which animal do you think is most underestimated? If you learned it could feel as much as you do, would you treat it differently?
 /reading/ethics/utilitarianism-vs-deontology/:
   title: 'The Heavyweights: Outcome vs. Duty'
   idea: Judge actions by their results, or by rules you must never break?
@@ -342,6 +470,38 @@
   title: Is It Wrong If No One Gets Hurt?
   idea: Can something be wrong if no one is ever harmed or finds out?
   question: Is there something you'd feel guilty doing even if no one would ever know or be hurt? Where do you think that feeling comes from?
+/reading/ethics/moral-dilemmas/:
+  title: 'Moral Dilemmas: When Every Choice Is Wrong'
+  idea: Sometimes every choice betrays something you care about.
+  question: Think of a time two things you cared about pulled in opposite directions. How did you decide? What did you feel about the side you didn't choose?
+/reading/ethics/is-kindness-weakness/:
+  title: Is Kindness a Weakness?
+  idea: Niceness avoids conflict. Kindness wants your good, and can take real strength.
+  question: Think of the kindest person you know. Are they weak, or strong? Have you ever confused being nice with being kind?
+/reading/ethics/gossip/:
+  title: 'Gossip: Is It Always Wrong?'
+  idea: 'Before you share it: is it true, is it kind, is it necessary?'
+  question: Think of the last piece of gossip you shared. Did it pass the "true, kind, necessary" test? How would you feel if it were about you?
+/reading/ethics/self-deception/:
+  title: 'Self-Deception: Lying to Yourself'
+  idea: How can you lie to yourself when you know the truth? We all manage it.
+  question: What is something you might be telling yourself because the truth would be uncomfortable? What would change if you admitted it?
+/reading/ethics/loyalty/:
+  title: 'Loyalty: How Far Should It Go?'
+  idea: Standing by people is a virtue, until it means covering up harm.
+  question: Has loyalty ever pulled you against honesty or fairness? What did you choose, and would you choose it again?
+/reading/ethics/is-it-wrong-to-be-rich/:
+  title: Is It Wrong to Be Rich?
+  idea: Is extreme wealth a fair reward or a moral problem? It may depend on how it's gained and used.
+  question: If you suddenly had a billion dollars, how much would you keep? How did you decide on that number?
+/reading/ethics/duties-to-yourself/:
+  title: Do You Have Duties to Yourself?
+  idea: Can you wrong yourself by wasting your talents or selling yourself short?
+  question: What is one promise you keep making to yourself and breaking? If a friend treated you that way, what would you say to them?
+/reading/ethics/lying-to-children/:
+  title: Is It Wrong to Lie to Children About Magic?
+  idea: 'Childhood magic: a gift of wonder, or a lesson that adults can''t be trusted?'
+  question: How did you feel when you found out the truth about a childhood myth? Would you do the same for a child in your life, or something different?
 /reading/politics/the-social-contract/:
   title: 'The Social Contract: Why We Have Laws'
   idea: We give up some freedom to the state in exchange for safety and order.
@@ -410,6 +570,38 @@
   title: 'Tolerance: Should We Tolerate the Intolerant?'
   idea: A society that tolerates everything may be destroyed by those who tolerate nothing.
   question: What is something you disagree with strongly but think others should still be free to do or say? Where would your tolerance stop?
+/reading/politics/borders/:
+  title: 'Borders: Should People Be Free to Move?'
+  idea: Birthplace shapes almost everything. Do countries have the right to keep people out?
+  question: If you had been born on the other side of a border, what would you think about this question?
+/reading/politics/revolution/:
+  title: 'Revolution: When Is It Right to Overthrow a Government?'
+  idea: When a government betrays its people, may they overthrow it? And at what cost?
+  question: At what point, if any, would you think it right to overthrow your own government? What would have to happen?
+/reading/politics/machiavelli/:
+  title: 'Machiavelli: Is It Better to Be Feared or Loved?'
+  idea: Better to be feared than loved? The man who described power as it really works.
+  question: Would you rather have a leader who is good but ineffective, or effective but willing to lie? Where would you draw the line?
+/reading/politics/is-taxation-theft/:
+  title: Is Taxation Theft?
+  idea: Taken by force, or the price of a society that makes earning possible?
+  question: If you could choose exactly what your taxes paid for, what would you fund first? What would you cut?
+/reading/politics/human-rights/:
+  title: 'Human Rights: Where Do They Come From?'
+  idea: Rights for being human. But who gave them, and what makes them real?
+  question: Which right would you defend even if every law in your country took it away? What makes you so sure it's a right?
+/reading/politics/climate-justice/:
+  title: 'Climate Change: Who Should Pay?'
+  idea: Those who polluted most often suffer least. What does fairness require?
+  question: What do you think is the fairest way to share the cost of climate change? Would you accept it if it cost you personally?
+/reading/politics/social-media-and-democracy/:
+  title: Social Media and Democracy
+  idea: It gave everyone a voice, and rewarded outrage. Is it good for self-government?
+  question: Has social media ever changed your mind about something important? Was it through good reasons, or through feeling?
+/reading/politics/merit/:
+  title: 'Merit: Do People Deserve What They Earn?'
+  idea: We say success goes to the talented and hard-working. How much of it is luck?
+  question: Think of something you achieved. How much was talent, how much effort, and how much help or luck? Does the answer change how you feel about it?
 /reading/aesthetics/what-is-art/:
   title: What is Art? (The Toilet Problem)
   idea: 'A signed urinal in a gallery forced the question: who decides what counts as art?'
@@ -478,6 +670,38 @@
   title: Can Something Ugly Be Beautiful?
   idea: Great art isn't always pretty. Why do we value what disturbs us?
   question: Is there a song, image or place you found ugly at first and later came to love? What changed?
+/reading/aesthetics/what-makes-a-good-story/:
+  title: What Makes a Good Story?
+  idea: Aristotle's 2,300-year-old guide to plot, twists and why stories matter.
+  question: If your life were a story, what chapter are you in right now? What would make a satisfying next chapter?
+/reading/aesthetics/dance/:
+  title: 'Dance: The Art That Disappears'
+  idea: The oldest art uses only the body, and vanishes the moment it ends.
+  question: When did you last dance, even alone? What did it feel like that words can't describe?
+/reading/aesthetics/why-poetry/:
+  title: Why Does Poetry Exist?
+  idea: Why not just say it plainly? What poetry can do that ordinary words can't.
+  question: Is there a line from a song or poem that has stuck with you for years? Why do you think those particular words, in that order, stayed?
+/reading/aesthetics/is-graffiti-art/:
+  title: Is Graffiti Art or Vandalism?
+  idea: The same painted wall can be a crime and a masterpiece. Who decides?
+  question: Is there a piece of street art or graffiti near you? Does it make the place better or worse? Who should decide?
+/reading/aesthetics/beauty-in-people/:
+  title: Is Beauty Only Skin-Deep?
+  idea: Looks open doors unfairly. The beauty we see in people we love runs deeper.
+  question: 'Think of someone who became more beautiful to you as you got to know them. What changed: them, or the way you saw them?'
+/reading/aesthetics/does-art-need-an-audience/:
+  title: Does Art Need an Audience?
+  idea: Emily Dickinson's poems sat in a drawer. Were they art yet?
+  question: Do you make anything (music, drawings, writing, food) just for yourself? Would it change if you knew others would see it?
+/reading/aesthetics/nostalgia/:
+  title: 'Nostalgia: Why the Past Looks Beautiful'
+  idea: Why the past glows in memory, and when longing for it becomes a trap.
+  question: What time in your life are you most nostalgic for? Was it really as good as you remember? What made it feel that way?
+/reading/aesthetics/silence/:
+  title: '4''33": Can Silence Be Music?'
+  idea: Four and a half minutes of 'silence' that turned out to be full of sound.
+  question: When was the last time you sat in near-silence on purpose? What did you hear that you usually miss?
 /reading/the-ancients/the-pre-socratics/:
   title: 'The Pre-Socratics: The First Scientists'
   idea: The first thinkers to explain nature without blaming the gods.
@@ -546,22 +770,82 @@
   title: 'Lucretius: A Universe of Atoms'
   idea: Everything is atoms and empty space, and knowing it can free you from fear.
   question: Does knowing that you're made of the same atoms as stars and oceans make you feel smaller, or more connected?
+/reading/the-ancients/the-trial-of-socrates/:
+  title: 'The Trial of Socrates: Dying for Questions'
+  idea: Athens sentenced its gadfly to death. He refused to stop asking questions.
+  question: What belief or value would you refuse to give up, even if it cost you a great deal? Have you ever examined it as carefully as Socrates would ask?
+/reading/the-ancients/epictetus/:
+  title: 'Epictetus: Free in Chains'
+  idea: Born a slave, he taught that no one can own your mind.
+  question: What is one thing upsetting you right now? Is it the event itself, or the story you're telling yourself about it?
+/reading/the-ancients/democritus/:
+  title: 'Democritus: The Laughing Philosopher'
+  idea: He imagined atoms 2,400 years early and laughed at human folly.
+  question: When something goes wrong today, can you find a way to laugh at it rather than despair? Does it change how it feels?
+/reading/the-ancients/plotinus/:
+  title: 'Plotinus: Returning to the One'
+  idea: All things flow from the One, and the soul longs to return.
+  question: What would you "chip away" from your life to let your best self show? What's stopping you?
+/reading/the-ancients/cicero/:
+  title: 'Cicero: Philosophy for Public Life'
+  idea: Rome's great orator asked how to be good in a corrupt republic, and paid with his life.
+  question: Have you ever been told something was "useful" even though it felt wrong? Was Cicero right that the usefulness was an illusion?
+/reading/the-ancients/seneca/:
+  title: 'Seneca: On the Shortness of Life'
+  idea: Life isn't short; we waste much of it. A 2,000-year-old warning about time.
+  question: If someone audited how you spent your time last week, what would surprise them most? What would you want to change?
+/reading/the-ancients/know-thyself/:
+  title: 'Know Thyself: The Oracle at Delphi'
+  idea: Two words carved at Delphi became the motto of philosophy.
+  question: What is one thing about yourself you've only recently understood? Who or what helped you see it?
+/reading/the-moderns/montaigne/:
+  title: 'Montaigne: What Do I Know?'
+  idea: '''What do I know?'' The man who invented the essay by writing honestly about himself.'
+  question: If you wrote one honest essay about yourself, what would its title be? What would you be afraid to include?
 /reading/the-moderns/descartes-spinoza-leibniz/:
   title: 'The Rationalists: Math and God'
   idea: Three thinkers who tried to explain the world through reason alone.
   question: Do you find comfort in the idea that everything happens for a reason (Leibniz/Spinoza)?
+/reading/the-moderns/spinoza/:
+  title: 'Spinoza: God or Nature'
+  idea: God and Nature are one, and freedom comes from understanding why things happen.
+  question: Is there something in your life that hurt less once you understood why it happened? What changed?
 /reading/the-moderns/locke-berkeley-hume/:
   title: 'The Empiricists: Experience is King'
   idea: Three thinkers who said all knowledge starts with experience.
   question: Hume says we feel things more than we think them. "Reason is the slave of the passions." Do you agree?
+/reading/the-moderns/leibniz/:
+  title: 'Leibniz: The Best of All Possible Worlds?'
+  idea: A perfect God must have made the best possible world, suffering included. Voltaire laughed.
+  question: When something bad happens, do you find comfort in the idea that "it's for the best"? Or does that feel like Pangloss?
+/reading/the-moderns/david-hume/:
+  title: 'David Hume: The Cheerful Skeptic'
+  idea: He doubted causation, the self and reason itself, then went to play backgammon.
+  question: Is there a big question that worries you when you think about it alone, but fades when you're with friends? Is that wisdom or avoidance?
+/reading/the-moderns/rousseau/:
+  title: 'Jean-Jacques Rousseau: Born Free, Everywhere in Chains'
+  idea: People are born good; comparison and property corrupt them. Can laws we make together set us free?
+  question: How much of what you want is really for yourself, and how much is about how others will see you?
+/reading/the-moderns/adam-smith/:
+  title: 'Adam Smith: More Than the Invisible Hand'
+  idea: The father of economics first wrote about sympathy and the conscience within.
+  question: When you buy something, do you ever think about the people who made it? Would Smith's "impartial spectator" approve of your choices?
 /reading/the-moderns/kant-the-bridge/:
   title: 'Immanuel Kant: The System Builder'
   idea: We never see the world as it is, only as our minds shape it.
   question: The world looks very different to a bat using sonar. Is their world less "real" than yours? Kant would say we are both just trapped in our own perceptions.
+/reading/the-moderns/kants-ethics/:
+  title: 'Kant''s Ethics: Act As If Everyone Did It'
+  idea: Ask what if everyone did it, and never treat people as mere tools.
+  question: Think of a small rule you break, like skipping a queue. What would happen if everyone did it? Does that change how you see it?
 /reading/the-moderns/mary-wollstonecraft/:
   title: 'Mary Wollstonecraft: The Rights of Woman'
   idea: Women only seemed less rational because they were denied an education.
   question: What abilities do people assume someone "naturally" lacks, when they may simply never have had the chance to learn?
+/reading/the-moderns/jeremy-bentham/:
+  title: 'Jeremy Bentham: The Happiness Calculator'
+  idea: Measure pleasure and pain, then reform every law for the greatest happiness.
+  question: If you had to choose one law to change to make the most people happier, what would it be? How would you measure whether it worked?
 /reading/the-moderns/hegel/:
   title: 'Hegel: History as a Great Argument'
   idea: Ideas and history move forward through conflict and what grows out of it.
@@ -578,6 +862,14 @@
   title: 'Søren Kierkegaard: The Leap'
   idea: The deepest commitments can't be proven first. At some point, you leap.
   question: What is one commitment in your life you couldn't fully justify with reasons, but chose anyway? Do you regret the leap?
+/reading/the-moderns/frederick-douglass/:
+  title: 'Frederick Douglass: The Path from Slavery to Freedom'
+  idea: He escaped slavery and found that freedom of mind began with learning to read.
+  question: What knowledge has most changed how free you feel? Is there something you've been kept from knowing?
+/reading/the-moderns/darwin-and-philosophy/:
+  title: Darwin's Dangerous Idea
+  idea: A biology book that changed how we think about design, humans and morality.
+  question: Does knowing that your capacity for kindness may have evolved make it feel less real to you, or more remarkable?
 /reading/the-moderns/nietzsche/:
   title: 'Friedrich Nietzsche: Dynamite'
   idea: With old certainties gone, we have to create our own values.
@@ -590,6 +882,10 @@
   title: 'Wittgenstein: The Limits of Language'
   idea: Words get their meaning from how we use them, and confusion starts when we forget.
   question: Is there a feeling you've had that words never quite captured? Did saying it "wrong" help or hurt?
+/reading/the-moderns/simone-weil/:
+  title: 'Simone Weil: The Rarest Form of Generosity'
+  idea: Attention is the rarest and purest form of generosity.
+  question: When did someone last give you their full, undivided attention? How did it feel? Who could you give that to this week?
 /reading/the-moderns/hannah-arendt/:
   title: 'Hannah Arendt: The Banality of Evil'
   idea: Great evil can come from ordinary people who simply stop thinking.
@@ -666,6 +962,38 @@
   title: How Much Is Enough?
   idea: 'We''re taught to want more. The wise have long said: learn what''s enough.'
   question: If you had "enough" right now, what would you stop chasing? What would you do instead?
+/reading/meaning-of-life/home/:
+  title: 'Belonging: What Makes a Place Home?'
+  idea: Home is more than a building. Why humans need roots, and how we make them.
+  question: Where or with whom do you feel most at home? What exactly creates that feeling?
+/reading/meaning-of-life/can-people-change/:
+  title: Can People Really Change?
+  idea: '''People never change,'' we say. Philosophers built whole teachings on the opposite.'
+  question: Who were you five years ago? What changed in you that you once thought never would?
+/reading/meaning-of-life/rituals/:
+  title: 'Rituals: Why We Need Ceremonies'
+  idea: Ceremonies, big and small, mark time, hold grief and joy, and bind us together.
+  question: What is one ritual in your life, big or small, that you'd hate to lose? What does it give you that a normal routine doesn't?
+/reading/meaning-of-life/patience/:
+  title: 'Patience: The Lost Art of Waiting'
+  idea: Trees, friendships, skills and healing can't be rushed. The lost art of waiting.
+  question: What in your life are you rushing that might need more time? What would change if you gave it that time?
+/reading/meaning-of-life/small-things/:
+  title: Meaning in Small Things
+  idea: Meaning often lives in ordinary moments, not grand purposes.
+  question: What small, ordinary moment from this past week would you most want to remember? Why that one?
+/reading/meaning-of-life/endings/:
+  title: 'Endings: Why Things Have to End'
+  idea: Everything ends. Would we really want it otherwise?
+  question: What ending in your life are you facing, or avoiding, right now? How could you mark it well?
+/reading/meaning-of-life/wonder/:
+  title: 'Wonder: Philosophy Begins Here'
+  idea: Philosophy begins in wonder. Can you learn to wonder at ordinary things again?
+  question: What is something ordinary that, if you really think about it, is completely astonishing? When did you last notice it?
+/reading/meaning-of-life/amor-fati/:
+  title: 'Amor Fati: Loving Your Life As It Is'
+  idea: Not just accepting your life, but loving it, hard parts included.
+  question: Think of something painful in your past that also shaped you in a way you value. Could you, even a little, be grateful it happened?
 /reading/meaning-of-life/the-meaning-of-life/:
   title: The Meaning of Life (Summary)
   idea: Philosophy doesn't hand you the meaning of life. It hands you the menu.
