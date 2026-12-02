@@ -4,28 +4,22 @@ layout: default
 {% assign volume = site.data.volumes | where: "id", page.volume_id | first %}
 {% assign articles = site.pages | where: "layout", "article" | where: "volume_id", page.volume_id | sort: "order" %}
 <div class="volume-page" style="--accent: {{ volume.color }}">
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="{{ '/' | relative_url }}">The library</a>
-    <span aria-hidden="true">/</span>
-    <span aria-current="page">{{ volume.title | escape }}</span>
-  </nav>
-  <header class="volume-intro">
-    <p class="volume-intro__number">Volume {{ volume.id | slice: 4, 2 }}</p>
+  <header class="band">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}#volumes">All volumes</a>
+    </nav>
     <h1>{{ volume.title | escape }}</h1>
-    <p class="volume-intro__description">{{ volume.description | escape }}</p>
+    <p class="band__lead">{{ volume.description | escape }}</p>
   </header>
-  <section class="chapter-section" aria-labelledby="chapter-heading">
-    <div class="section-heading">
-      <p class="section-index">Inside this volume</p>
-      <h2 id="chapter-heading">Read the chapters</h2>
-    </div>
+  <section aria-labelledby="chapter-heading">
+    <h2 id="chapter-heading" class="section-title">Read the chapters</h2>
     <ol class="chapter-list">
       {% for article in articles %}
+      {% assign entry = site.data.questions[article.url] %}
       <li>
-        <a class="article-link" href="{{ article.url | relative_url }}">
-          <span class="article-link__number">{{ article.order | prepend: '0' }}</span>
-          <span class="article-link__title">{{ article.title | escape }}</span>
-          <span class="article-link__mark" aria-hidden="true">↗</span>
+        <a class="chapter-link" href="{{ article.url | relative_url }}">
+          <span class="chapter-link__title">{{ article.title | escape }}</span>
+          {% if entry.question %}<span class="chapter-link__question">{{ entry.question | escape }}</span>{% endif %}
         </a>
       </li>
       {% endfor %}

@@ -14,16 +14,17 @@ layout: default
 {% assign next_index = current_index | plus: 1 %}
 {% assign previous_article = volume_articles[previous_index] %}
 {% assign next_article = volume_articles[next_index] %}
+{% assign head = content | split: '</h1>' | first %}
+{% assign body = content | remove_first: head | remove_first: '</h1>' %}
 <div class="article-page" style="--accent: {{ volume.color }}">
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href="{{ '/' | relative_url }}">The library</a>
-    <span aria-hidden="true">/</span>
-    <a href="{{ volume_url | relative_url }}">{{ volume.title | escape }}</a>
-    <span aria-hidden="true">/</span>
-    <span aria-current="page">{{ page.title | escape }}</span>
-  </nav>
+  <header class="band band--chapter">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="{{ volume_url | relative_url }}">{{ volume.title | escape }}</a>
+    </nav>
+    {{ head }}</h1>
+  </header>
   <article class="reading-article" data-volume-id="{{ page.volume_id | escape }}" data-order="{{ page.order }}">
-    {{ content }}
+    {{ body }}
   </article>
   <nav class="article-navigation" aria-label="Chapter navigation">
     {% if current_index > 0 and previous_article %}
@@ -32,12 +33,20 @@ layout: default
       <span class="article-navigation__title">{{ previous_article.title | escape }}</span>
     </a>
     {% else %}
-    <span class="article-navigation__spacer" aria-hidden="true"></span>
+    <a class="previous-article previous-article--volume" href="{{ volume_url | relative_url }}">
+      <span class="article-navigation__label">Back to</span>
+      <span class="article-navigation__title">{{ volume.title | escape }}</span>
+    </a>
     {% endif %}
     {% if next_article %}
     <a class="next-article" href="{{ next_article.url | relative_url }}">
       <span class="article-navigation__label">Next chapter</span>
       <span class="article-navigation__title">{{ next_article.title | escape }}</span>
+    </a>
+    {% else %}
+    <a class="next-article next-article--volume" href="{{ '/' | relative_url }}#volumes">
+      <span class="article-navigation__label">Finished this volume</span>
+      <span class="article-navigation__title">Choose the next one</span>
     </a>
     {% endif %}
   </nav>

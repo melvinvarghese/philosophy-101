@@ -1,9 +1,7 @@
 <header class="site-header">
-  <div class="site-header__inner">
-    <a class="site-brand" href="{{ '/' | relative_url }}">Philosophy 101</a>
-    <nav class="site-nav" aria-label="Primary navigation">
-      <a href="{{ '/' | relative_url }}">The library</a>
-      <a href="{{ site.repository_url }}">Repository</a>
-    </nav>
-  </div>
+  <a class="site-brand" href="{{ '/' | relative_url }}">Philosophy 101</a>
+  <nav class="site-nav" aria-label="Primary navigation">
+    <a href="{{ '/' | relative_url }}#volumes">All volumes</a>
+    <a class="button button--ink" href="{{ '/volumes/the-toolbox/' | relative_url }}">Start reading</a>
+  </nav>
 </header>

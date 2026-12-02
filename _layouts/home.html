@@ -1,55 +1,46 @@
 ---
 layout: default
 ---
-<div class="home-page">
-  <section class="home-hero" aria-labelledby="home-title">
-    <div class="home-hero__copy">
-      {{ content }}
-      <p class="home-hero__lead">Philosophy starts with the questions we keep returning to: what is real, what can we know, and how should we live?</p>
-      <a class="start-link" href="{{ '/volumes/the-toolbox/' | relative_url }}">
-        <span>Start with the Toolbox</span>
-        <span aria-hidden="true">↗</span>
-      </a>
-    </div>
-    <div class="home-hero__art" aria-hidden="true">
-      <span class="orbit orbit--outer"></span>
-      <span class="orbit orbit--inner"></span>
-      <span class="orbit-dot"></span>
-      <span class="orbit-core">?</span>
-    </div>
-  </section>
+{% assign first_volume = site.data.volumes | first %}
+<section class="hero" aria-labelledby="home-title">
+  <div class="hero__title">{{ content }}</div>
+  <div class="hero__actions">
+    <a class="button button--ink" href="{{ '/volumes/the-toolbox/' | relative_url }}">Start with logic</a>
+    <a class="button button--outline" href="#volumes">See all ten volumes</a>
+  </div>
+  {% assign sample = site.data.questions['/reading/metaphysics/determinism-vs-free-will/'] %}
+  <div class="ask" id="ask" style="--accent: {{ first_volume.color }}">
+    <h2 class="ask__heading">A question to think about</h2>
+    <p class="ask__question" id="ask-question">{{ sample.question | escape }}</p>
+    <p class="ask__links">
+      <a id="ask-link" href="{{ '/reading/metaphysics/determinism-vs-free-will/' | relative_url }}">Read the chapter</a>
+      <button class="button button--ink" id="ask-button" type="button" hidden>Ask me another</button>
+    </p>
+  </div>
+</section>
 
-  <section class="question-paths" aria-labelledby="question-heading">
-    <div class="section-heading">
-      <p class="section-index">Begin anywhere</p>
-      <h2 id="question-heading">Start with a question</h2>
-    </div>
-    <ul class="question-list">
-      {% for item in site.data.starting_questions %}
-      <li>
-        <a class="question-link" href="{{ item.destination | relative_url }}">{{ item.question | escape }}</a>
-      </li>
-      {% endfor %}
-    </ul>
-  </section>
+<section class="volumes" id="volumes" aria-labelledby="volumes-heading">
+  <h2 id="volumes-heading" class="section-title">Ten volumes, one idea at a time.</h2>
+  <div class="volume-grid">
+    {% for volume in site.data.volumes %}
+    {% assign chapters = site.pages | where: "layout", "article" | where: "volume_id", volume.id | sort: "order" %}
+    <section class="volume-card" style="--accent: {{ volume.color }}" aria-labelledby="vc-{{ volume.slug }}">
+      <h3 id="vc-{{ volume.slug }}"><a href="{{ '/volumes/' | append: volume.slug | append: '/' | relative_url }}">{{ volume.title | escape }}</a></h3>
+      <p class="volume-card__description">{{ volume.description | escape }}</p>
+      <ul class="volume-card__chapters">
+        {% for chapter in chapters %}
+        <li><a href="{{ chapter.url | relative_url }}">{{ chapter.title | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endfor %}
+  </div>
+</section>
 
-  <section class="volume-library" aria-labelledby="library-heading">
-    <div class="section-heading section-heading--library">
-      <div>
-        <p class="section-index">The library</p>
-        <h2 id="library-heading">Ten paths through philosophy</h2>
-      </div>
-      <p class="section-note">Read in order, or follow the subject that has your attention.</p>
-    </div>
-    <div class="volume-grid">
-      {% for volume in site.data.volumes %}
-      <a class="volume-card" style="--accent: {{ volume.color }}" href="{{ '/volumes/' | append: volume.slug | append: '/' | relative_url }}" aria-label="Volume {{ forloop.index }}: {{ volume.title | escape }}. {{ volume.description | escape }}">
-        <span class="volume-card__number">Volume {{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
-        <span class="volume-card__title">{{ volume.title | escape }}</span>
-        <span class="volume-card__description">{{ volume.description | escape }}</span>
-        <span class="volume-card__mark" aria-hidden="true">↗</span>
-      </a>
-      {% endfor %}
-    </div>
-  </section>
-</div>
+<section class="statement" aria-labelledby="statement-heading">
+  <h2 id="statement-heading" class="section-title">What is philosophy?</h2>
+  <p>It is careful thinking about big questions. Here every idea gets one page, one everyday example and one question to answer for yourself.</p>
+</section>
+
+<script type="application/json" id="question-data">[{% for item in site.data.questions %}{% if item[1].question %}{"url": {{ item[0] | relative_url | jsonify }}, "question": {{ item[1].question | jsonify }}}{% unless forloop.last %},{% endunless %}{% endif %}{% endfor %}]</script>
+<script src="{{ '/assets/js/ask.js' | relative_url }}" defer></script>
