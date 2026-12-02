@@ -14,7 +14,7 @@ layout: default
 {% assign next_index = current_index | plus: 1 %}
 {% assign previous_article = volume_articles[previous_index] %}
 {% assign next_article = volume_articles[next_index] %}
-<div class="article-page">
+<div class="article-page" style="--accent: {{ volume.color }}">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="{{ '/' | relative_url }}">The library</a>
     <span aria-hidden="true">/</span>

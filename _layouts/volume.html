@@ -3,7 +3,7 @@ layout: default
 ---
 {% assign volume = site.data.volumes | where: "id", page.volume_id | first %}
 {% assign articles = site.pages | where: "layout", "article" | where: "volume_id", page.volume_id | sort: "order" %}
-<div class="volume-page">
+<div class="volume-page" style="--accent: {{ volume.color }}">
   <nav class="breadcrumb" aria-label="Breadcrumb">
     <a href="{{ '/' | relative_url }}">The library</a>
     <span aria-hidden="true">/</span>
