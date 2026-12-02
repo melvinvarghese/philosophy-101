@@ -1,60 +1,80 @@
 - id: vol-01-the-toolbox
+  number: 1
   title: The Toolbox
   slug: the-toolbox
-  color: "#ff7a59"
+  color: "#c2471f"
+  ink: "#ffffff"
   description: "Start here. Logic, arguing, and how to think."
   source_dir: Vol-01-The-Toolbox
 - id: vol-02-metaphysics
+  number: 2
   title: Metaphysics
   slug: metaphysics
-  color: "#6ea8ff"
+  color: "#2c4aa8"
+  ink: "#ffffff"
   description: "The weird stuff. God, simulations, and reality."
   source_dir: Vol-02-Metaphysics
 - id: vol-03-epistemology
+  number: 3
   title: Epistemology
   slug: epistemology
-  color: "#4cc9f0"
+  color: "#0f6f78"
+  ink: "#ffffff"
   description: "Knowledge. Truth, science, and skepticism."
   source_dir: Vol-03-Epistemology
 - id: vol-04-the-mind
+  number: 4
   title: The Mind
   slug: the-mind
-  color: "#ff5d8f"
+  color: "#f08fae"
+  ink: "#1d1d1b"
   description: "Consciousness, AI, and the Self."
   source_dir: Vol-04-The-Mind
 - id: vol-05-ethics
+  number: 5
   title: Ethics
   slug: ethics
-  color: "#3ddc84"
+  color: "#2e7a49"
+  ink: "#ffffff"
   description: "Right, wrong, and the gray areas."
   source_dir: Vol-05-Ethics
 - id: vol-06-politics
+  number: 6
   title: Politics
   slug: politics
-  color: "#ffa03a"
+  color: "#9e2236"
+  ink: "#ffffff"
   description: "Power, justice, and freedom."
   source_dir: Vol-06-Politics
 - id: vol-07-aesthetics
+  number: 7
   title: Aesthetics
   slug: aesthetics
-  color: "#ffd84d"
+  color: "#efc03f"
+  ink: "#1d1d1b"
   description: "Art, beauty, and horror."
   source_dir: Vol-07-Aesthetics
 - id: vol-08-the-ancients
+  number: 8
   title: The Ancients
   slug: the-ancients
-  color: "#e0c08c"
+  color: "#5d4187"
+  ink: "#ffffff"
   description: "Where it all began (Greeks, Romans, etc.)."
   source_dir: Vol-08-The-Ancients
 - id: vol-09-the-moderns
+  number: 9
   title: The Moderns
   slug: the-moderns
-  color: "#2ec4b6"
+  color: "#283d4d"
+  ink: "#ffffff"
   description: "The thinkers who built the modern world."
   source_dir: Vol-09-The-Moderns
 - id: vol-10-meaning-of-life
+  number: 10
   title: The Search for Meaning
   slug: meaning-of-life
-  color: "#b5e853"
+  color: "#a8d15a"
+  ink: "#1d1d1b"
   description: "Existentialism, Nihilism, and Eastern Wisdom."
   source_dir: Vol-10-Meaning-of-Life

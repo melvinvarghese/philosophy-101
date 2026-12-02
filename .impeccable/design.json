@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T04:21:23+00:00",
+  "title": "Design System: Philosophy 101",
+  "extensions": {
+    "colorMeta": {
+      "table": {
+        "role": "neutral",
+        "displayName": "Grey Table",
+        "canonical": "oklch(92.3% 0.004 237)",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#222426",
+          "#3e4042",
+          "#5b5e60",
+          "#7e8182",
+          "#a2a5a7",
+          "#c8cbcd",
+          "#eceff1"
+        ]
+      },
+      "stock-white": {
+        "role": "neutral",
+        "displayName": "Card White",
+        "canonical": "oklch(99.4% 0.001 106)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242423",
+          "#40403f",
+          "#5e5e5d",
+          "#80807f",
+          "#a4a4a4",
+          "#cacac9",
+          "#eeeeed"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Card Ink",
+        "canonical": "oklch(23.0% 0.004 107)",
+        "tonalRamp": [
+          "#0b0b09",
+          "#242422",
+          "#40403e",
+          "#5e5e5b",
+          "#80807e",
+          "#a5a5a2",
+          "#cbcbc8",
+          "#efefec"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Slate Muted",
+        "canonical": "oklch(42.5% 0.012 253)",
+        "tonalRamp": [
+          "#080b10",
+          "#20242a",
+          "#3b4046",
+          "#595e64",
+          "#7b8187",
+          "#9fa5ac",
+          "#c5cbd2",
+          "#e9eff6"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Table Rule",
+        "canonical": "oklch(86.7% 0.007 234)",
+        "tonalRamp": [
+          "#080c0e",
+          "#212527",
+          "#3c4043",
+          "#5a5e61",
+          "#7c8184",
+          "#a1a5a8",
+          "#c6cbce",
+          "#eaeff2"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Faint Tint",
+        "canonical": "oklch(95.4% 0.003 229)",
+        "tonalRamp": [
+          "#0a0b0c",
+          "#232425",
+          "#3e4041",
+          "#5c5e5f",
+          "#7f8081",
+          "#a3a5a6",
+          "#c9cbcc",
+          "#edeff0"
+        ]
+      },
+      "stock-toolbox": {
+        "role": "primary",
+        "displayName": "Fiery Clay (Vol 1, The Toolbox)",
+        "canonical": "oklch(56.2% 0.166 37)",
+        "tonalRamp": [
+          "#210000",
+          "#4f0000",
+          "#810000",
+          "#a62b00",
+          "#cf532d",
+          "#e98668",
+          "#f6baa8",
+          "#fdeae4"
+        ]
+      },
+      "stock-metaphysics": {
+        "role": "primary",
+        "displayName": "Metaphysics Cobalt (Vol 2; default stock)",
+        "canonical": "oklch(44.4% 0.155 267)",
+        "tonalRamp": [
+          "#020726",
+          "#0b1b59",
+          "#1a3490",
+          "#3555b4",
+          "#557adc",
+          "#82a2f1",
+          "#b6caf9",
+          "#e8effe"
+        ]
+      },
+      "stock-epistemology": {
+        "role": "primary",
+        "displayName": "Deep Lagoon Teal (Vol 3)",
+        "canonical": "oklch(49.6% 0.081 205)",
+        "tonalRamp": [
+          "#000f12",
+          "#002c32",
+          "#004b54",
+          "#046a73",
+          "#3a8e97",
+          "#74b1b8",
+          "#b0d2d6",
+          "#e6f1f2"
+        ]
+      },
+      "stock-mind": {
+        "role": "primary",
+        "displayName": "Candy Pink (Vol 4, dark ink)",
+        "canonical": "oklch(76.0% 0.122 360)",
+        "tonalRamp": [
+          "#1b020a",
+          "#430a22",
+          "#6f1a3d",
+          "#923b5b",
+          "#ba5e7d",
+          "#d68ba2",
+          "#eabcc9",
+          "#f9eaee"
+        ]
+      },
+      "stock-ethics": {
+        "role": "primary",
+        "displayName": "Field Green (Vol 5)",
+        "canonical": "oklch(51.9% 0.108 152)",
+        "tonalRamp": [
+          "#001003",
+          "#002e0f",
+          "#004f21",
+          "#206e3e",
+          "#489360",
+          "#7cb48b",
+          "#b4d4bc",
+          "#e7f2ea"
+        ]
+      },
+      "stock-politics": {
+        "role": "primary",
+        "displayName": "Garnet (Vol 6)",
+        "canonical": "oklch(46.3% 0.159 18)",
+        "tonalRamp": [
+          "#200003",
+          "#4e000d",
+          "#7f001e",
+          "#a4283b",
+          "#cd505c",
+          "#e88387",
+          "#f6b8b9",
+          "#fde9e9"
+        ]
+      },
+      "stock-aesthetics": {
+        "role": "primary",
+        "displayName": "Mustard Gold (Vol 7, dark ink)",
+        "canonical": "oklch(82.8% 0.149 88)",
+        "tonalRamp": [
+          "#160800",
+          "#391d00",
+          "#603500",
+          "#805500",
+          "#a57800",
+          "#c3a044",
+          "#ddc999",
+          "#f4eedf"
+        ]
+      },
+      "stock-ancients": {
+        "role": "primary",
+        "displayName": "Tyrian Violet (Vol 8)",
+        "canonical": "oklch(44.0% 0.114 300)",
+        "tonalRamp": [
+          "#0f061c",
+          "#2b1845",
+          "#4a2e72",
+          "#684c93",
+          "#8b6fba",
+          "#ad98d5",
+          "#cfc4e7",
+          "#f0ecf8"
+        ]
+      },
+      "stock-moderns": {
+        "role": "primary",
+        "displayName": "Slate Navy (Vol 9)",
+        "canonical": "oklch(35.0% 0.039 242)",
+        "tonalRamp": [
+          "#060c11",
+          "#182631",
+          "#2d4253",
+          "#4a6172",
+          "#6c8496",
+          "#95a7b6",
+          "#c1ccd5",
+          "#ebeff2"
+        ]
+      },
+      "stock-meaning": {
+        "role": "primary",
+        "displayName": "Spring Lime (Vol 10, dark ink)",
+        "canonical": "oklch(80.7% 0.154 126)",
+        "tonalRamp": [
+          "#050f00",
+          "#172b00",
+          "#2c4b00",
+          "#496b00",
+          "#6a8f00",
+          "#92b25a",
+          "#c0d3a2",
+          "#ebf1e2"
+        ]
+      },
+      "stock-ink-light": {
+        "role": "primary",
+        "displayName": "Stock Ink White",
+        "canonical": "oklch(100.0% 0.000 90)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#808080",
+          "#a4a4a4",
+          "#cacaca",
+          "#eeeeee"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Home headline; volume hero title and number."
+      },
+      "question": {
+        "displayName": "Question",
+        "purpose": "The dealt question card; always the largest type on a chapter page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Chapter title on the reading card; large section titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Chapter-card, deck, next-card and prose heading titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading prose in a 36rem column on Card White."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Corner indices and number badges, tabular numerals."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-rest",
+        "value": "0 1px 2px rgb(24 30 36 / 0.1), 0 14px 32px -14px rgb(24 30 36 / 0.32)",
+        "purpose": "Every card at rest; quiet button."
+      },
+      {
+        "name": "card-lift",
+        "value": "0 2px 4px rgb(24 30 36 / 0.1), 0 22px 40px -16px rgb(24 30 36 / 0.38)",
+        "purpose": "Hover on linked cards and the quiet button."
+      },
+      {
+        "name": "under-card",
+        "value": "0 1px 2px rgb(24 30 36 / 0.12), 0 8px 18px -12px rgb(24 30 36 / 0.3)",
+        "purpose": "Stock cards fanned beneath a deck."
+      },
+      {
+        "name": "button",
+        "value": "0 1px 2px rgb(24 30 36 / 0.2), 0 8px 18px -10px rgb(24 30 36 / 0.5)",
+        "purpose": "Ink primary button at rest."
+      },
+      {
+        "name": "button-hover",
+        "value": "0 2px 4px rgb(24 30 36 / 0.2), 0 14px 24px -12px rgb(24 30 36 / 0.55)",
+        "purpose": "Ink primary button on hover."
+      },
+      {
+        "name": "chip",
+        "value": "0 1px 2px rgb(24 30 36 / 0.15)",
+        "purpose": "Deck chip contact shadow."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All transitions and the deal animation."
+      },
+      {
+        "name": "button-lift",
+        "value": "220ms",
+        "purpose": "Button rise and shadow change."
+      },
+      {
+        "name": "card-lift",
+        "value": "240ms",
+        "purpose": "Chapter and next card hover lift."
+      },
+      {
+        "name": "deal",
+        "value": "560ms",
+        "purpose": "Home question card re-deal: slides in from translate(2.5rem,-0.75rem) rotate(8deg) at 0.2 opacity to rotate(-2deg)."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "none",
+        "purpose": "prefers-reduced-motion removes all animation and transition."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "56rem"
+      },
+      {
+        "name": "phone",
+        "value": "38rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink tile button for the main action on a page.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Start with logic</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:3rem;padding:.7rem 1.35rem;border:0;border-radius:14px;background:var(--ink,#1d1d1b);color:var(--stock-white,#fdfdfc);font:700 1.05rem/1.2 \"Bricolage Grotesque\",\"Segoe UI\",system-ui,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 1px 2px rgb(24 30 36 / .2),0 8px 18px -10px rgb(24 30 36 / .5);transition:transform 220ms cubic-bezier(.16,1,.3,1),box-shadow 220ms cubic-bezier(.16,1,.3,1)}.ds-btn:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgb(24 30 36 / .2),0 14px 24px -12px rgb(24 30 36 / .55)}.ds-btn:active{transform:translateY(0)}.ds-btn:focus-visible{outline:3px solid #1d1d1b;outline-offset:3px}"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "White card-stock button for secondary actions such as Draw another card.",
+      "html": "<button class=\"ds-btn-quiet\" type=\"button\">Draw another card</button>",
+      "css": ".ds-btn-quiet{display:inline-flex;align-items:center;min-height:3rem;padding:.7rem 1.35rem;border:0;border-radius:14px;background:#fdfdfc;color:#1d1d1b;font:700 1.05rem/1.2 \"Bricolage Grotesque\",\"Segoe UI\",system-ui,sans-serif;cursor:pointer;box-shadow:0 1px 2px rgb(24 30 36 / .1),0 14px 32px -14px rgb(24 30 36 / .32);transition:transform 220ms cubic-bezier(.16,1,.3,1),box-shadow 220ms cubic-bezier(.16,1,.3,1)}.ds-btn-quiet:hover{transform:translateY(-2px);box-shadow:0 2px 4px rgb(24 30 36 / .1),0 22px 40px -16px rgb(24 30 36 / .38)}.ds-btn-quiet:focus-visible{outline:3px solid #1d1d1b;outline-offset:3px}"
+    },
+    {
+      "name": "Question Card",
+      "kind": "custom",
+      "refersTo": "question-card",
+      "description": "The dealt question in the volume stock, tilted, with playing-card corner indices.",
+      "html": "<div class=\"ds-table\"><section class=\"ds-qcard\"><span class=\"ds-idx\">4.2<span class=\"ds-pip\"></span></span><p class=\"ds-q\">When a chatbot answers you fluently, does it understand you?</p><span class=\"ds-idx ds-idx--flip\">4.2<span class=\"ds-pip\"></span></span></section></div>",
+      "css": ".ds-table{background:#e3e6e8;padding:2rem}.ds-qcard{--stock:#f08fae;--stock-ink:#1d1d1b;position:relative;padding:3.25rem 2rem 3.5rem;border-radius:22px;background:var(--stock);color:var(--stock-ink);box-shadow:0 1px 2px rgb(24 30 36 / .1),0 14px 32px -14px rgb(24 30 36 / .32);transform:rotate(-1.4deg)}.ds-q{margin:0;font:700 2.25rem/1.1 \"Bricolage Grotesque\",\"Segoe UI\",system-ui,sans-serif;letter-spacing:-.03em;text-wrap:balance}.ds-idx{position:absolute;top:1rem;left:1.15rem;display:flex;flex-direction:column;align-items:center;gap:.35rem;font:800 .95rem/1 \"Bricolage Grotesque\",system-ui,sans-serif;font-variant-numeric:tabular-nums}.ds-idx--flip{top:auto;left:auto;right:1.15rem;bottom:1rem;transform:rotate(180deg)}.ds-pip{width:.6rem;height:.6rem;border-radius:2px;background:var(--stock-ink);transform:rotate(45deg)}"
+    },
+    {
+      "name": "Reading Card",
+      "kind": "card",
+      "refersTo": "reading-card",
+      "description": "White card face holding the chapter title and prose.",
+      "html": "<div class=\"ds-table\"><article class=\"ds-read\"><span class=\"ds-ridx\">4.2<span class=\"ds-rpip\"></span></span><h1>The Chinese Room</h1><p>Imagine a man locked in a room. He doesn't speak Chinese. He has a rule book.</p></article></div>",
+      "css": ".ds-table{background:#e3e6e8;padding:2rem}.ds-read{--stock:#f08fae;position:relative;padding:3.25rem 2rem 3.5rem;border-radius:22px;background:#fdfdfc;color:#1d1d1b;box-shadow:0 1px 2px rgb(24 30 36 / .1),0 14px 32px -14px rgb(24 30 36 / .32);font:400 1.125rem/1.6 \"Atkinson Hyperlegible\",\"Segoe UI\",system-ui,sans-serif}.ds-read h1{margin:0 0 1.75rem;max-width:20ch;font:800 2.2rem/1.04 \"Bricolage Grotesque\",system-ui,sans-serif;letter-spacing:-.03em}.ds-read p{margin:0;max-width:36rem}.ds-ridx{position:absolute;top:1rem;left:1.15rem;display:flex;flex-direction:column;align-items:center;gap:.35rem;font:800 .95rem/1 \"Bricolage Grotesque\",system-ui,sans-serif}.ds-rpip{width:.6rem;height:.6rem;border-radius:2px;background:var(--stock);transform:rotate(45deg)}"
+    },
+    {
+      "name": "Deck",
+      "kind": "card",
+      "refersTo": "deck",
+      "description": "A volume on the home grid: white top card with two stock cards fanned beneath.",
+      "html": "<div class=\"ds-table\"><div class=\"ds-stack\"><div class=\"ds-deck\"><span class=\"ds-num\">2</span><h3>Metaphysics</h3><p>The weird stuff. God, simulations, and reality.</p></div></div></div>",
+      "css": ".ds-table{background:#e3e6e8;padding:2.5rem 2rem}.ds-stack{--stock:#2c4aa8;--stock-ink:#fff;position:relative;isolation:isolate;display:flex}.ds-stack::before,.ds-stack::after{content:\"\";position:absolute;inset:0;z-index:-1;border-radius:22px;background:var(--stock);box-shadow:0 1px 2px rgb(24 30 36 / .12),0 8px 18px -12px rgb(24 30 36 / .3);transform:translate(5px,-7px) rotate(2.2deg)}.ds-stack::after{z-index:-2;background:color-mix(in srgb,var(--stock) 62%,#fdfdfc);transform:translate(-4px,-11px) rotate(-1.8deg)}.ds-deck{position:relative;width:100%;padding:1.6rem 1.5rem 1.5rem;border-radius:22px;background:#fdfdfc;color:#1d1d1b;box-shadow:0 1px 2px rgb(24 30 36 / .1),0 14px 32px -14px rgb(24 30 36 / .32)}.ds-deck h3{margin:0;padding-right:3rem;font:800 1.7rem/1.05 \"Bricolage Grotesque\",system-ui,sans-serif;letter-spacing:-.03em}.ds-deck p{margin:.6rem 0 0;color:#4a4f55;font:1rem/1.45 \"Atkinson Hyperlegible\",system-ui,sans-serif}.ds-num{position:absolute;top:1.25rem;right:1.25rem;min-width:2.4rem;padding:.3rem .5rem;border-radius:10px;background:var(--stock);color:var(--stock-ink);font:800 1.35rem/1 \"Bricolage Grotesque\",system-ui,sans-serif;text-align:center}"
+    },
+    {
+      "name": "Chapter Card",
+      "kind": "card",
+      "refersTo": "chapter-card",
+      "description": "Linked chapter in a volume's list; lifts and tilts slightly on hover.",
+      "html": "<div class=\"ds-table\"><a class=\"ds-ccard\" href=\"#\"><span class=\"ds-ctag\">4.2</span><span class=\"ds-ctitle\">The Chinese Room: Can AI Understand?</span><span class=\"ds-cq\">Does a chatbot understand you?</span></a></div>",
+      "css": ".ds-table{background:#e3e6e8;padding:2rem}.ds-ccard{--stock:#f08fae;--stock-ink:#1d1d1b;display:grid;gap:.5rem;padding:1.35rem 1.5rem 1.5rem;border-radius:18px;background:#fdfdfc;color:#1d1d1b;text-decoration:none;box-shadow:0 1px 2px rgb(24 30 36 / .1),0 14px 32px -14px rgb(24 30 36 / .32);transition:transform 240ms cubic-bezier(.16,1,.3,1),box-shadow 240ms cubic-bezier(.16,1,.3,1)}.ds-ccard:hover{transform:translateY(-3px) rotate(-.4deg);box-shadow:0 2px 4px rgb(24 30 36 / .1),0 22px 40px -16px rgb(24 30 36 / .38)}.ds-ccard:hover .ds-ctitle{text-decoration:underline}.ds-ccard:focus-visible{outline:3px solid #1d1d1b;outline-offset:3px}.ds-ctag{justify-self:start;padding:.2rem .55rem;border-radius:8px;background:var(--stock);color:var(--stock-ink);font:800 .9rem/1.3 \"Bricolage Grotesque\",system-ui,sans-serif}.ds-ctitle{font:700 1.4rem/1.2 \"Bricolage Grotesque\",system-ui,sans-serif;letter-spacing:-.02em}.ds-cq{color:#4a4f55;font:italic 1.02rem/1.5 \"Atkinson Hyperlegible\",system-ui,sans-serif}"
+    },
+    {
+      "name": "Next Card",
+      "kind": "card",
+      "refersTo": "next-card",
+      "description": "Previous/next chapter navigation as small white cards.",
+      "html": "<div class=\"ds-table\"><a class=\"ds-next\" href=\"#\"><span class=\"ds-nl\">Draw the next card</span><span class=\"ds-nt\">Panpsychism: Is Everything Conscious?</span></a></div>",
+      "css": ".ds-table{background:#e3e6e8;padding:2rem}.ds-next{display:grid;gap:.3rem;padding:1.15rem 1.35rem 1.3rem;border-radius:16px;background:#fdfdfc;color:#1d1d1b;text-decoration:none;text-align:right;box-shadow:0 1px 2px rgb(24 30 36 / .1),0 14px 32px -14px rgb(24 30 36 / .32);transition:transform 240ms cubic-bezier(.16,1,.3,1),box-shadow 240ms cubic-bezier(.16,1,.3,1)}.ds-next:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgb(24 30 36 / .1),0 22px 40px -16px rgb(24 30 36 / .38)}.ds-next:hover .ds-nt{text-decoration:underline}.ds-next:focus-visible{outline:3px solid #1d1d1b;outline-offset:3px}.ds-nl{color:#4a4f55;font:600 .95rem/1.3 \"Bricolage Grotesque\",system-ui,sans-serif}.ds-nt{font:700 1.15rem/1.25 \"Bricolage Grotesque\",system-ui,sans-serif;letter-spacing:-.015em}"
+    },
+    {
+      "name": "Deck Chip",
+      "kind": "chip",
+      "refersTo": "deck-chip",
+      "description": "Volume breadcrumb pill on chapter pages.",
+      "html": "<div class=\"ds-table\"><a class=\"ds-chip\" href=\"#\"><span class=\"ds-chipn\">4</span>The Mind</a></div>",
+      "css": ".ds-table{background:#e3e6e8;padding:2rem}.ds-chip{--stock:#f08fae;--stock-ink:#1d1d1b;display:inline-flex;align-items:center;gap:.55rem;padding:.3rem .95rem .3rem .3rem;border-radius:999px;background:var(--stock);color:var(--stock-ink);font:700 1rem/1.2 \"Bricolage Grotesque\",system-ui,sans-serif;text-decoration:none;box-shadow:0 1px 2px rgb(24 30 36 / .15)}.ds-chip:hover{text-decoration:underline}.ds-chip:focus-visible{outline:3px solid #1d1d1b;outline-offset:3px}.ds-chipn{display:inline-grid;place-items:center;width:1.75rem;height:1.75rem;border-radius:50%;background:var(--stock-ink);color:var(--stock);font-size:.9rem}"
+    },
+    {
+      "name": "Site Header",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Slim header: two-card brand mark and wordmark, one nav link.",
+      "html": "<header class=\"ds-head\"><a class=\"ds-brand\" href=\"#\"><svg width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" aria-hidden=\"true\"><rect x=\"9\" y=\"3\" width=\"17\" height=\"23\" rx=\"3.5\" transform=\"rotate(12 17.5 14.5)\" fill=\"#2c4aa8\"/><rect x=\"6\" y=\"5\" width=\"17\" height=\"23\" rx=\"3.5\" fill=\"#c2471f\" stroke=\"#e3e6e8\" stroke-width=\"1.5\"/></svg>Philosophy 101</a><nav><a href=\"#\">All volumes</a></nav></header>",
+      "css": ".ds-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:4.75rem;padding-inline:1.5rem;background:#e3e6e8;color:#1d1d1b}.ds-brand{display:inline-flex;align-items:center;gap:.6rem;font:800 1.25rem/1 \"Bricolage Grotesque\",system-ui,sans-serif;letter-spacing:-.02em;color:inherit;text-decoration:none}.ds-head nav a{padding:.5rem .2rem;font:600 1rem/1 \"Bricolage Grotesque\",system-ui,sans-serif;color:inherit;text-decoration:none}.ds-head nav a:hover{text-decoration:underline}.ds-head a:focus-visible{outline:3px solid #1d1d1b;outline-offset:3px;border-radius:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Question Deck",
+    "overview": "Every chapter is a card you draw. The site is a cool grey table with cards laid on it: the explanation is printed on a white card face, and the chapter's question is a second card, dealt on top in its volume's own coloured stock and set in the biggest type on the page. A volume is a deck, shown as a white top card with two cards of its stock fanned out underneath. Navigation speaks the same language: \"Draw the next card\", \"Back to the deck\".\n\nDensity is low and the pace is one idea at a time. Reading text lives on white card stock in a column of about 65 characters; colour is reserved for questions and for marking which deck you are in. Depth comes from real card physics (soft two-layer shadows, a slight tilt on a dealt card, a small lift on hover), never from outlines or flat blocks. Each card carries playing-card corner indices (volume.chapter, such as 4.2) top-left and rotated bottom-right, with a small diamond pip in the stock colour.\n\nThe system refuses the course and docs default: no sidebar, no bare white column on a white page, no tinted callout boxes, and none of the previous flat, saturated full-bleed blocks.",
+    "keyCharacteristics": [
+      "Cool grey table, white card faces, ten deep volume stocks each paired with its own ink.",
+      "Bricolage Grotesque for titles, questions, indices and controls; Atkinson Hyperlegible for reading.",
+      "Rounded card stock with soft two-layer shadows; only dealt cards tilt.",
+      "Playing-card corner indices (volume.chapter plus diamond pip) replace labels and eyebrows.",
+      "The question card is always the largest type on a chapter page."
+    ],
+    "rules": [
+      {
+        "name": "The One Stock Per Deck Rule",
+        "body": "A page or deck uses exactly one volume stock, set as `--stock` / `--stock-ink` on its container. Never mix two volume stocks inside one card or one chapter page. The only place two stocks share space is the brand mark (Toolbox over Metaphysics) and the home deck grid, where each deck carries its own.",
+        "section": "colors"
+      },
+      {
+        "name": "The White Face Rule",
+        "body": "Long reading text sits on Card White only. Volume stock carries questions, titles, numbers and the volume intro line, never a body of prose.",
+        "section": "colors"
+      },
+      {
+        "name": "The Question Is Biggest Rule",
+        "body": "On a chapter page the question card's type outranks the chapter title (3.25rem against 2.6rem at the top of the clamp). Nothing else on the page may approach it.",
+        "section": "typography"
+      },
+      {
+        "name": "The Index, Not Eyebrow Rule",
+        "body": "Cards identify themselves with the volume.chapter corner index and pip, never with a small label or kicker above the title.",
+        "section": "typography"
+      },
+      {
+        "name": "The Dealt Card Tilts Rule",
+        "body": "Rotation belongs to cards that were dealt: the home drawn card (-2deg), the chapter question card (-1.4deg, -1deg on phones), the draw pile (7deg) and the fanned under-cards (about 2deg). Reading cards, decks and navigation cards sit square; a linked chapter card may tilt -0.4deg only while hovered.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Same Shadow Colour Rule",
+        "body": "Every shadow is cool slate `rgb(24 30 36)` at varying alpha; never pure black, never coloured, never a hard offset.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Smaller Card, Smaller Corner Rule",
+        "body": "A nested or smaller element never takes a larger radius than the card it belongs to.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "**Do** set `--stock` and `--stock-ink` on the page or deck container from `_data/volumes.yml` and let every stock-coloured part inherit them.",
+      "**Do** give every card the Card Rest shadow and a radius from the card scale (22 / 18 / 16px); lift linked cards 3px to Card Lift on hover.",
+      "**Do** mark each card with its volume.chapter corner index and diamond pip, top-left and rotated 180deg bottom-right.",
+      "**Do** keep the question card the largest type on a chapter page, in Bricolage 700 on the volume stock.",
+      "**Do** keep reading text in Atkinson Hyperlegible on Card White within a 36rem column.",
+      "**Do** use the ease-out curve (`cubic-bezier(0.16, 1, 0.3, 1)`) at 220 to 240ms for lifts, and drop all motion under `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "**Don't** add a sidebar, a docs-style white column on a white page, or tinted callout boxes for notes; Faint Tint fills are for quotations and code only.",
+      "**Don't** return to flat, saturated full-width colour blocks; volume colour always arrives as a rounded card of stock.",
+      "**Don't** put a paragraph of reading text on a volume stock.",
+      "**Don't** add eyebrows or kickers above titles; the corner index already says where a card belongs.",
+      "**Don't** use hard offset shadows, black shadows, or outlines around cards.",
+      "**Don't** tilt reading cards, decks or navigation cards at rest; tilt is reserved for dealt cards.",
+      "**Don't** add points, streaks, badges or other gamified progress devices."
+    ]
+  }
+}

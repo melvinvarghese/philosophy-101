@@ -14,39 +14,59 @@ layout: default
 {% assign next_index = current_index | plus: 1 %}
 {% assign previous_article = volume_articles[previous_index] %}
 {% assign next_article = volume_articles[next_index] %}
-{% assign head = content | split: '</h1>' | first %}
-{% assign body = content | remove_first: head | remove_first: '</h1>' %}
-<div class="article-page" style="--accent: {{ volume.color }}">
-  <header class="band band--chapter">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="{{ volume_url | relative_url }}">{{ volume.title | escape }}</a>
-    </nav>
+{% assign card_index = volume.number | append: '.' | append: page.order %}
+{% assign parts = content | split: '<h3 id="reflection">' %}
+{% assign main_part = parts[0] %}
+{% assign question = '' %}
+{% if parts.size > 1 %}
+  {% assign question = parts[1] | remove_first: 'Reflection</h3>' | strip_html | strip %}
+{% endif %}
+{% assign head = main_part | split: '</h1>' | first %}
+{% assign body = main_part | remove_first: head | remove_first: '</h1>' %}
+<div class="chapter" style="--stock: {{ volume.color }}; --stock-ink: {{ volume.ink }}">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a class="deck-chip" href="{{ volume_url | relative_url }}"><span class="deck-chip__number">{{ volume.number }}</span>{{ volume.title | escape }}</a>
+  </nav>
+
+  <article class="read-card" data-volume-id="{{ page.volume_id | escape }}" data-order="{{ page.order }}">
+    <span class="card-index" aria-hidden="true">{{ card_index }}<span class="card-index__pip"></span></span>
     {{ head }}</h1>
-  </header>
-  <article class="reading-article" data-volume-id="{{ page.volume_id | escape }}" data-order="{{ page.order }}">
-    {{ body }}
+    <div class="prose">
+      {{ body }}
+    </div>
+    {% if question == '' %}<span class="card-index card-index--flip" aria-hidden="true">{{ card_index }}<span class="card-index__pip"></span></span>{% endif %}
   </article>
-  <nav class="article-navigation" aria-label="Chapter navigation">
+
+  {% if question != '' %}
+  <section class="qcard qcard--dealt" aria-labelledby="question-heading">
+    <span class="card-index" aria-hidden="true">{{ card_index }}<span class="card-index__pip"></span></span>
+    <h2 id="question-heading" class="visually-hidden">Your question</h2>
+    <p class="qcard__question">{{ question }}</p>
+    <span class="card-index card-index--flip" aria-hidden="true">{{ card_index }}<span class="card-index__pip"></span></span>
+  </section>
+  {% endif %}
+
+  <nav class="next-cards" aria-label="Chapter navigation">
     {% if current_index > 0 and previous_article %}
-    <a class="previous-article" href="{{ previous_article.url | relative_url }}">
-      <span class="article-navigation__label">Previous chapter</span>
-      <span class="article-navigation__title">{{ previous_article.title | escape }}</span>
+    <a class="next-card next-card--back" href="{{ previous_article.url | relative_url }}">
+      <span class="next-card__label">Previous card</span>
+      <span class="next-card__title">{{ previous_article.title | escape }}</span>
     </a>
     {% else %}
-    <a class="previous-article previous-article--volume" href="{{ volume_url | relative_url }}">
-      <span class="article-navigation__label">Back to</span>
-      <span class="article-navigation__title">{{ volume.title | escape }}</span>
+    <a class="next-card next-card--back" href="{{ volume_url | relative_url }}">
+      <span class="next-card__label">Back to the deck</span>
+      <span class="next-card__title">{{ volume.title | escape }}</span>
     </a>
     {% endif %}
     {% if next_article %}
-    <a class="next-article" href="{{ next_article.url | relative_url }}">
-      <span class="article-navigation__label">Next chapter</span>
-      <span class="article-navigation__title">{{ next_article.title | escape }}</span>
+    <a class="next-card next-card--forward" href="{{ next_article.url | relative_url }}">
+      <span class="next-card__label">Draw the next card</span>
+      <span class="next-card__title">{{ next_article.title | escape }}</span>
     </a>
     {% else %}
-    <a class="next-article next-article--volume" href="{{ '/' | relative_url }}#volumes">
-      <span class="article-navigation__label">Finished this volume</span>
-      <span class="article-navigation__title">Choose the next one</span>
+    <a class="next-card next-card--forward" href="{{ '/' | relative_url }}#volumes">
+      <span class="next-card__label">You finished this deck</span>
+      <span class="next-card__title">Pick the next one</span>
     </a>
     {% endif %}
   </nav>

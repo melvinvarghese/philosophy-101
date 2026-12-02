@@ -1,7 +1,12 @@
 <header class="site-header">
-  <a class="site-brand" href="{{ '/' | relative_url }}">Philosophy 101</a>
+  <a class="site-brand" href="{{ '/' | relative_url }}">
+    <svg class="site-brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <rect x="9" y="3" width="17" height="23" rx="3.5" transform="rotate(12 17.5 14.5)" fill="#2c4aa8"/>
+      <rect x="6" y="5" width="17" height="23" rx="3.5" fill="#c2471f" stroke="#e3e6e8" stroke-width="1.5"/>
+    </svg>
+    Philosophy 101
+  </a>
   <nav class="site-nav" aria-label="Primary navigation">
     <a href="{{ '/' | relative_url }}#volumes">All volumes</a>
-    <a class="button button--ink" href="{{ '/volumes/the-toolbox/' | relative_url }}">Start reading</a>
   </nav>
 </header>

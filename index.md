@@ -6,5 +6,6 @@ permalink: /
 ---
 
 # Philosophy made simple.
+{: #home-title}
 
 32 short chapters in plain English. Each takes about a minute to read and ends with a question for you to think about.

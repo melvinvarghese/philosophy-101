@@ -3,23 +3,26 @@ layout: default
 ---
 {% assign volume = site.data.volumes | where: "id", page.volume_id | first %}
 {% assign articles = site.pages | where: "layout", "article" | where: "volume_id", page.volume_id | sort: "order" %}
-<div class="volume-page" style="--accent: {{ volume.color }}">
-  <header class="band">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="{{ '/' | relative_url }}#volumes">All volumes</a>
-    </nav>
+<div class="volume-page" style="--stock: {{ volume.color }}; --stock-ink: {{ volume.ink }}">
+  <header class="deck-stack deck-stack--hero">
+    <div class="deck deck--hero">
+    <span class="deck__number" aria-hidden="true">{{ volume.number }}</span>
     <h1>{{ volume.title | escape }}</h1>
-    <p class="band__lead">{{ volume.description | escape }}</p>
+    <p class="deck__description">{{ volume.description | escape }}</p>
+    <p class="deck__count">Volume {{ volume.number }} · {{ articles.size }} cards</p>
+    </div>
   </header>
-  <section aria-labelledby="chapter-heading">
-    <h2 id="chapter-heading" class="section-title">Read the chapters</h2>
-    <ol class="chapter-list">
+
+  <section class="card-run" aria-labelledby="chapter-heading">
+    <h2 id="chapter-heading" class="section-title">The cards in this deck</h2>
+    <ol class="card-list">
       {% for article in articles %}
       {% assign entry = site.data.questions[article.url] %}
       <li>
-        <a class="chapter-link" href="{{ article.url | relative_url }}">
-          <span class="chapter-link__title">{{ article.title | escape }}</span>
-          {% if entry.question %}<span class="chapter-link__question">{{ entry.question | escape }}</span>{% endif %}
+        <a class="chapter-card" href="{{ article.url | relative_url }}">
+          <span class="chapter-card__index">{{ volume.number }}.{{ article.order }}</span>
+          <span class="chapter-card__title">{{ article.title | escape }}</span>
+          {% if entry.question %}<span class="chapter-card__question">{{ entry.question | escape }}</span>{% endif %}
         </a>
       </li>
       {% endfor %}
