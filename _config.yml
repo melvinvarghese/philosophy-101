@@ -1,7 +1,7 @@
 title: Philosophy 101
 description: A welcoming guide to philosophy for curious beginners, with concise explanations and questions for reflection.
-url: https://melvinvarghese.github.io
-baseurl: /philosophy-101
+url: https://philosophy.melvinvarghese.in
+baseurl: ""
 repository_url: https://github.com/melvinvarghese/philosophy-101
 plugins:
   - jekyll-sitemap
