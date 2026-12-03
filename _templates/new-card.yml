@@ -1,0 +1,9 @@
+# Paste this at the end of _data/questions.yml and fill it in.
+# The first line must be the chapter's permalink, exactly, ending with a colon.
+# Keep the two-space indent. Wrap text in single quotes if it contains a colon (:),
+# and write an apostrophe inside single quotes as two: 'it''s'.
+
+/reading/ethics/your-chapter-slug/:
+  title: 'Your Chapter Title'
+  idea: The chapter's main point in one sentence.
+  question: The Reflection question from the end of the chapter?
