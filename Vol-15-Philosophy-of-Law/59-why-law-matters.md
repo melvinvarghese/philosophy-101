@@ -3,7 +3,7 @@ layout: article
 title: "Why Law Matters (Summary)"
 description: "What law is, what makes it just, how it judges and punishes, and how it protects. What this volume's journey through law reveals."
 volume_id: "vol-15-law"
-order: 56
+order: 59
 permalink: "/reading/philosophy-of-law/why-law-matters/"
 ---
 

@@ -3686,6 +3686,18 @@
   title: Is Science Western?
   idea: Science grew from many civilizations, not one; zero, algebra and optics came from far beyond Europe.
   question: What scientific or mathematical idea do you use every day without knowing where it came from? Try finding out.
+/reading/philosophy-of-science/anomalies/:
+  title: 'Anomalies: When Nature Refuses to Fit'
+  idea: 'An observation that doesn''t fit a theory may be an error, a hidden cause, or the start of a revolution.'
+  question: 'Think of a belief you hold firmly. What would it take, one surprising event or a pattern of them, to make you rethink it?'
+/reading/philosophy-of-science/open-access/:
+  title: 'Should Science Be Free to Read?'
+  idea: 'Research paid for by the public is often locked behind paywalls, which raises questions about who knowledge belongs to.'
+  question: 'Have you ever hit a paywall when trying to check a claim? Should knowledge that affects your health be free to read?'
+/reading/philosophy-of-science/citizen-science/:
+  title: 'Citizen Science: Can Anyone Do Research?'
+  idea: 'Science is a method, not a club: careful volunteers can and do make real discoveries.'
+  question: 'What could you observe carefully where you live, and what might it reveal if hundreds of others observed it too?'
 /reading/philosophy-of-science/thinking-like-a-scientist/:
   title: Thinking Like a Scientist (Summary)
   idea: Science is a human, self-correcting way of learning, powerful within its limits; its habits can improve everyday thinking.
@@ -3910,6 +3922,18 @@
   title: Can Religions Change?
   idea: Religions change constantly through reform and reinterpretation, while arguing over what stays essential.
   question: Think of a tradition you belong to, religious or not. How has it changed over your lifetime? Is it still the same tradition?
+/reading/philosophy-of-religion/blasphemy/:
+  title: 'Blasphemy: Can Words Wrong the Sacred?'
+  idea: 'Disrespect toward the sacred can wound believers, but laws against it can silence dissent and target minorities.'
+  question: 'Is there anything you hold so dear that mockery of it would hurt? Would you want it protected by law, or only by respect?'
+/reading/philosophy-of-religion/giving-as-worship/:
+  title: 'Giving as Worship: Charity in the World''s Religions'
+  idea: 'Nearly every religion treats giving as a sacred duty that trains the heart away from greed.'
+  question: 'Do you give regularly, or only when moved? What would change if giving were a fixed part of your week, like a ritual?'
+/reading/philosophy-of-religion/unseen-beings/:
+  title: 'Angels, Spirits and Unseen Beings'
+  idea: 'Angels, spirits and ancestors make the sacred feel near, but raise hard questions about evidence.'
+  question: 'Do you, or people you love, feel the presence of someone who has died? What do you think that experience is?'
 /reading/philosophy-of-religion/big-questions-of-faith/:
   title: The Big Questions of Faith (Summary)
   idea: Religion asks what is ultimate, what we trust and how to live, questions that matter to believers and non-believers alike.
@@ -4134,6 +4158,18 @@
   title: 'Proverbs: Wisdom in a Few Words'
   idea: Proverbs pack real wisdom, but because they contradict each other, judgment must pick which one fits.
   question: What proverb did your family use most? Do you think it's true? When might the opposite proverb be wiser?
+/reading/philosophy-of-language/dog-whistles/:
+  title: 'Dog Whistles: Messages Hidden in Plain Sight'
+  idea: 'A dog whistle sounds harmless to most people while sending a coded message to a few, with built-in deniability.'
+  question: 'Have you ever heard a phrase that seemed harmless to you but meant something very different to someone else? How did you find out?'
+/reading/philosophy-of-language/slang/:
+  title: 'Slang: Who Gets to Invent Words?'
+  idea: 'Slang isn''t broken language; it''s meaning being made by a community in fast motion.'
+  question: 'What slang word did you use as a teenager that now sounds dated? What did it say about who you were then?'
+/reading/philosophy-of-language/use-and-mention/:
+  title: 'Use and Mention: When Words Talk About Words'
+  idea: 'Using a word points at the world; mentioning it points at the word itself, and mixing them up muddles arguments.'
+  question: 'Can you think of an argument you''ve had that was really about a word rather than the thing it named?'
 /reading/philosophy-of-language/why-language-matters/:
   title: Why Language Matters (Summary)
   idea: Language connects, acts, wounds, heals and carries identity; caring for words widens our world.
@@ -4358,6 +4394,18 @@
   title: Should a Machine Decide If You Get the Job?
   idea: Hiring algorithms promise fairness but can quietly learn old biases and hide their reasons.
   question: Would you prefer a machine or a person to judge your job application? What would you want to know about how you were judged?
+/reading/philosophy-of-technology/planned-obsolescence/:
+  title: 'Planned Obsolescence: Built to Break?'
+  idea: 'When products are designed to die early, buyers lose money, the planet gains waste, and ownership becomes shaky.'
+  question: 'What''s the oldest object you still use every day? Why has it lasted, and what does it mean to you?'
+/reading/philosophy-of-technology/going-cashless/:
+  title: 'Going Cashless: What Do We Lose When Money Goes Digital?'
+  idea: 'Digital payments are fast and convenient, but they trade away privacy and can shut some people out.'
+  question: 'When did you last pay with cash? Would you mind if cash disappeared completely, and who in your life would mind most?'
+/reading/philosophy-of-technology/tools-and-skills/:
+  title: 'Do Tools Make Us Less Skilled?'
+  idea: 'Tools free our minds, but skills we never practise fade, so we must choose which ones to keep.'
+  question: 'What''s one skill you''ve handed over to a device? Would you want to get it back, and what would you practise first?'
 /reading/philosophy-of-technology/living-well-with-technology/:
   title: Living Well With Technology (Summary)
   idea: Technology shapes us as we shape it, so living well means choosing tools that serve what we value.
@@ -4582,6 +4630,18 @@
   title: Should Laws Be Written So Everyone Can Understand Them?
   idea: If everyone must obey the law, everyone should be able to read and understand it.
   question: Have you ever signed or followed a rule you couldn't fully understand? What would have helped?
+/reading/philosophy-of-law/precedent/:
+  title: 'Precedent: Why Follow Past Decisions?'
+  idea: 'Following past decisions makes law fair and predictable, but courts must still be able to correct old mistakes.'
+  question: 'Think of a rule at home or work that exists only because "that''s how it was done before." Should it be kept or overruled?'
+/reading/philosophy-of-law/strict-liability/:
+  title: 'Strict Liability: Guilty Without Fault?'
+  idea: 'Some laws hold you responsible even when you were careful, to protect the public from risky activities.'
+  question: 'Should you pay for harm you caused even if you were careful? Does your answer change if the harmed person is badly hurt?'
+/reading/philosophy-of-law/entrapment/:
+  title: 'Entrapment: When the Police Create the Crime'
+  idea: 'Offering a willing person a chance to commit a crime is policing; pushing someone into it is entrapment.'
+  question: 'If someone offered you a large bribe again and again, kindly and persistently, would refusing get easier or harder? What does that say about guilt?'
 /reading/philosophy-of-law/why-law-matters/:
   title: Why Law Matters (Summary)
   idea: Law shapes almost every part of life, so understanding it helps us see when it is fair and when it must change.

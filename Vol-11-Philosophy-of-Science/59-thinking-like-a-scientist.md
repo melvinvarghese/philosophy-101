@@ -3,7 +3,7 @@ layout: article
 title: "Thinking Like a Scientist (Summary)"
 description: "What this volume shows: science is a human, social, self-correcting way of learning about the world, powerful and limited at once."
 volume_id: "vol-11-science"
-order: 56
+order: 59
 permalink: "/reading/philosophy-of-science/thinking-like-a-scientist/"
 ---
 

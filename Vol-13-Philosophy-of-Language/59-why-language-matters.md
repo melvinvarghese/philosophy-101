@@ -3,7 +3,7 @@ layout: article
 title: "Why Language Matters (Summary)"
 description: "Meaning, names, metaphors, lies, slurs, silence, translation. What this volume's journey through language reveals about being human."
 volume_id: "vol-13-language"
-order: 56
+order: 59
 permalink: "/reading/philosophy-of-language/why-language-matters/"
 ---
 

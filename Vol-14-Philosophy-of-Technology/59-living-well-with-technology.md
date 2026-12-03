@@ -3,7 +3,7 @@ layout: article
 title: "Living Well With Technology (Summary)"
 description: "Tools shape us as we shape them. What this volume suggests about choosing, designing and governing technology for a good human life."
 volume_id: "vol-14-technology"
-order: 56
+order: 59
 permalink: "/reading/philosophy-of-technology/living-well-with-technology/"
 ---
 

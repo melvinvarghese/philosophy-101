@@ -19,7 +19,7 @@ Each idea gets one short page, one everyday example, and one question that turns
 Static Jekyll site on GitHub Pages (`main`, root). Content lives as Markdown chapters in `Vol-XX-*` folders with `volume_id`, `order`, and `permalink` front matter. Volume metadata is in `_data/volumes.yml`; chapter questions are in `_data/questions.yml`. Each chapter ends with a `### Reflection` heading followed by an italic question.
 
 ## Capabilities and Constraints
-- Fifteen volumes, 1147 chapters, each readable in about a minute.
+- Fifteen volumes, 1162 chapters, each readable in about a minute.
 - Home page, one page per volume, one page per chapter, 404 page.
 - A random "question to think about" on the home page (`assets/js/ask.js`); the user did not mark it as required, so it may change.
 - Stack stays plain Jekyll on GitHub Pages with no build step beyond what Pages runs.
@@ -30,7 +30,7 @@ Static Jekyll site on GitHub Pages (`main`, root). Content lives as Markdown cha
 - Voice: plain, friendly, direct, sometimes cheeky ("The weird stuff."). No jargon without explanation.
 
 ## Evidence on Hand
-The 1147 chapters and their questions are the only content. There are no testimonials, reader numbers, or endorsements; do not invent any.
+The 1162 chapters and their questions are the only content. There are no testimonials, reader numbers, or endorsements; do not invent any.
 
 ## Product Principles
 1. The question is the payoff: every surface should lead the reader toward a question they answer for themselves.

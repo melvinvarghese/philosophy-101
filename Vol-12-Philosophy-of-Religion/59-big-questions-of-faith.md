@@ -3,7 +3,7 @@ layout: article
 title: "The Big Questions of Faith (Summary)"
 description: "Arguments for God, the problem of evil, many religions, faith and reason, ritual and meaning. What this volume's journey through religion shows."
 volume_id: "vol-12-religion"
-order: 56
+order: 59
 permalink: "/reading/philosophy-of-religion/big-questions-of-faith/"
 ---
 
