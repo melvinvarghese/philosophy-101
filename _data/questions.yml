@@ -314,6 +314,34 @@
   title: 'Blameless Post-Mortems: Learning Without Blaming'
   idea: Asking what led to a failure, rather than who caused it, helps people learn instead of hide.
   question: Think of a recent mistake, yours or someone else's. What in the situation made it likely? What could change next time?
+/reading/the-toolbox/halo-effect/:
+  title: 'The Halo Effect: One Good Trait Colors Everything'
+  idea: One impressive trait can make us assume a person is good at everything, so judge qualities separately.
+  question: Think of someone you admire. Is there a quality you've assumed they have, just because they're impressive in another way?
+/reading/the-toolbox/brainstorming/:
+  title: Do Groups Have Better Ideas Than Individuals?
+  idea: People often generate more ideas alone; groups do best at combining and testing them.
+  question: In group discussions you've been part of, did the best ideas come out? What stopped people from sharing?
+/reading/the-toolbox/mental-models/:
+  title: 'Mental Models: A Latticework of Ideas'
+  idea: Carry big ideas from many fields, because each lens reveals what others hide.
+  question: Which field's ideas do you rely on most when solving problems? What field could you borrow a new lens from?
+/reading/the-toolbox/five-whys/:
+  title: 'The Five Whys: Digging to the Root'
+  idea: Asking why again and again moves from symptoms to causes you can actually change.
+  question: Pick a recurring problem in your life. Ask "why?" five times. Where did you end up?
+/reading/the-toolbox/ladder-of-abstraction/:
+  title: Up and Down the Ladder of Abstraction
+  idea: Good thinking moves between big ideas and concrete examples, because each alone misleads.
+  question: Pick an abstract word you care about, like "success," "respect" or "fairness." What would it look like in one specific moment of your life?
+/reading/the-toolbox/signal-and-noise/:
+  title: 'Signal and Noise: Finding What Matters'
+  idea: Most ups and downs are noise; look at longer trends before deciding something real has changed.
+  question: 'What do you check often that might be mostly noise: grades, likes, weight, prices? What longer trend would tell you more?'
+/reading/the-toolbox/pre-mortem/:
+  title: 'The Pre-Mortem: Imagine It Already Failed'
+  idea: Imagine your plan has already failed and ask why; it uncovers risks that optimism hides.
+  question: Think of a plan you're about to start. Imagine it's failed. What is the most likely reason, and what could you do now to prevent it?
 /reading/the-toolbox/your-thinking-toolkit/:
   title: Your Thinking Toolkit (Summary)
   idea: 'Clear thinking is a set of tools: check arguments, weigh evidence, know your biases, and keep correcting.'
@@ -634,6 +662,34 @@
   title: Could Time Stop?
   idea: If nothing changed for a year, would time have passed? The answer depends on what time is.
   question: If the world froze for a year and restarted, would anything be lost? What does your answer say about what time is?
+/reading/metaphysics/truthmakers/:
+  title: What Makes a Truth True?
+  idea: If truths are true because of the world, what in the world makes negative, past or moral truths true?
+  question: Pick something you believe is true. What exactly in the world makes it true? Is the answer obvious, or surprisingly hard?
+/reading/metaphysics/is-space-infinite/:
+  title: Does Space Go On Forever?
+  idea: Space may go on forever, curve back on itself, or simply lie beyond what we can ever observe.
+  question: 'Which feels stranger to you: that space ends, or that it never does? Why?'
+/reading/metaphysics/holism/:
+  title: Is Everything Connected?
+  idea: Is reality built from separate parts or defined by relationships? Atomism and holism disagree.
+  question: Think of yourself. Are you a separate individual, a node in a web of relationships, or both? Which picture feels truer?
+/reading/metaphysics/what-is-luck/:
+  title: What Is Luck?
+  idea: Luck mixes chance, lack of control and significance, and it shapes more of life than we admit.
+  question: What's the luckiest thing that ever happened to you? How much of your life so far do you think came down to luck?
+/reading/metaphysics/great-chain-of-being/:
+  title: The Great Chain of Being
+  idea: For centuries reality was pictured as a ladder of beings; evolution and equality challenged it.
+  question: Do you think some living things matter more than others? On what basis would you rank them, if at all?
+/reading/metaphysics/mctaggart/:
+  title: Is Time Unreal? McTaggart's Argument
+  idea: McTaggart argued time is unreal; his split between flowing and fixed time still divides philosophers.
+  question: Does time really pass, or does it only seem to? What would change for you if the passage of time were an illusion?
+/reading/metaphysics/events/:
+  title: Are Events Real, or Only Things?
+  idea: The world may be made of happenings as much as things, and you may be more like a life unfolding than an object.
+  question: Do you think of yourself more as a thing that lasts, or as something happening? Does it change how you see your life?
 /reading/metaphysics/big-questions-of-reality/:
   title: The Big Questions of Reality (Summary)
   idea: Metaphysics rarely settles its questions, but asking them sharpens thought and keeps wonder alive.
@@ -954,6 +1010,34 @@
   title: 'Libraries: Knowledge as a Shared Treasure'
   idea: Knowledge isn't used up by sharing, which is why libraries treat it as a treasure for everyone.
   question: What's a book or source that changed your life that you didn't pay for? Who made it available to you?
+/reading/epistemology/lateral-reading/:
+  title: 'Lateral Reading: How Fact-Checkers Judge a Source'
+  idea: Fact-checkers judge a source by leaving it and seeing what independent sources say about it.
+  question: Next time you find a surprising claim online, open a new tab before reading further. What do others say about the source?
+/reading/epistemology/emotions-and-knowledge/:
+  title: Can Feelings Tell You the Truth?
+  idea: Feelings can perceive danger, injustice and value, but should be treated as evidence, not verdicts.
+  question: When has a feeling told you something true before your mind caught up? When has a feeling misled you?
+/reading/epistemology/ignorance-is-bliss/:
+  title: Is Ignorance Ever Bliss?
+  idea: Some knowledge burdens more than it helps, but avoiding truth to escape responsibility is different.
+  question: Is there something you've chosen not to find out? Do you think that was wise?
+/reading/epistemology/umwelt/:
+  title: Does Every Creature Live in Its Own World?
+  idea: Every creature's senses build its own world, and ours is only one of many.
+  question: If you could add one sense another animal has, which would you choose? How might it change your world?
+/reading/epistemology/what-is-a-fact/:
+  title: What Is a Fact?
+  idea: A fact is how things are; true statements match facts, and shared facts are fragile and worth protecting.
+  question: Think of something you'd call a fact. How do you know it? Could you be wrong?
+/reading/epistemology/learning-from-lives/:
+  title: Can We Learn From Other People's Lives?
+  idea: Other people's lives can teach us, if we watch for survivorship, hindsight and different circumstances.
+  question: Whose life story has taught you the most? What did you learn that you didn't have to learn the hard way?
+/reading/epistemology/molyneux/:
+  title: 'Molyneux''s Problem: Could the Blind See Shapes at Once?'
+  idea: Newly sighted people can't at first match felt shapes to seen ones, so linking the senses is learned, and learned fast.
+  question: How much of what you "see" is really learned? Think of something you had to learn to recognize.
 /reading/epistemology/how-do-we-know/:
   title: How Do We Know? (Summary)
   idea: We know through senses, reason, memory, others and science, and knowing well means knowing our limits.
@@ -1278,6 +1362,34 @@
   title: Why Does Music Give Us Chills?
   idea: Music's chills come from expectation, surprise and memory, linking sound, emotion and body.
   question: What piece of music gives you chills? Can you pinpoint the exact moment, and why it moves you?
+/reading/the-mind/personal-space/:
+  title: 'Personal Space: The Invisible Bubble'
+  idea: We carry an invisible bubble whose size shifts with culture, relationship and situation.
+  question: How close is too close for you, with strangers, friends, family? Have you ever made someone uncomfortable without realizing?
+/reading/the-mind/emotional-contagion/:
+  title: 'Catching Feelings: Emotional Contagion'
+  idea: We catch others' emotions through mimicry, so the company we keep shapes our moods.
+  question: Whose mood tends to rub off on you the most? Whose mood do you think you affect?
+/reading/the-mind/tip-of-the-tongue/:
+  title: On the Tip of Your Tongue
+  idea: Knowing you know a word you can't retrieve shows memory stores meaning and sound separately.
+  question: 'What helps you when a word won''t come: waiting, going through the alphabet, describing it? Why do you think it works?'
+/reading/the-mind/plasticity/:
+  title: Can Your Brain Change?
+  idea: Brains keep reshaping themselves through practice, so we partly shape who we become.
+  question: What skill or habit have you practiced so much it changed you? What would you like your brain to get better at next?
+/reading/the-mind/rumination/:
+  title: 'Rumination: Stuck in a Loop of Thought'
+  idea: Reflection moves forward; rumination circles. Writing, acting and talking can break the loop.
+  question: What thought tends to loop in your mind? What would it mean to put it down, even for an hour?
+/reading/the-mind/genius/:
+  title: Is Genius Born or Made?
+  idea: Genius grows from talent, long practice, opportunity and luck together, never from one alone.
+  question: What's something you're good at? How much came from natural ability, practice, help from others, or luck?
+/reading/the-mind/phantom-limbs/:
+  title: 'Phantom Limbs: Feeling What Isn''t There'
+  idea: Phantom limbs show that the body we feel is a map the brain builds, not a direct reading of the body.
+  question: If your brain builds the feeling of your body, how sure can you be that you feel your body as it really is?
 /reading/the-mind/the-mind-summary/:
   title: The Mystery of Mind (Summary)
   idea: Consciousness, self and emotion remain mysterious, yet attention and care can change how we live with our minds.
@@ -1602,6 +1714,34 @@
   title: Should Good Deeds Be Done Secretly?
   idea: Secret giving guards motives and dignity; public giving can inspire others; the aim matters most.
   question: Would you rather give secretly or publicly? Why? Would your answer change if public giving inspired others?
+/reading/ethics/schadenfreude/:
+  title: Is It Wrong to Enjoy Someone Else's Misfortune?
+  idea: Enjoying others' misfortune is human, but it can sour into cruelty; its opposite is joy in others' good.
+  question: When did you last feel a little glad about someone's setback? What does that feeling tell you about your relationship with them?
+/reading/ethics/reporting-wrongdoing/:
+  title: Should You Report a Wrong You Witnessed?
+  idea: Whether to report a wrong depends on its seriousness, who is at risk and what channels exist.
+  question: Have you ever seen a wrong and stayed silent? What held you back, and would you act differently now?
+/reading/ethics/being-late/:
+  title: Is It Wrong to Be Late?
+  idea: Lateness takes others' time and breaks small promises, though cultures and circumstances differ.
+  question: Are you usually early, on time or late? How does it feel when you're kept waiting, and does that change how you see your own lateness?
+/reading/ethics/giving-to-beggars/:
+  title: Should You Give Money to People Begging?
+  idea: Whether or not you give, you can respond to a person in need with dignity and kindness.
+  question: What do you usually do when someone asks you for money? Why? Would you want to change that?
+/reading/ethics/poverty-tourism/:
+  title: Is It Wrong to Tour Poor Neighborhoods?
+  idea: Visiting poor neighborhoods can build understanding or become voyeurism; consent and who benefits decide which.
+  question: If tourists came to see your neighborhood, how would you want them to behave? What would make it feel respectful?
+/reading/ethics/paying-for-chores/:
+  title: Should Children Be Paid for Chores?
+  idea: Paying for chores teaches about money but may turn family care into a transaction.
+  question: Did you get paid for chores growing up? What do you think it taught you about work and family?
+/reading/ethics/reading-a-diary/:
+  title: Is It Wrong to Read Someone's Diary?
+  idea: Reading private words betrays trust and respect; only real danger, not curiosity, might justify it.
+  question: Has anyone ever read something private of yours? How did it feel? Is there any situation where you'd read someone else's?
 /reading/ethics/ethics-in-everyday-life/:
   title: Ethics in Everyday Life (Summary)
   idea: Ethics lives less in dramatic dilemmas than in small daily choices that shape who we become.
@@ -1926,6 +2066,34 @@
   title: Who Guards the Guardians?
   idea: Every power that protects us needs checks, and in the end citizens are the final guardians.
   question: Who holds power over you in your daily life? Who, if anyone, holds them accountable?
+/reading/politics/access-to-voting/:
+  title: How Easy Should Voting Be?
+  idea: The right to vote means little without the real ability to use it, balanced against trust in results.
+  question: What would make voting easier for you or people you know? What would make you trust the result more?
+/reading/politics/sanctions/:
+  title: Are Economic Sanctions Just?
+  idea: Sanctions offer pressure without war but can punish ordinary people for their rulers' actions.
+  question: If your country's government did something terrible, would it be fair for other countries to make life harder for you to pressure it?
+/reading/politics/paying-politicians/:
+  title: Should Politicians Be Paid Well?
+  idea: Paying politicians opens office to everyone but risks attracting the wrong motives.
+  question: If you were setting the salary for your country's leaders, what would it be, and why?
+/reading/politics/democracy-too-slow/:
+  title: Is Democracy Too Slow?
+  idea: Democratic slowness can protect against disasters, abuses and mistakes that faster rule invites.
+  question: Would you trade some of your say in government for faster decisions? On what issues, and with what safeguards?
+/reading/politics/private-prisons/:
+  title: Should Prisons Be Run for Profit?
+  idea: Running prisons for profit risks rewarding more punishment and weakening the public meaning of justice.
+  question: Are there any jobs you think should never be done for profit? Where would you draw the line?
+/reading/politics/neutrality/:
+  title: Can a Country Stay Neutral?
+  idea: Neutrality can keep peace and allow mediation, but in the face of injustice it may side with the strong.
+  question: Is there a conflict around you where you've stayed neutral? Is that fairness, or avoidance?
+/reading/politics/boycotts/:
+  title: 'Boycotts: Can Shopping Be Political?'
+  idea: Refusing to buy can be powerful when many do it together, and it can matter as refusing complicity even when it changes little.
+  question: Is there a product or company you avoid for moral reasons? Do you think your choice makes a difference, or does it matter for other reasons?
 /reading/politics/living-together/:
   title: Living Together (Summary)
   idea: Political philosophy asks how people who disagree can share a world fairly, and citizens keep the answer alive.
@@ -2246,6 +2414,34 @@
   title: Water in Art and Gardens
   idea: Water's movement, calm and life-giving power have drawn artists and garden-makers everywhere.
   question: Where do you go to see or hear water? What does it do to your mood and mind?
+/reading/aesthetics/night-sky/:
+  title: The Lost Beauty of the Night Sky
+  idea: Light pollution hides the stars from much of humanity, a loss of wonder we may not notice.
+  question: When did you last see a truly dark, starry sky? What did it make you feel or think?
+/reading/aesthetics/beautiful-words/:
+  title: Are Some Words Beautiful?
+  idea: A word's beauty lies in its sound, its meaning and the memories it carries.
+  question: What's your favorite word, in any language? Is it the sound, the meaning, or a memory that makes it beautiful?
+/reading/aesthetics/picture-books/:
+  title: 'Picture Books: Children''s First Art'
+  idea: Picture books join words, images and the page turn into a serious art for the youngest readers.
+  question: 'What picture book do you remember from childhood? What do you remember most: the words, the pictures, or the person reading it?'
+/reading/aesthetics/film-music/:
+  title: 'Film Music: The Art You Feel but Don''t Notice'
+  idea: Film music shapes our feelings so quietly that we often forget it's there.
+  question: What film or show has music you can't separate from the story? How does it make you feel when you hear it on its own?
+/reading/aesthetics/textiles/:
+  title: 'The Art of Thread: Weaving and Textiles'
+  idea: Weaving is one of humanity's oldest arts, rich in skill and meaning, and long undervalued.
+  question: Is there a piece of cloth or clothing that means something special to you? What story does it carry?
+/reading/aesthetics/bridges/:
+  title: 'Bridges: When Engineering Becomes Art'
+  idea: Bridges show how function, strength and connection can become beauty.
+  question: What bridge, building or everyday structure do you find beautiful? Is it the look, the function, or what it connects?
+/reading/aesthetics/fireworks/:
+  title: 'Fireworks: Beauty That Vanishes'
+  idea: Beauty that vanishes asks for our full attention, which is part of why we treasure it.
+  question: What's the most beautiful thing you've seen that lasted only moments? Did its shortness make it more or less meaningful?
 /reading/aesthetics/beauty-and-art-summary/:
   title: Beauty and Art (Summary)
   idea: 'Aesthetics may finally be about attention: learning to see, hear and feel more fully.'
@@ -2562,6 +2758,34 @@
   title: 'Aspasia: Teacher of Athens'
   idea: Aspasia shaped Athenian thought though her own words are lost, a reminder of history's hidden contributors.
   question: Who in your life has quietly shaped your thinking without getting credit? How could you acknowledge them?
+/reading/the-ancients/aristippus/:
+  title: 'Aristippus: Enjoy the Moment'
+  idea: Aristippus urged enjoying the present while possessing pleasures rather than being possessed by them.
+  question: Do you possess your pleasures, or do they possess you? Which ones would be hardest to give up?
+/reading/the-ancients/dogen/:
+  title: 'Dogen: Just Sitting'
+  idea: For Dogen, sitting in meditation isn't a path to awakening; it is awakening itself.
+  question: Is there something you do just for its own sake, not to reach a goal? What happens to your attention when you do it?
+/reading/the-ancients/musonius-rufus/:
+  title: 'Musonius Rufus: Philosophy Is for Everyone'
+  idea: Musonius taught that philosophy is a way of living, and that women should study it too.
+  question: Musonius said philosophy should show in how you live, not just in what you say. What's one idea you believe that you could put into practice this week?
+/reading/the-ancients/anaxagoras/:
+  title: 'Anaxagoras: Mind Orders the World'
+  idea: Anaxagoras explained the Sun without gods and proposed that Mind orders the cosmos.
+  question: What idea do you hold that might seem shocking to people a few centuries ago? What idea might seem shocking to people centuries from now?
+/reading/the-ancients/sima-qian/:
+  title: 'Sima Qian: History With Courage'
+  idea: Sima Qian chose disgrace over death to finish an honest history that judged emperors.
+  question: Is there work you care about so much you'd endure hardship to finish it? What makes it worth that?
+/reading/the-ancients/lucian/:
+  title: 'Lucian: Laughing at Superstition'
+  idea: Lucian used laughter to expose frauds, pompous thinkers and gullible crowds.
+  question: What claim around you deserves a little gentle mockery? Can laughter help people think more clearly?
+/reading/the-ancients/chrysippus/:
+  title: 'Chrysippus: The Second Founder of Stoicism'
+  idea: Chrysippus built Stoic logic and argued that fate pushes us but our character decides how we roll.
+  question: Chrysippus said events push us but our character decides how we roll. What "push" in your life recently showed you something about your character?
 /reading/the-ancients/the-ancients-still-speak/:
   title: The Ancients Still Speak (Summary)
   idea: Thinkers across ancient cultures asked the questions we still ask; their wisdom waits to be rediscovered.
@@ -2870,6 +3094,34 @@
   title: 'Sree Narayana Guru: One Caste, One Religion, One God'
   idea: 'If all reality is one, caste distinctions are false: Narayana Guru turned philosophy into social change.'
   question: Can a belief about the deepest nature of reality change how you treat people? Which of your beliefs does that?
+/reading/the-moderns/rosa-luxemburg/:
+  title: 'Rosa Luxemburg: Freedom for Those Who Think Differently'
+  idea: Freedom only for supporters is no freedom; freedom is always for the one who thinks differently.
+  question: Would you defend the freedom of someone whose views you find wrong or even harmful? Where would you draw the line?
+/reading/the-moderns/ramana-maharshi/:
+  title: 'Ramana Maharshi: Who Am I?'
+  idea: 'Ramana taught one practice: keep asking ''Who am I?'' until the separate self dissolves.'
+  question: 'Try for one minute: when a thought arises, ask "To whom does this arise?" What do you notice when you look for the "I"?'
+/reading/the-moderns/ivan-illich/:
+  title: 'Ivan Illich: Deschooling Society'
+  idea: Past a point, institutions can undermine their own goals, as schooling can crowd out learning.
+  question: What's the most important thing you learned outside of school? How did you learn it?
+/reading/the-moderns/camus-the-rebel/:
+  title: 'Albert Camus: The Rebel'
+  idea: The rebel says no to injustice and yes to a limit no cause may cross.
+  question: What injustice makes you want to say "no"? What limit would you refuse to cross, even in fighting it?
+/reading/the-moderns/jyotirao-phule/:
+  title: 'Jyotirao Phule: Education Against Caste'
+  idea: Phule and Savitribai Phule fought caste and opened schools for girls, seeing education as liberation.
+  question: Who in your community was denied education in the past? What difference did, or would, education make for them?
+/reading/the-moderns/margaret-cavendish/:
+  title: 'Margaret Cavendish: A Woman Among the Natural Philosophers'
+  idea: Margaret Cavendish claimed a place in philosophy and science when women were shut out of both.
+  question: Have you ever been dismissed for speaking up where you weren't expected to? What gave you, or would give you, the courage to keep going?
+/reading/the-moderns/anne-conway/:
+  title: 'Anne Conway: Spirit and Matter Are One'
+  idea: Anne Conway argued spirit and matter are one living substance, against both Descartes and Hobbes.
+  question: Do you think of your mind and body as two different things, or as one? What experience makes you lean one way?
 /reading/the-moderns/bertrand-russell/:
   title: 'Bertrand Russell: The Value of Philosophy'
   idea: Philosophy's value lies in its questions, not its final answers.
@@ -3182,6 +3434,34 @@
   title: The Astonishing Luck of Being Alive
   idea: Your existence hung on countless chances, which can turn ordinary life into something astonishing.
   question: Pause for a moment and consider the chain of chances that led to you being here. What do you want to do with this rare life?
+/reading/meaning-of-life/what-illness-teaches/:
+  title: What Illness Can Teach
+  idea: Illness can clarify priorities and deepen compassion, though meaning is for the ill person to find.
+  question: Have you, or someone close to you, been through an illness that changed how you saw things? What, if anything, did it teach?
+/reading/meaning-of-life/peace-with-parents/:
+  title: Making Peace With Your Parents
+  idea: Growing up often means seeing parents as flawed people, and choosing what to keep and what to change.
+  question: What's one thing your parents (or the people who raised you) gave you that you're grateful for? One thing you'd do differently?
+/reading/meaning-of-life/meaning-in-any-job/:
+  title: Finding Meaning in a Job You Don't Love
+  idea: Meaning can come from the purpose, people and craft of ordinary work, or from life beyond it.
+  question: What gives you meaning in your daily work or study, even on dull days? What would you change if you could?
+/reading/meaning-of-life/hobbies/:
+  title: 'Hobbies: Why Do Things Just for Fun?'
+  idea: Things we do just for love reveal what we value for its own sake.
+  question: What do you do just for the love of it? If you don't have a hobby, what would you try if no one would judge you?
+/reading/meaning-of-life/walking/:
+  title: The Philosophy of Walking
+  idea: Walking frees the mind, slows life down and has carried thinkers, pilgrims and protesters alike.
+  question: When did a walk last help you think something through? Where would you walk if you had an hour free today?
+/reading/meaning-of-life/useful-or-important/:
+  title: Being Useful vs. Being Important
+  idea: Importance depends on others' opinions; usefulness is always within reach and often more fulfilling.
+  question: Who has been most useful in your life without ever being "important"? What would you want said about you at the end?
+/reading/meaning-of-life/retirement/:
+  title: 'Retirement: Who Are You When the Work Stops?'
+  idea: When work stops, meaning comes from contribution, learning and relationships rather than a job title.
+  question: If you didn't need to work, what would you do with your days? What does your answer say about what gives your life meaning?
 /reading/meaning-of-life/the-meaning-of-life/:
   title: The Meaning of Life (Summary)
   idea: Philosophy doesn't hand you the meaning of life. It hands you the menu.
@@ -3382,6 +3662,30 @@
   title: Does Science Kill Wonder?
   idea: Understanding how things work can deepen wonder rather than destroy it.
   question: Has learning how something works ever made you appreciate it more? What still fills you with wonder, even after you understand it?
+/reading/philosophy-of-science/everyday-experiments/:
+  title: Running Your Own Experiments
+  idea: You can test questions about your own habits with clear measures, comparisons and honest records.
+  question: What's one belief about your own habits you could test over the next two weeks? How would you measure it?
+/reading/philosophy-of-science/scientific-fraud/:
+  title: When Scientists Cheat
+  idea: Science's strength is not that scientists never cheat, but that the system can eventually expose it.
+  question: Have you ever been tempted to fudge results, in homework, a report or a measurement? What pressure made it tempting?
+/reading/philosophy-of-science/germ-theory/:
+  title: 'Germ Theory: How Invisible Causes Won'
+  idea: Germ theory won by evidence before explanation, overcoming the pride and common sense that resisted it.
+  question: Is there something you once thought was nonsense that turned out to be true? What changed your mind?
+/reading/philosophy-of-science/age-of-the-earth/:
+  title: How Do We Know How Old the Earth Is?
+  idea: Converging methods let science know the unwitnessed past, though even brilliant calculations can miss a factor.
+  question: How do you know things that happened before you were born? Which of those beliefs feel most solid, and why?
+/reading/philosophy-of-science/nutrition-science/:
+  title: Why Does Nutrition Advice Keep Changing?
+  idea: Nutrition science is hard because diets are complex and experiments rare, so single studies deserve caution.
+  question: What food advice have you followed, then heard reversed? How did that change how much you trust nutrition science?
+/reading/philosophy-of-science/science-across-civilizations/:
+  title: Is Science Western?
+  idea: Science grew from many civilizations, not one; zero, algebra and optics came from far beyond Europe.
+  question: What scientific or mathematical idea do you use every day without knowing where it came from? Try finding out.
 /reading/philosophy-of-science/thinking-like-a-scientist/:
   title: Thinking Like a Scientist (Summary)
   idea: Science is a human, self-correcting way of learning, powerful within its limits; its habits can improve everyday thinking.
@@ -3582,6 +3886,30 @@
   title: How Religions Help People Face Death
   idea: Religious rites give death meaning, community and a shape for grief.
   question: What helps you, or would help you, when someone you love dies? Is it belief, ritual, people, or something else?
+/reading/philosophy-of-religion/care-for-creation/:
+  title: Do Religions Call Us to Care for Nature?
+  idea: Many traditions teach stewardship and reverence for nature, though the idea of dominion has been debated.
+  question: Whatever your beliefs, do you feel any duty to the natural world? Where does that feeling come from?
+/reading/philosophy-of-religion/sacred-time/:
+  title: 'Sacred Time: Festivals and Holy Days'
+  idea: Festivals step out of ordinary time to remember, renew and gather people together.
+  question: Which festival or special day means the most to you? What does it help you remember or renew?
+/reading/philosophy-of-religion/sacred-sound/:
+  title: 'Sacred Sound: Mantra, Chant and the Power of the Word'
+  idea: Many traditions treat sound itself as sacred, focusing minds and uniting voices.
+  question: Is there a sound, a song, a chant, a bell, that makes you feel calm or connected? What do you think it does?
+/reading/philosophy-of-religion/losing-faith/:
+  title: When Faith Fades
+  idea: Losing faith can be both liberation and grief, and the journey deserves respect.
+  question: Have you ever lost a belief that once felt certain, religious or not? What did you lose, and what did you gain?
+/reading/philosophy-of-religion/religion-and-wellbeing/:
+  title: Does Religion Make People Happier?
+  idea: Religious life is linked to well-being, perhaps through community and meaning, but benefits don't prove truth.
+  question: 'Where do you find the things religion offers many people: community, meaning, ritual and hope?'
+/reading/philosophy-of-religion/can-religions-change/:
+  title: Can Religions Change?
+  idea: Religions change constantly through reform and reinterpretation, while arguing over what stays essential.
+  question: Think of a tradition you belong to, religious or not. How has it changed over your lifetime? Is it still the same tradition?
 /reading/philosophy-of-religion/big-questions-of-faith/:
   title: The Big Questions of Faith (Summary)
   idea: Religion asks what is ultimate, what we trust and how to live, questions that matter to believers and non-believers alike.
@@ -3782,6 +4110,30 @@
   title: Is Code a Language?
   idea: Code shares grammar with language but demands exactness, and mostly instructs rather than converses.
   question: Is there a set of exact instructions you follow, like a recipe or routine? How is it different from how you talk to a friend?
+/reading/philosophy-of-language/small-talk/:
+  title: Why Do We Make Small Talk?
+  idea: Small talk carries little information but builds the trust and connection deeper talk needs.
+  question: What's your favorite small-talk topic? Has a small conversation ever led to something meaningful?
+/reading/philosophy-of-language/gestures/:
+  title: 'Gestures: Talking With Your Hands'
+  idea: Gestures carry meaning words leave out, and may even help us think.
+  question: Try explaining something without moving your hands. Is it harder? What do your gestures add?
+/reading/philosophy-of-language/writing-systems/:
+  title: 'Alphabets, Syllables and Characters: How Writing Works'
+  idea: Alphabets, syllabaries and characters capture language in different ways, each with its own beauty.
+  question: How many writing systems can you read? If you could learn one new script, which would it be, and why?
+/reading/philosophy-of-language/rule-following/:
+  title: How Do You Know What a Rule Means Next Time?
+  idea: Examples never fully fix what a rule means; shared practice fills the gap.
+  question: Think of a rule you learned from examples, at home or school. Did you ever discover you'd understood it differently from everyone else?
+/reading/philosophy-of-language/hedges/:
+  title: 'Sort Of, Kind Of, Maybe: The Language of Uncertainty'
+  idea: 'Hedge as much as your evidence warrants: honest uncertainty is a virtue, not a weakness.'
+  question: Listen to yourself today. When do you hedge? Is it honest uncertainty, politeness, or fear of being wrong?
+/reading/philosophy-of-language/proverbs/:
+  title: 'Proverbs: Wisdom in a Few Words'
+  idea: Proverbs pack real wisdom, but because they contradict each other, judgment must pick which one fits.
+  question: What proverb did your family use most? Do you think it's true? When might the opposite proverb be wiser?
 /reading/philosophy-of-language/why-language-matters/:
   title: Why Language Matters (Summary)
   idea: Language connects, acts, wounds, heals and carries identity; caring for words widens our world.
@@ -3982,6 +4334,30 @@
   title: Who Controls Big Tech?
   idea: When a few companies shape how billions live, their power needs checks, whether or not they abuse it.
   question: How many of your daily activities depend on a few companies? If one disappeared tomorrow, what would change for you?
+/reading/philosophy-of-technology/tracking-children/:
+  title: Should Parents Track Their Children's Phones?
+  idea: Tracking children can protect them, but trust, privacy and growing independence matter too.
+  question: If you were a teenager, how would you feel about your parents tracking you? If you were a parent, what would you want?
+/reading/philosophy-of-technology/ai-in-medicine/:
+  title: Should an AI Be Your Doctor?
+  idea: AI can read scans and widen access, but medicine also needs listening, judgment and care.
+  question: Would you trust an AI to diagnose you? What would you still want a human doctor for?
+/reading/philosophy-of-technology/convenience/:
+  title: Is Convenience Always Good?
+  idea: Convenience frees time, but effortless living can cost skills, meaning and hidden labor.
+  question: What's one convenience you'd never give up? What's one inconvenient thing you do on purpose, because it's worth it?
+/reading/philosophy-of-technology/persuasive-machines/:
+  title: When Machines Try to Change Your Mind
+  idea: AI can persuade at massive scale, which makes respectful reasons and transparency more urgent.
+  question: Would you want to know if a message trying to persuade you was written by a machine? Would it change how you responded?
+/reading/philosophy-of-technology/right-to-disconnect/:
+  title: The Right to Disconnect
+  idea: When work follows us everywhere, the right to switch off protects rest, family and attention.
+  question: When do you feel truly "off"? What would you need to fully disconnect for one evening a week?
+/reading/philosophy-of-technology/algorithmic-hiring/:
+  title: Should a Machine Decide If You Get the Job?
+  idea: Hiring algorithms promise fairness but can quietly learn old biases and hide their reasons.
+  question: Would you prefer a machine or a person to judge your job application? What would you want to know about how you were judged?
 /reading/philosophy-of-technology/living-well-with-technology/:
   title: Living Well With Technology (Summary)
   idea: Technology shapes us as we shape it, so living well means choosing tools that serve what we value.
@@ -4182,6 +4558,30 @@
   title: Is There a Duty to Obey the Law?
   idea: Whether we owe obedience to law as such, or only to what is right, remains a deep question.
   question: Why do you obey the laws you obey? Is it because they're laws, because they're right, or because of the consequences?
+/reading/philosophy-of-law/waivers/:
+  title: Can You Sign Away Your Rights?
+  idea: Adults may waive some rights, but not protection from deliberate harm or rights no one can give away.
+  question: Have you signed something giving up a right without reading it? Would you sign it again knowing what it said?
+/reading/philosophy-of-law/who-owns-your-body/:
+  title: Who Owns Your Body?
+  idea: The law struggles with the body as property, weighing autonomy against exploitation and dignity.
+  question: Should people be allowed to sell a kidney? Would your answer change if it saved a life, or if the seller were desperately poor?
+/reading/philosophy-of-law/can-laws-make-people-good/:
+  title: Can Laws Make People Good?
+  idea: Laws can shape habits and norms, but goodness from within needs example and community.
+  question: Has a law ever changed how you think about something, not just how you act? Which one?
+/reading/philosophy-of-law/bail/:
+  title: 'Bail: Freedom Before Trial'
+  idea: Jailing people before trial can punish the presumed innocent, especially the poor.
+  question: If you were accused of something you didn't do, how long would it be fair to keep you waiting in jail for trial?
+/reading/philosophy-of-law/victims-rights/:
+  title: Should Victims Have a Say in Punishment?
+  idea: Victims deserve to be heard and supported, while punishment stays guided by consistent principles.
+  question: If someone wronged you seriously, what role would you want in deciding their punishment? What role would be fair to them?
+/reading/philosophy-of-law/plain-language-law/:
+  title: Should Laws Be Written So Everyone Can Understand Them?
+  idea: If everyone must obey the law, everyone should be able to read and understand it.
+  question: Have you ever signed or followed a rule you couldn't fully understand? What would have helped?
 /reading/philosophy-of-law/why-law-matters/:
   title: Why Law Matters (Summary)
   idea: Law shapes almost every part of life, so understanding it helps us see when it is fair and when it must change.
