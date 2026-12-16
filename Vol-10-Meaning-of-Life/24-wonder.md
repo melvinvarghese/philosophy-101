@@ -20,7 +20,7 @@ Plato wrote that "wonder is the feeling of a philosopher, and philosophy begins 
 Wonder is the experience of something as **astonishing**: not just surprising, but opening up a question you can't immediately close. It's different from curiosity (wanting an answer) because wonder can stay with the mystery. (See *Curiosity*.)
 
 **Wonder at the ordinary:**
-* That anything exists at all. (See [*Why Is There Something Rather Than Nothing?*](/reading/metaphysics/something-rather-than-nothing/))
+* That anything exists at all. (See [[*Why Is There Something Rather Than Nothing?*](/reading/metaphysics/something-rather-than-nothing/)](/reading/metaphysics/something-rather-than-nothing/))
 * That you're conscious, reading words, understanding them.
 * That a seed becomes a tree, and a child becomes an adult.
 Wittgenstein said the mystical isn't *how* the world is, but *that* it is.

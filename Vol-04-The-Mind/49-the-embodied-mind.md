@@ -9,7 +9,7 @@ permalink: "/reading/the-mind/the-embodied-mind/"
 
 # The Embodied Mind: Thinking With Your Body
 
-We often imagine the mind as something like software running on the brain, with the body as a vehicle carrying it around. (See [*Is Your Mind a Computer?*](/reading/the-mind/is-the-mind-a-computer/))
+We often imagine the mind as something like software running on the brain, with the body as a vehicle carrying it around. (See [[*Is Your Mind a Computer?*](/reading/the-mind/is-the-mind-a-computer/)](/reading/the-mind/is-the-mind-a-computer/))
 
 But consider:
 * You gesture while you talk, even on the phone.
@@ -20,7 +20,7 @@ But consider:
 Many philosophers and cognitive scientists argue the mind is **embodied**: shaped by having a body that moves, senses and acts in the world.
 
 **Merleau-Ponty:**
-The French phenomenologist Maurice Merleau-Ponty argued that we experience the world first through our bodies, not as detached thinkers. A skilled typist "knows" where the keys are in their fingers, not as a mental map. (See *Edmund Husserl* and [*Knowing How vs. Knowing That*](/reading/epistemology/knowing-how/).)
+The French phenomenologist Maurice Merleau-Ponty argued that we experience the world first through our bodies, not as detached thinkers. A skilled typist "knows" where the keys are in their fingers, not as a mental map. (See *Edmund Husserl* and [[*Knowing How vs. Knowing That*](/reading/epistemology/knowing-how/)](/reading/epistemology/knowing-how/).)
 
 **Metaphors we live by:**
 George Lakoff and Mark Johnson noticed that much abstract thinking uses bodily metaphors: we "grasp" ideas, feel "down," look "forward" to the future, take a "position."

@@ -26,15 +26,15 @@ Change is impossible: something can't come from nothing. (See *Parmenides*.)
 Everything is always changing; stability is the illusion. (See *Heraclitus*.)
 
 **Aristotle's answer: potential and actual**
-Aristotle offered a way through. Things have **potentials**. An acorn is *actually* an acorn but *potentially* an oak. Change is the actualizing of a potential. Something persists (the underlying stuff), while its form changes. (See [*Aristotle: What Is It For?*](/reading/the-ancients/aristotle-purpose/))
+Aristotle offered a way through. Things have **potentials**. An acorn is *actually* an acorn but *potentially* an oak. Change is the actualizing of a potential. Something persists (the underlying stuff), while its form changes. (See [[*Aristotle: What Is It For?*](/reading/the-ancients/aristotle-purpose/)](/reading/the-ancients/aristotle-purpose/))
 
 **Other views:**
 * **Atomism:** Change is rearrangement of unchanging parts. (See *Democritus*.)
 * **Process philosophy:** Change is basic; things are patterns in an ongoing process. (See *Things or Happenings?*)
-* **Temporal parts:** A changing thing has different "slices" at different times. (See [*Are You Spread Out in Time?*](/reading/metaphysics/spread-out-in-time/))
+* **Temporal parts:** A changing thing has different "slices" at different times. (See [[*Are You Spread Out in Time?*](/reading/metaphysics/spread-out-in-time/)](/reading/metaphysics/spread-out-in-time/))
 
 **Why it matters for you:**
-Every question about growth, identity and personal change rests on this puzzle. How can you change and still be you? (See [*Can People Really Change?*](/reading/meaning-of-life/can-people-change/))
+Every question about growth, identity and personal change rests on this puzzle. How can you change and still be you? (See [[*Can People Really Change?*](/reading/meaning-of-life/can-people-change/)](/reading/meaning-of-life/can-people-change/))
 
 ### Reflection
 *What is one potential in you that hasn't yet been actualized? What would it take to bring it out?*

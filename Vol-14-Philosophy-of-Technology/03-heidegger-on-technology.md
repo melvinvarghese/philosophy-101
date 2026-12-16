@@ -27,7 +27,7 @@ The deepest danger isn't that machines will break or explode. It's that we'll fo
 Heidegger pointed to art and poetry as ways of seeing differently, letting things show up as they are, not just as useful. (See *What Is Art?*)
 
 **A controversial figure:**
-Heidegger supported the Nazi party in the 1930s, a fact that troubles many readers and raises hard questions about separating thinkers from their ideas. (See [*Can You Separate the Art from the Artist?*](/reading/aesthetics/art-and-the-artist/))
+Heidegger supported the Nazi party in the 1930s, a fact that troubles many readers and raises hard questions about separating thinkers from their ideas. (See [[*Can You Separate the Art from the Artist?*](/reading/aesthetics/art-and-the-artist/)](/reading/aesthetics/art-and-the-artist/))
 
 **Why it still matters:**
 When you see a beautiful view and immediately think "how many likes would this get?", you might be experiencing what Heidegger described.

@@ -14,19 +14,19 @@ Some laws require judges to give a minimum sentence for certain crimes, no matte
 Is that fair?
 
 **Arguments for mandatory sentences:**
-* **Consistency:** Similar crimes get similar punishments, regardless of which judge you get. (See [*Equal Before the Law: Promise and Reality*](/reading/philosophy-of-law/equality-before-the-law/).)
-* **Deterrence:** Certain, known punishments may discourage crime. (See [*Why Do We Punish People?*](/reading/politics/why-punish/))
+* **Consistency:** Similar crimes get similar punishments, regardless of which judge you get. (See [[*Equal Before the Law: Promise and Reality*](/reading/philosophy-of-law/equality-before-the-law/)](/reading/philosophy-of-law/equality-before-the-law/).)
+* **Deterrence:** Certain, known punishments may discourage crime. (See [[*Why Do We Punish People?*](/reading/politics/why-punish/)](/reading/politics/why-punish/))
 * **Limiting bias:** Removing discretion may reduce the influence of a judge's prejudices.
 * **Democratic control:** Elected legislatures, not individual judges, decide punishment.
 
 **Arguments against:**
-* **Injustice in particular cases:** Rules can't foresee every situation. Some three-strikes cases produced very long sentences for minor third offenses, like stealing small items. (See [*Mercy: Can Justice Ever Be Too Strict?*](/reading/philosophy-of-law/mercy-and-pardons/))
-* **Discretion moves elsewhere:** Prosecutors decide which charges to bring, gaining power from mandatory minimums. (See [*Plea Bargains: Justice by Deal?*](/reading/philosophy-of-law/plea-bargains/))
+* **Injustice in particular cases:** Rules can't foresee every situation. Some three-strikes cases produced very long sentences for minor third offenses, like stealing small items. (See [[*Mercy: Can Justice Ever Be Too Strict?*](/reading/philosophy-of-law/mercy-and-pardons/)](/reading/philosophy-of-law/mercy-and-pardons/))
+* **Discretion moves elsewhere:** Prosecutors decide which charges to bring, gaining power from mandatory minimums. (See [[*Plea Bargains: Justice by Deal?*](/reading/philosophy-of-law/plea-bargains/)](/reading/philosophy-of-law/plea-bargains/))
 * **Unequal effects:** Some mandatory drug sentences fell especially heavily on poor and minority communities.
-* **Cost:** Long sentences fill prisons. (See [*What Are Prisons For?*](/reading/philosophy-of-law/prisons/))
+* **Cost:** Long sentences fill prisons. (See [[*What Are Prisons For?*](/reading/philosophy-of-law/prisons/)](/reading/philosophy-of-law/prisons/))
 
 **Rules vs. judgment:**
-This is an old debate in law and ethics: clear rules give predictability, while judgment allows fairness in individual cases. Aristotle called the correction of law where it fails because of its generality **equity**. (See [*How Should Judges Read the Law?*](/reading/philosophy-of-law/how-judges-read-the-law/))
+This is an old debate in law and ethics: clear rules give predictability, while judgment allows fairness in individual cases. Aristotle called the correction of law where it fails because of its generality **equity**. (See [[*How Should Judges Read the Law?*](/reading/philosophy-of-law/how-judges-read-the-law/)](/reading/philosophy-of-law/how-judges-read-the-law/))
 
 **Reforms:**
 Many places have softened mandatory minimums, giving judges "safety valves" for exceptional cases.

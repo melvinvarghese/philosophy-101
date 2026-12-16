@@ -13,7 +13,7 @@ Snowflakes, butterflies, the Taj Mahal, a face, a mandala. Symmetry is everywher
 
 **Why symmetry appeals:**
 * **Order:** Symmetry makes things easy for the mind to grasp. Some psychologists call this "processing fluency": what's easy to perceive feels pleasant.
-* **Health:** Some researchers suggest we find symmetrical faces attractive because symmetry can signal healthy development. (See [*Is Beauty Only Skin-Deep?*](/reading/aesthetics/beauty-in-people/))
+* **Health:** Some researchers suggest we find symmetrical faces attractive because symmetry can signal healthy development. (See [[*Is Beauty Only Skin-Deep?*](/reading/aesthetics/beauty-in-people/)](/reading/aesthetics/beauty-in-people/))
 * **Mathematics:** The ancient Greeks linked beauty to proportion and harmony, often expressed in numbers. (See *Pythagoras*.)
 
 **But perfect symmetry can feel cold:**
@@ -22,7 +22,7 @@ Snowflakes, butterflies, the Taj Mahal, a face, a mandala. Symmetry is everywher
 * Japanese aesthetics prizes **asymmetry** and imperfection. (See *Wabi-Sabi*.)
 
 **Tension and interest:**
-Artists often use symmetry to create calm and order, then break it to create energy and surprise. Music does the same with rhythm and expectation. (See [*Why Does Music Move Us?*](/reading/aesthetics/why-music-moves-us/))
+Artists often use symmetry to create calm and order, then break it to create energy and surprise. Music does the same with rhythm and expectation. (See [[*Why Does Music Move Us?*](/reading/aesthetics/why-music-moves-us/)](/reading/aesthetics/why-music-moves-us/))
 
 **Symmetry in physics:**
 Physicists have found that symmetry is deeply built into the laws of nature, and that some of the most important events in the universe's history involved symmetries breaking.

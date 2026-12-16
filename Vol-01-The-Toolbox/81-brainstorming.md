@@ -18,15 +18,15 @@ Many studies since have found the opposite: people working **alone**, then pooli
 
 **Why groups can underperform:**
 * **Blocking:** Only one person can talk at a time, so others forget ideas while waiting.
-* **Fear of judgment:** People hold back ideas that might seem silly. (See [*Embarrassment: Why We Blush*](/reading/the-mind/embarrassment/).)
+* **Fear of judgment:** People hold back ideas that might seem silly. (See [[*Embarrassment: Why We Blush*](/reading/the-mind/embarrassment/)](/reading/the-mind/embarrassment/).)
 * **Social loafing:** Some people contribute less when others can carry the load.
-* **Anchoring:** Early ideas pull the group in one direction. (See [*Anchoring: The First Number Sticks*](/reading/the-toolbox/anchoring/).)
-* **Conformity:** Dissenting views get quieter. (See [*Conformity: Would You Deny What You See?*](/reading/epistemology/conformity/))
+* **Anchoring:** Early ideas pull the group in one direction. (See [[*Anchoring: The First Number Sticks*](/reading/the-toolbox/anchoring/)](/reading/the-toolbox/anchoring/).)
+* **Conformity:** Dissenting views get quieter. (See [[*Conformity: Would You Deny What You See?*](/reading/epistemology/conformity/)](/reading/epistemology/conformity/))
 
 **When groups help:**
-* **Evaluating** ideas, catching errors and combining perspectives. (See [*Can Crowds Be Wise?*](/reading/epistemology/wisdom-of-crowds/))
-* **Diverse members** who bring different knowledge. (See [*Does It Matter Who Does Science?*](/reading/philosophy-of-science/who-does-science/))
-* **Structured disagreement:** assigning someone to argue the other side. (See [*Red-Teaming Your Own Beliefs*](/reading/the-toolbox/red-teaming/).)
+* **Evaluating** ideas, catching errors and combining perspectives. (See [[*Can Crowds Be Wise?*](/reading/epistemology/wisdom-of-crowds/)](/reading/epistemology/wisdom-of-crowds/))
+* **Diverse members** who bring different knowledge. (See [[*Does It Matter Who Does Science?*](/reading/philosophy-of-science/who-does-science/)](/reading/philosophy-of-science/who-does-science/))
+* **Structured disagreement:** assigning someone to argue the other side. (See [[*Red-Teaming Your Own Beliefs*](/reading/the-toolbox/red-teaming/)](/reading/the-toolbox/red-teaming/).)
 
 **Better methods:**
 * **Brainwriting:** Everyone writes ideas silently first, then shares.
@@ -34,7 +34,7 @@ Many studies since have found the opposite: people working **alone**, then pooli
 * **Leaders speak last**, so they don't steer everyone.
 
 **The philosophical lesson:**
-Thinking is both individual and social. Good reasoning often needs time alone and time together. (See [*The Art of Conversation*](/reading/philosophy-of-language/conversation/).)
+Thinking is both individual and social. Good reasoning often needs time alone and time together. (See [[*The Art of Conversation*](/reading/philosophy-of-language/conversation/)](/reading/philosophy-of-language/conversation/).)
 
 ### Reflection
 *In group discussions you've been part of, did the best ideas come out? What stopped people from sharing?*

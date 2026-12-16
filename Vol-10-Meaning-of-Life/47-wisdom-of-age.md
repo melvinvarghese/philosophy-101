@@ -29,7 +29,7 @@ Writing in his sixties, Cicero argued against four complaints about age: that it
 Illness, loneliness, the deaths of friends. Honesty requires admitting these. (See *Grief* and *Loneliness*.)
 
 **How societies treat elders:**
-Many cultures honor elders as keepers of knowledge. (See [*What Do We Owe Our Parents?*](/reading/ethics/what-we-owe-parents/)) Others push them to the margins.
+Many cultures honor elders as keepers of knowledge. (See [[*What Do We Owe Our Parents?*](/reading/ethics/what-we-owe-parents/)](/reading/ethics/what-we-owe-parents/)) Others push them to the margins.
 
 ### Reflection
 *What do you hope to have learned by the time you're old? What could you start learning now?*

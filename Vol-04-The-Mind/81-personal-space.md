@@ -22,14 +22,14 @@ In the 1960s, the anthropologist Edward T. Hall studied how people use space. He
 The distances vary greatly between cultures and situations.
 
 **Why it matters to the mind:**
-* **Comfort and threat:** Unwanted closeness can trigger alarm. Some research suggests the brain's threat-detection systems are involved. (See [*Fear: Friend or Enemy?*](/reading/the-mind/fear/))
-* **The body schema:** Our sense of the space around our body seems to extend beyond the skin, a "peripersonal space" the brain monitors closely. (See [*Do You See Your Own Body Accurately?*](/reading/the-mind/body-image/))
+* **Comfort and threat:** Unwanted closeness can trigger alarm. Some research suggests the brain's threat-detection systems are involved. (See [[*Fear: Friend or Enemy?*](/reading/the-mind/fear/)](/reading/the-mind/fear/))
+* **The body schema:** Our sense of the space around our body seems to extend beyond the skin, a "peripersonal space" the brain monitors closely. (See [[*Do You See Your Own Body Accurately?*](/reading/the-mind/body-image/)](/reading/the-mind/body-image/))
 
 **Culture and context:**
-In crowded trains, people tolerate closeness by avoiding eye contact and acting as if others aren't there. In some cultures, close conversation distances are normal; in others, they feel intrusive. Misunderstandings can follow. (See [*Politeness: Why We Don't Say What We Mean*](/reading/philosophy-of-language/politeness/).)
+In crowded trains, people tolerate closeness by avoiding eye contact and acting as if others aren't there. In some cultures, close conversation distances are normal; in others, they feel intrusive. Misunderstandings can follow. (See [[*Politeness: Why We Don't Say What We Mean*](/reading/philosophy-of-language/politeness/)](/reading/philosophy-of-language/politeness/).)
 
 **Ethics of space:**
-Respecting someone's space is a form of respect for their autonomy and body. (See [*Consent: What Makes a Yes Real?*](/reading/ethics/consent/))
+Respecting someone's space is a form of respect for their autonomy and body. (See [[*Consent: What Makes a Yes Real?*](/reading/ethics/consent/)](/reading/ethics/consent/))
 
 **Online space:**
 Do we have "personal space" online? Unwanted messages and comments can feel like intrusions too. (See *Privacy: 'I Have Nothing to Hide'*.)

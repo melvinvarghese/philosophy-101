@@ -20,17 +20,17 @@ Almost every legal system says no, if certain conditions are met. Self-defense i
 
 **Why is it allowed?**
 * **Forfeiture:** By attacking you, the aggressor gives up some of their right not to be harmed.
-* **Self-preservation:** Hobbes thought the right to defend your life could never be given away. (See [*Hobbes: Why We Need a Leviathan*](/reading/politics/hobbes/).)
+* **Self-preservation:** Hobbes thought the right to defend your life could never be given away. (See [[*Hobbes: Why We Need a Leviathan*](/reading/politics/hobbes/)](/reading/politics/hobbes/).)
 * **Responsibility:** If someone must be harmed, it's fairer that it be the person who created the danger.
 
 **Hard cases:**
 * **Honest mistakes:** You reasonably believe a toy gun is real. Many systems still excuse you, but whose perspective counts as "reasonable"?
-* **Bias:** Research and court cases show that fear can be shaped by prejudice. Should the law accept fear that's partly based on stereotypes? (See [*First Impressions: Can You Judge a Book by Its Cover?*](/reading/epistemology/first-impressions/))
+* **Bias:** Research and court cases show that fear can be shaped by prejudice. Should the law accept fear that's partly based on stereotypes? (See [[*First Impressions: Can You Judge a Book by Its Cover?*](/reading/epistemology/first-impressions/)](/reading/epistemology/first-impressions/))
 * **Long-term abuse:** People who have suffered ongoing abuse may act when the abuser isn't immediately attacking. Should imminence be applied strictly?
 * **Defending others:** Most systems allow you to defend third parties too.
 
 **Philosophical link:**
-The same logic applies to nations defending themselves. (See [*Can a War Ever Be Just?*](/reading/politics/just-war/))
+The same logic applies to nations defending themselves. (See [[*Can a War Ever Be Just?*](/reading/politics/just-war/)](/reading/politics/just-war/))
 
 ### Reflection
 *Where would you draw the line between defending yourself and taking revenge? What makes the difference?*

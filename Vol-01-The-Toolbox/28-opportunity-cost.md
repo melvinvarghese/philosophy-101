@@ -26,7 +26,7 @@ Not quite. It cost you everything else you could have done with those hours: see
 **How to use it:**
 1. **Name the alternatives.** Before deciding, ask: what else could I do with this time, money or energy?
 2. **Compare to the best alternative,** not to doing nothing.
-3. **Remember time is the scarcest resource.** You can earn more money; you can't earn more hours. (See [*Seneca: On the Shortness of Life*](/reading/the-ancients/seneca/).)
+3. **Remember time is the scarcest resource.** You can earn more money; you can't earn more hours. (See [[*Seneca: On the Shortness of Life*](/reading/the-ancients/seneca/)](/reading/the-ancients/seneca/).)
 
 **Philosophy connection:**
 Every choice is also a rejection of other possible lives. (See *Possible Worlds*.) Existentialists saw this as both the burden and the dignity of freedom: choosing one path means giving up others forever.

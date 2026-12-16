@@ -21,7 +21,7 @@ Today, many worry it does the opposite. Both may be true.
 **How it can harm democracy:**
 * **Outrage pays:** Posts that make people angry often spread fastest, and platforms profit from attention. (See *Attention*.)
 * **Bubbles:** We tend to follow people who agree with us, and algorithms show us more of the same. (See *Confirmation Bias*.)
-* **Misinformation:** False stories can spread faster than corrections. (See [*How to Read the News Without Being Fooled*](/reading/the-toolbox/reading-the-news/).)
+* **Misinformation:** False stories can spread faster than corrections. (See [[*How to Read the News Without Being Fooled*](/reading/the-toolbox/reading-the-news/)](/reading/the-toolbox/reading-the-news/).)
 * **Private power:** A few companies decide what billions of people see, with little public accountability. (See *Power*.)
 
 **What democracy needs (according to many philosophers):**

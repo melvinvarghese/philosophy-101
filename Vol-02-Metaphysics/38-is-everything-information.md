@@ -24,7 +24,7 @@ Physicist John Archibald Wheeler proposed that every physical thing (every "it")
 **The puzzles:**
 * **Information about what?** Usually information is *about* something. If everything is information, what is it information about?
 * **Information needs a reader?** A pattern counts as information partly because something can interpret it. Does the universe need an interpreter? (Compare *Idealism*.)
-* **Is it just a metaphor?** Every age describes the world in terms of its favorite technology: clocks, steam engines, computers. (See [*Is Your Mind a Computer?*](/reading/the-mind/is-the-mind-a-computer/))
+* **Is it just a metaphor?** Every age describes the world in terms of its favorite technology: clocks, steam engines, computers. (See [[*Is Your Mind a Computer?*](/reading/the-mind/is-the-mind-a-computer/)](/reading/the-mind/is-the-mind-a-computer/))
 
 **Why it matters:**
 How we picture the basic stuff of reality shapes how we think about minds, AI and whether a simulated world could be "real."

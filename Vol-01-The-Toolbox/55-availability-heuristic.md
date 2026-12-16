@@ -20,13 +20,13 @@ The psychologists Amos Tversky and Daniel Kahneman described this in the 1970s. 
 Things that happen often are usually easy to remember. It's a useful shortcut.
 
 **But it misleads when:**
-* **Events are vivid:** Plane crashes, shark attacks and terrorism are dramatic and widely reported, so they feel more common than quieter dangers like car accidents or heart disease. (See [*Thinking Clearly About Risk*](/reading/the-toolbox/thinking-about-risk/).)
+* **Events are vivid:** Plane crashes, shark attacks and terrorism are dramatic and widely reported, so they feel more common than quieter dangers like car accidents or heart disease. (See [[*Thinking Clearly About Risk*](/reading/the-toolbox/thinking-about-risk/)](/reading/the-toolbox/thinking-about-risk/).)
 * **Events are recent:** After a burglary in your street, you might overestimate the risk for months.
 * **You're surrounded by examples:** If all your friends are entrepreneurs, starting a business might seem more likely to succeed than it is. (See *Survivorship Bias*.)
 
 **How to correct for it:**
 * **Ask for the numbers:** How often does this actually happen? (See *Base Rates*.)
-* **Notice the source:** Is this coming to mind because it's common, or because it was on the news? (See [*How to Read the News Without Being Fooled*](/reading/the-toolbox/reading-the-news/).)
+* **Notice the source:** Is this coming to mind because it's common, or because it was on the news? (See [[*How to Read the News Without Being Fooled*](/reading/the-toolbox/reading-the-news/)](/reading/the-toolbox/reading-the-news/).)
 * **Look for counterexamples:** What examples am I *not* thinking of?
 
 ### Reflection

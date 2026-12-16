@@ -27,7 +27,7 @@ Studies of social networks suggest that habits and moods can spread through grou
 **Questions to ask:**
 * Do I feel more like my best self around them?
 * Do we support each other's growth?
-* Can we be honest with each other? (See [*Brutal Honesty or Kind Tact?*](/reading/ethics/honesty-and-tact/))
+* Can we be honest with each other? (See [[*Brutal Honesty or Kind Tact?*](/reading/ethics/honesty-and-tact/)](/reading/ethics/honesty-and-tact/))
 
 **Being a good friend:**
 The flip side: you're also someone else's company. What do you bring to your friendships? (See *Hospitality*.)

@@ -18,11 +18,11 @@ Picasso is often quoted as saying, "It took me four years to paint like Raphael,
 
 **Reasons to call it art:**
 * **Expression:** Children draw what matters to them, not just what they see. A huge dog, a tiny house: importance shown through size. (See *What Is Art?*)
-* **Freedom:** No worry about "getting it right." (See [*The Joy of Being a Beginner*](/reading/meaning-of-life/being-a-beginner/).)
+* **Freedom:** No worry about "getting it right." (See [[*The Joy of Being a Beginner*](/reading/meaning-of-life/being-a-beginner/)](/reading/meaning-of-life/being-a-beginner/).)
 * **Play:** Art often begins as play. (See *Play*.)
 
 **Reasons for hesitation:**
-* **Intention:** Many children are exploring, not deliberately making art. Does that matter? (See [*Can a Machine Make Art?*](/reading/aesthetics/can-machines-make-art/))
+* **Intention:** Many children are exploring, not deliberately making art. Does that matter? (See [[*Can a Machine Make Art?*](/reading/aesthetics/can-machines-make-art/)](/reading/aesthetics/can-machines-make-art/))
 * **Skill and tradition:** Much great art involves mastering a tradition, then transforming it. (See *Originality*.)
 
 **What children lose:**

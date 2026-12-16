@@ -27,7 +27,7 @@ Is a law valid because it's just? Or because it was properly made?
 * **Criticism:** Hart argued that separating them makes it easier to say clearly, "This is the law, and it is wicked," and then resist it. (See *Civil Disobedience*.)
 
 **The challenge:**
-Critics like Lon Fuller and Ronald Dworkin argued that law can't be fully separated from morality. Judges often rely on principles like fairness to decide hard cases. (See *Natural Law* and [*How Should Judges Read the Law?*](/reading/philosophy-of-law/how-judges-read-the-law/))
+Critics like Lon Fuller and Ronald Dworkin argued that law can't be fully separated from morality. Judges often rely on principles like fairness to decide hard cases. (See *Natural Law* and [[*How Should Judges Read the Law?*](/reading/philosophy-of-law/how-judges-read-the-law/)](/reading/philosophy-of-law/how-judges-read-the-law/))
 
 ### Reflection
 *Can you think of a rule that was "the law" but was clearly unjust? Was it still law?*

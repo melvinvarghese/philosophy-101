@@ -25,13 +25,13 @@ Biology textbooks often list traits like:
 But each one has exceptions. Mules can't reproduce; crystals grow; fire "metabolizes."
 
 **Old answers:**
-* **Aristotle** thought living things have a **soul** (psyche), not a ghost but an organizing principle: nutrition for plants, sensation for animals, reason for humans. (See [*Aristotle: What Is It For?*](/reading/the-ancients/aristotle-purpose/))
+* **Aristotle** thought living things have a **soul** (psyche), not a ghost but an organizing principle: nutrition for plants, sensation for animals, reason for humans. (See [[*Aristotle: What Is It For?*](/reading/the-ancients/aristotle-purpose/)](/reading/the-ancients/aristotle-purpose/))
 * **Vitalism:** Some later thinkers believed a special "life force" separated living from non-living matter. Modern biology has largely abandoned this idea.
 
 **Modern answers:**
 * **Life as chemistry:** Life is a special kind of organized chemistry, with nothing extra needed. (See *Emergence*.)
 * **NASA's working definition:** a self-sustaining chemical system capable of Darwinian evolution.
-* **Life as information:** DNA stores and copies instructions. (See [*Is Everything Made of Information?*](/reading/metaphysics/is-everything-information/))
+* **Life as information:** DNA stores and copies instructions. (See [[*Is Everything Made of Information?*](/reading/metaphysics/is-everything-information/)](/reading/metaphysics/is-everything-information/))
 
 **Why it matters:**
 * **Searching for alien life:** What should we look for? (See *Are We Alone?*)

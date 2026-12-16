@@ -22,7 +22,7 @@ Bergson argued that treating time only as a line of equal moments misses what it
 Analysis cuts reality into pieces. Intuition, for Bergson, grasps the living flow directly. (See *Gut Feelings* and *Things or Happenings?*)
 
 **Élan vital:**
-He proposed a "vital impulse" driving evolution toward ever more complex and creative forms of life. Most biologists rejected this as unscientific, but it inspired writers and artists. (See [*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/).)
+He proposed a "vital impulse" driving evolution toward ever more complex and creative forms of life. Most biologists rejected this as unscientific, but it inspired writers and artists. (See [[*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/)](/reading/the-moderns/darwin-and-philosophy/).)
 
 **Debate with Einstein:**
 In 1922, Bergson and Einstein publicly disagreed about the nature of time. Physicists sided with Einstein, but philosophers still discuss whether physics captures lived time. (See *The Arrow of Time*.)

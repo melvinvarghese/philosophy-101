@@ -22,14 +22,14 @@ What should we make of that?
 An old Indian parable tells of blind men touching an elephant: one feels a trunk and says "snake," another a leg and says "tree." Each grasps part of the truth. Pluralists like this story; critics ask who gets to see the whole elephant.
 
 **Challenges to pluralism:**
-* Religions make **contradictory** claims: is there a personal God or not? Is there a permanent self or not? (See [*Can Something Be True and False at Once?*](/reading/metaphysics/non-contradiction/))
+* Religions make **contradictory** claims: is there a personal God or not? Is there a permanent self or not? (See [[*Can Something Be True and False at Once?*](/reading/metaphysics/non-contradiction/)](/reading/metaphysics/non-contradiction/))
 * Pluralism may itself be one more view, claiming to know better than all the religions.
 
 **The accident of birth:**
-Most people hold the religion they were raised in. Does that make their beliefs less reasonable? (See [*When Smart People Disagree With You*](/reading/epistemology/disagreement/).)
+Most people hold the religion they were raised in. Does that make their beliefs less reasonable? (See [[*When Smart People Disagree With You*](/reading/epistemology/disagreement/)](/reading/epistemology/disagreement/).)
 
 **Living together:**
-Whatever one believes, religious diversity raises practical questions of tolerance and respect. (See [*Tolerance: Should We Tolerate the Intolerant?*](/reading/politics/tolerance/) and [*Secularism: Religion and the State*](/reading/politics/secularism/).)
+Whatever one believes, religious diversity raises practical questions of tolerance and respect. (See [[*Tolerance: Should We Tolerate the Intolerant?*](/reading/politics/tolerance/)](/reading/politics/tolerance/) and [*Secularism: Religion and the State*](/reading/politics/secularism/).)
 
 ### Reflection
 *If you had been born in a different country, would you likely hold different beliefs? What does that suggest to you, if anything?*

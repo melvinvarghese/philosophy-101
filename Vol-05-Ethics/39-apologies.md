@@ -29,7 +29,7 @@ Philosopher Nick Smith, in *I Was Wrong*, describes elements of a complete ("cat
 * **The justification:** "I'm sorry, but..."
 
 **Why apologizing is hard:**
-It requires admitting fault, which can feel like losing. (See [*How to Change Your Mind Gracefully*](/reading/the-toolbox/changing-your-mind/).) It also exposes us to the risk of not being forgiven.
+It requires admitting fault, which can feel like losing. (See [[*How to Change Your Mind Gracefully*](/reading/the-toolbox/changing-your-mind/)](/reading/the-toolbox/changing-your-mind/).) It also exposes us to the risk of not being forgiven.
 
 **Why it matters:**
 A real apology respects the person harmed, repairs trust, and can make forgiveness possible. (See *Forgiveness*.) It also helps the apologizer: guilt can become repair rather than shame. (See *Shame and Guilt*.)

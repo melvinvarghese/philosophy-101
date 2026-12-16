@@ -24,14 +24,14 @@ Each word choice carries a judgment. That's **loaded language**: words with emot
 
 **Why it matters:**
 * It can skip the argument: if you accept the word, you've accepted the conclusion. (Compare *Logical Fallacies*.)
-* It's a key tool of propaganda and spin. (See [*How Propaganda Works*](/reading/epistemology/propaganda/).)
-* It shapes thinking without our noticing. (See [*Can You Think Without Words?*](/reading/the-mind/thinking-without-words/))
+* It's a key tool of propaganda and spin. (See [[*How Propaganda Works*](/reading/epistemology/propaganda/)](/reading/epistemology/propaganda/).)
+* It shapes thinking without our noticing. (See [[*Can You Think Without Words?*](/reading/the-mind/thinking-without-words/)](/reading/the-mind/thinking-without-words/))
 
 **How to spot and handle it:**
 1. **Notice the emotion** a word triggers.
 2. **Find a neutral description:** What happened, in plain words?
 3. **Ask who chose this word,** and why.
-4. **Watch your own language,** especially in disagreements. (See [*How to Disagree Well*](/reading/the-toolbox/how-to-disagree-well/).)
+4. **Watch your own language,** especially in disagreements. (See [[*How to Disagree Well*](/reading/the-toolbox/how-to-disagree-well/)](/reading/the-toolbox/how-to-disagree-well/).)
 
 **No perfectly neutral words:**
 All language carries some perspective. The goal isn't perfect neutrality but awareness.

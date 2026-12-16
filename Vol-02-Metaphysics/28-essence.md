@@ -14,13 +14,13 @@ Your dog could lose its tail, go grey, or learn a new trick, and still be your d
 But some features seem deeper. Could your dog become a cat and still be the same dog? Most people say no. Being a dog seems **essential** to it.
 
 **Aristotle's idea:**
-Every thing has an **essence**: the features that make it the kind of thing it is. A triangle's essence is to have three sides. A human's essence, Aristotle thought, is to be a rational animal. (See [*Aristotle: What Is It For?*](/reading/the-ancients/aristotle-purpose/))
+Every thing has an **essence**: the features that make it the kind of thing it is. A triangle's essence is to have three sides. A human's essence, Aristotle thought, is to be a rational animal. (See [[*Aristotle: What Is It For?*](/reading/the-ancients/aristotle-purpose/)](/reading/the-ancients/aristotle-purpose/))
 
 **The modern twist:**
 Philosopher Saul Kripke argued that some things have essences we discover through science. Water is *essentially* H₂O. Even if something looked and tasted exactly like water but had a different chemical makeup, it wouldn't be water.
 
 **Doubts about essences:**
-* **Species change:** Darwin showed species gradually evolve. There's no fixed "dog essence," only populations changing over time. (See [*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/).)
+* **Species change:** Darwin showed species gradually evolve. There's no fixed "dog essence," only populations changing over time. (See [[*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/)](/reading/the-moderns/darwin-and-philosophy/).)
 * **Social categories:** Thinking groups of people have fixed essences ("men are naturally...", "that nationality is just...") can lead to stereotypes and prejudice.
 * **Existentialism:** Sartre said for humans, "existence precedes essence." We aren't born with a fixed nature; we create ourselves. (See *Existentialism*.)
 

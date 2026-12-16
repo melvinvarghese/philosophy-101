@@ -15,7 +15,7 @@ Is that beauty? Could sport even be art?
 
 **Sport's beauty:**
 * **Grace and skill:** Movement that looks effortless because of years of practice. (Compare *Dance*.)
-* **Drama:** Sport has suspense, reversals and climaxes, like a story nobody has written yet. (See [*What Makes a Good Story?*](/reading/aesthetics/what-makes-a-good-story/))
+* **Drama:** Sport has suspense, reversals and climaxes, like a story nobody has written yet. (See [[*What Makes a Good Story?*](/reading/aesthetics/what-makes-a-good-story/)](/reading/aesthetics/what-makes-a-good-story/))
 * **Excellence:** Seeing humans do something at the limit of what's possible.
 
 **Is it art?**

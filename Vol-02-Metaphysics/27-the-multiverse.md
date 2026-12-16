@@ -21,7 +21,7 @@ Maybe the universe isn't the only one. Some physicists and philosophers take ser
 * Others say a multiverse explains it: we necessarily find ourselves in a universe where we *can* exist (the **anthropic principle**).
 
 **Is it even science?**
-If other universes can never be observed, can a multiverse theory ever be tested? Critics say it's metaphysics dressed up as physics. (See [*Science and Falsifiability*](/reading/epistemology/falsifiability/).) Defenders reply that a theory can be supported by its testable predictions about *our* universe.
+If other universes can never be observed, can a multiverse theory ever be tested? Critics say it's metaphysics dressed up as physics. (See [[*Science and Falsifiability*](/reading/epistemology/falsifiability/)](/reading/epistemology/falsifiability/).) Defenders reply that a theory can be supported by its testable predictions about *our* universe.
 
 **Philosophical puzzles:**
 * If every possible version of you exists somewhere, do your choices still matter? (See *Possible Worlds*.)

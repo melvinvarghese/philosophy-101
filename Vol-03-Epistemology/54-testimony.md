@@ -23,10 +23,10 @@ Reid argued that we are built with a tendency to speak the truth and a matching 
 Hume's view faces a puzzle. Young children learn language, names and facts from adults long before they could have checked anyone's track record. If trust needed evidence first, how could they learn anything?
 
 **The gullibility problem:**
-Reid's view faces the opposite puzzle. If we trust by default, aren't we easy prey for liars and propaganda? (See [*How Propaganda Works*](/reading/epistemology/propaganda/).)
+Reid's view faces the opposite puzzle. If we trust by default, aren't we easy prey for liars and propaganda? (See [[*How Propaganda Works*](/reading/epistemology/propaganda/)](/reading/epistemology/propaganda/).)
 
 **A middle path:**
-Many philosophers today say: trust by default, but stay **alert**. Watch for warning signs (incentives to deceive, claims that are too good to be true, sources with bad track records) and withdraw trust when they appear. (See [*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/))
+Many philosophers today say: trust by default, but stay **alert**. Watch for warning signs (incentives to deceive, claims that are too good to be true, sources with bad track records) and withdraw trust when they appear. (See [[*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/)](/reading/epistemology/trusting-experts/))
 
 **Why it matters:**
 How you answer shapes how you treat other people's words, and whose words you take seriously. (See *Who Gets Believed?*)

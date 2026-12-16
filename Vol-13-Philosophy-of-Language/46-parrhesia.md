@@ -18,21 +18,21 @@ Parrhesia wasn't just honesty. It involved:
 * **Duty:** speaking because you feel obliged, to help others or improve the listener.
 
 **Examples:**
-* **Diogenes** is said to have told Alexander the Great, who offered him anything he wished, to step out of his sunlight. (See [*Diogenes the Cynic: Living Like a Dog*](/reading/the-ancients/diogenes-the-cynic/).)
-* **Socrates** questioned powerful Athenians and was executed. (See [*The Trial of Socrates: Dying for Questions*](/reading/the-ancients/the-trial-of-socrates/).)
-* In Athenian democracy, citizens valued the right to speak freely in the assembly. (See [*Pericles' Funeral Oration: Democracy's First Ideal*](/reading/the-ancients/pericles-funeral-oration/).)
+* **Diogenes** is said to have told Alexander the Great, who offered him anything he wished, to step out of his sunlight. (See [[*Diogenes the Cynic: Living Like a Dog*](/reading/the-ancients/diogenes-the-cynic/)](/reading/the-ancients/diogenes-the-cynic/).)
+* **Socrates** questioned powerful Athenians and was executed. (See [[*The Trial of Socrates: Dying for Questions*](/reading/the-ancients/the-trial-of-socrates/)](/reading/the-ancients/the-trial-of-socrates/).)
+* In Athenian democracy, citizens valued the right to speak freely in the assembly. (See [[*Pericles' Funeral Oration: Democracy's First Ideal*](/reading/the-ancients/pericles-funeral-oration/)](/reading/the-ancients/pericles-funeral-oration/).)
 
 **Foucault's lectures:**
-Late in his life, Michel Foucault gave lectures on parrhesia, examining how truth-telling involves courage and risk, and how it relates to power. (See [*Michel Foucault: Power Is Everywhere*](/reading/the-moderns/foucault/).)
+Late in his life, Michel Foucault gave lectures on parrhesia, examining how truth-telling involves courage and risk, and how it relates to power. (See [[*Michel Foucault: Power Is Everywhere*](/reading/the-moderns/foucault/)](/reading/the-moderns/foucault/).)
 
 **Frank speech vs. flattery:**
-Ancient writers contrasted the frank friend with the flatterer. (See [*Flattery: Kindness or Manipulation?*](/reading/ethics/flattery/))
+Ancient writers contrasted the frank friend with the flatterer. (See [[*Flattery: Kindness or Manipulation?*](/reading/ethics/flattery/)](/reading/ethics/flattery/))
 
 **Parrhesia today:**
-Journalists, whistleblowers, dissidents and ordinary people who tell hard truths to bosses, families or governments. (See [*A Free Press: Why Democracy Needs Journalists*](/reading/politics/free-press/) and [*Whistleblowing: Betrayal or Duty?*](/reading/ethics/whistleblowing/))
+Journalists, whistleblowers, dissidents and ordinary people who tell hard truths to bosses, families or governments. (See [[*A Free Press: Why Democracy Needs Journalists*](/reading/politics/free-press/)](/reading/politics/free-press/) and [*Whistleblowing: Betrayal or Duty?*](/reading/ethics/whistleblowing/))
 
 **Wisdom in frankness:**
-Frankness can be kind or cruel. The ancients valued it most when combined with care for the listener. (See [*Brutal Honesty or Kind Tact?*](/reading/ethics/honesty-and-tact/))
+Frankness can be kind or cruel. The ancients valued it most when combined with care for the listener. (See [[*Brutal Honesty or Kind Tact?*](/reading/ethics/honesty-and-tact/)](/reading/ethics/honesty-and-tact/))
 
 ### Reflection
 *When did you last say something true that was risky to say? What gave you the courage, or what stopped you?*

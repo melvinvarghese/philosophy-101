@@ -24,8 +24,8 @@ As a teenager, he stole pears he didn't even want, just for the thrill of doing 
 "What is time? If no one asks me, I know; if I want to explain it, I don't know." His reflections on time still interest philosophers. (See *What Is Time?*)
 
 **Other big ideas:**
-* **Free will and evil:** Evil comes from misuse of free will, not from God. (See [*The Problem of God*](/reading/metaphysics/the-problem-of-god/).)
-* **Just war:** He helped develop ideas about when war can be justified. (See [*Can a War Ever Be Just?*](/reading/politics/just-war/))
+* **Free will and evil:** Evil comes from misuse of free will, not from God. (See [[*The Problem of God*](/reading/metaphysics/the-problem-of-god/)](/reading/metaphysics/the-problem-of-god/).)
+* **Just war:** He helped develop ideas about when war can be justified. (See [[*Can a War Ever Be Just?*](/reading/politics/just-war/)](/reading/politics/just-war/))
 
 ### Reflection
 *What are you restless for? What have you hoped would satisfy you, and did it?*

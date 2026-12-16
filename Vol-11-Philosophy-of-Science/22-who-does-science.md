@@ -20,9 +20,9 @@ But history suggests that **who** asks the questions shapes **which** questions 
 
 **Feminist philosophy of science:**
 Philosophers like Helen Longino and Sandra Harding argued:
-* **Objectivity is social:** It comes not from individual scientists being perfectly neutral, but from a **community** that criticizes from many perspectives. (See [*Peer Review: Science Checking Itself*](/reading/philosophy-of-science/peer-review/).)
-* **Diversity helps:** People from different backgrounds notice different assumptions and blind spots. (See [*Confirmation Bias: Seeing What You Expect*](/reading/the-toolbox/confirmation-bias/).)
-* **Standpoint:** Harding argued that people at the margins can sometimes see what those in power overlook. (See [*Who Gets Believed? Epistemic Injustice*](/reading/epistemology/who-gets-believed/).)
+* **Objectivity is social:** It comes not from individual scientists being perfectly neutral, but from a **community** that criticizes from many perspectives. (See [[*Peer Review: Science Checking Itself*](/reading/philosophy-of-science/peer-review/)](/reading/philosophy-of-science/peer-review/).)
+* **Diversity helps:** People from different backgrounds notice different assumptions and blind spots. (See [[*Confirmation Bias: Seeing What You Expect*](/reading/the-toolbox/confirmation-bias/)](/reading/the-toolbox/confirmation-bias/).)
+* **Standpoint:** Harding argued that people at the margins can sometimes see what those in power overlook. (See [[*Who Gets Believed? Epistemic Injustice*](/reading/epistemology/who-gets-believed/)](/reading/epistemology/who-gets-believed/).)
 
 **Not relativism:**
 These philosophers don't say all views are equally valid. They argue that diverse criticism makes science **more** reliable.

@@ -26,7 +26,7 @@ The 1755 Lisbon earthquake, which killed tens of thousands, had shaken Voltaire'
 "I disapprove of what you say, but I will defend to the death your right to say it" sums up his attitude, but it was written by a later biographer, Evelyn Beatrice Hall, not by Voltaire himself. (See *Free Speech*.)
 
 **Legacy:**
-He showed that humor and satire can be powerful tools against injustice. (See [*Why Do We Laugh?*](/reading/aesthetics/why-do-we-laugh/))
+He showed that humor and satire can be powerful tools against injustice. (See [[*Why Do We Laugh?*](/reading/aesthetics/why-do-we-laugh/)](/reading/aesthetics/why-do-we-laugh/))
 
 ### Reflection
 *What is your "garden," the useful work close at hand that you could tend today?*

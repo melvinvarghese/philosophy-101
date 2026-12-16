@@ -14,7 +14,7 @@ Many great medieval cathedrals took well over a century to build. The stonemason
 Why would anyone work on something they'd never see completed?
 
 **Short-term thinking:**
-Much of modern life runs on short cycles: the next quarter, the next election, the next post. Long-term problems (climate, debt, education) are hard to solve when no one is rewarded for thinking beyond a few years. (See [*What Do We Owe Future Generations?*](/reading/ethics/future-generations/))
+Much of modern life runs on short cycles: the next quarter, the next election, the next post. Long-term problems (climate, debt, education) are hard to solve when no one is rewarded for thinking beyond a few years. (See [[*What Do We Owe Future Generations?*](/reading/ethics/future-generations/)](/reading/ethics/future-generations/))
 
 **Thinking long:**
 * **Planting trees:** A proverb often quoted says a society grows great when people plant trees whose shade they will never sit in.

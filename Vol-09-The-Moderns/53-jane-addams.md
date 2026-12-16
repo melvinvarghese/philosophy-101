@@ -18,10 +18,10 @@ Addams didn't write from an ivory tower. She thought ethics and democracy had to
 She argued that democracy is more than voting. It's a way of life built on sympathy and shared experience, where people learn from each other across class and culture. (See *Democracy* and *Community*.)
 
 **Against charity from above:**
-She criticized well-meaning charity workers who judged the poor by middle-class standards without understanding their lives. Real help, she believed, begins with listening. (See [*Why Should Society Help the Poor?*](/reading/politics/why-help-the-poor/))
+She criticized well-meaning charity workers who judged the poor by middle-class standards without understanding their lives. Real help, she believed, begins with listening. (See [[*Why Should Society Help the Poor?*](/reading/politics/why-help-the-poor/)](/reading/politics/why-help-the-poor/))
 
 **Peace:**
-Addams opposed the First World War, which made her deeply unpopular at the time. In 1931 she became the first American woman awarded the Nobel Peace Prize. (See [*Can a War Ever Be Just?*](/reading/politics/just-war/))
+Addams opposed the First World War, which made her deeply unpopular at the time. In 1931 she became the first American woman awarded the Nobel Peace Prize. (See [[*Can a War Ever Be Just?*](/reading/politics/just-war/)](/reading/politics/just-war/))
 
 **Legacy:**
 She helped shape social work, public playgrounds, labor laws protecting children, and women's suffrage. Philosophers now increasingly recognize her as an important pragmatist thinker. (See *William James and Pragmatism*.)

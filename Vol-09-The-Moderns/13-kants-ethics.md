@@ -12,7 +12,7 @@ permalink: "/reading/the-moderns/kants-ethics/"
 Immanuel Kant led a famously regular life in Königsberg; neighbors were said to set their clocks by his daily walk. His ethics is just as orderly, and still one of the most influential ever written.
 
 **Morality isn't about consequences:**
-Unlike utilitarians, Kant thought the rightness of an act doesn't depend on its results. It depends on the principle behind it, and on doing it from **duty**, not just because it benefits you. (See [*The Heavyweights: Outcome vs. Duty*](/reading/ethics/utilitarianism-vs-deontology/).)
+Unlike utilitarians, Kant thought the rightness of an act doesn't depend on its results. It depends on the principle behind it, and on doing it from **duty**, not just because it benefits you. (See [[*The Heavyweights: Outcome vs. Duty*](/reading/ethics/utilitarianism-vs-deontology/)](/reading/ethics/utilitarianism-vs-deontology/).)
 
 **The categorical imperative, version 1:**
 "Act only according to that maxim whereby you can at the same time will that it should become a universal law."
@@ -27,7 +27,7 @@ You may use the bus driver's help, but you must still respect them as a person w
 It grounds human dignity and rights: every person matters, not because of what they're useful for, but because they are rational, free beings.
 
 **The famous difficulty:**
-Kant said you may not lie even to a murderer asking where your friend is. (See [*Is Lying Ever Okay?*](/reading/ethics/is-lying-ever-okay/))
+Kant said you may not lie even to a murderer asking where your friend is. (See [[*Is Lying Ever Okay?*](/reading/ethics/is-lying-ever-okay/)](/reading/ethics/is-lying-ever-okay/))
 
 ### Reflection
 *Think of a small rule you break, like skipping a queue. What would happen if everyone did it? Does that change how you see it?*

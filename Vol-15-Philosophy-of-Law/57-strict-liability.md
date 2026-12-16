@@ -14,7 +14,7 @@ A shopkeeper sells a packet of food that turns out to be contaminated. She bough
 This is **strict liability**: you can be responsible even without carelessness or bad intent.
 
 **Normally, the law cares about fault.**
-Most crimes require a guilty mind: intention, knowledge or recklessness. (See [*A Guilty Mind: Why Intentions Matter in Law*](/reading/philosophy-of-law/mens-rea/).) Strict liability is the exception.
+Most crimes require a guilty mind: intention, knowledge or recklessness. (See [[*A Guilty Mind: Why Intentions Matter in Law*](/reading/philosophy-of-law/mens-rea/)](/reading/philosophy-of-law/mens-rea/).) Strict liability is the exception.
 
 **Where it's used:**
 * **Food and drug safety:** Selling unsafe or adulterated products.
@@ -28,9 +28,9 @@ Most crimes require a guilty mind: intention, knowledge or recklessness. (See [*
 * **Practicality:** Proving what every company knew would be nearly impossible.
 
 **Why it troubles philosophers:**
-* **Punishing the blameless:** It seems unfair to punish someone who did everything right. (See [*Blame: When Is Someone Really Responsible?*](/reading/ethics/blame/))
-* **Moral luck:** Two equally careful sellers get different outcomes only because of bad luck. (See [*Moral Luck: Blame for Things You Can't Control*](/reading/ethics/moral-luck/).)
-* **Purpose of punishment:** If someone couldn't have acted differently, what does punishment teach? (See [*Why Do We Punish People?*](/reading/politics/why-punish/))
+* **Punishing the blameless:** It seems unfair to punish someone who did everything right. (See [[*Blame: When Is Someone Really Responsible?*](/reading/ethics/blame/)](/reading/ethics/blame/))
+* **Moral luck:** Two equally careful sellers get different outcomes only because of bad luck. (See [[*Moral Luck: Blame for Things You Can't Control*](/reading/ethics/moral-luck/)](/reading/ethics/moral-luck/).)
+* **Purpose of punishment:** If someone couldn't have acted differently, what does punishment teach? (See [[*Why Do We Punish People?*](/reading/politics/why-punish/)](/reading/politics/why-punish/))
 
 **A common compromise:**
 Many legal systems use strict liability mainly for fines and compensation, not prison. Paying for harm you caused feels fairer than being branded a criminal for it.

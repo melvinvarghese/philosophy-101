@@ -24,7 +24,7 @@ The harm is double: the person is insulted, and everyone loses true information.
 Sometimes people lack the **words** to make sense of their own experience, because those concepts haven't been developed yet. Fricker's example: before the term "sexual harassment" existed, many people experienced it but struggled to name or explain it, even to themselves.
 
 **Why it matters for knowledge:**
-Knowledge is shared. (See [*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/)) If some voices are systematically ignored, society's knowledge has blind spots.
+Knowledge is shared. (See [[*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/)](/reading/epistemology/trusting-experts/)) If some voices are systematically ignored, society's knowledge has blind spots.
 
 **What helps:**
 * Noticing your own first reactions to who is speaking.

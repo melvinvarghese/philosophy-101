@@ -14,7 +14,7 @@ You catch a cold. You take a new herbal remedy. A week later, you're better.
 Did the remedy work? Maybe. But colds usually go away in about a week anyway. (See *Regression to the Mean*.)
 
 **The problem:**
-To know whether something causes an effect, you need to know what would have happened **without** it. But you can't run your life twice. (See [*Correlation Is Not Causation*](/reading/the-toolbox/correlation-and-causation/).)
+To know whether something causes an effect, you need to know what would have happened **without** it. But you can't run your life twice. (See [[*Correlation Is Not Causation*](/reading/the-toolbox/correlation-and-causation/)](/reading/the-toolbox/correlation-and-causation/).)
 
 **The solution: comparison**
 A **controlled experiment** compares two groups that are alike in every important way, except one gets the treatment and the other doesn't.

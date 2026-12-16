@@ -18,11 +18,11 @@ Pascal thought reason couldn't prove or disprove God. But you still have to choo
 * **Don't believe, and God exists:** great loss.
 * **Don't believe, and God doesn't exist:** small gain.
 
-Since an infinite reward outweighs any finite cost, Pascal concluded that the wise bet is to believe. (See [*Thinking Clearly About Risk*](/reading/the-toolbox/thinking-about-risk/).)
+Since an infinite reward outweighs any finite cost, Pascal concluded that the wise bet is to believe. (See [[*Thinking Clearly About Risk*](/reading/the-toolbox/thinking-about-risk/)](/reading/the-toolbox/thinking-about-risk/).)
 
 **Objections:**
 * **Many gods:** Which God should you bet on? Different religions make different demands. The bet doesn't tell you which one.
-* **Can you choose belief?** Belief isn't like flipping a switch. Pascal's answer: act as if you believe, join the practices, and belief may follow. (See [*Can You Choose What to Believe?*](/reading/the-mind/can-you-choose-beliefs/))
+* **Can you choose belief?** Belief isn't like flipping a switch. Pascal's answer: act as if you believe, join the practices, and belief may follow. (See [[*Can You Choose What to Believe?*](/reading/the-mind/can-you-choose-beliefs/)](/reading/the-mind/can-you-choose-beliefs/))
 * **Wrong motives:** Would a good God reward belief based on self-interest?
 * **Infinite values break the math:** Any tiny chance of infinite reward seems to dominate every decision, which leads to strange results. (Compare *Thinking Clearly About Risk*.)
 

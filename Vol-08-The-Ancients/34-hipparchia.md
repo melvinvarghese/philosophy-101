@@ -23,7 +23,7 @@ When a philosopher mocked her for abandoning the loom, women's traditional work,
 
 **What the Cynics stood for:**
 * Living according to nature, not convention.
-* Needing very little. (See [*How Much Is Enough?*](/reading/meaning-of-life/enough/))
+* Needing very little. (See [[*How Much Is Enough?*](/reading/meaning-of-life/enough/)](/reading/meaning-of-life/enough/))
 * Shamelessness about what society calls improper, if it isn't actually wrong.
 
 **Why she matters:**

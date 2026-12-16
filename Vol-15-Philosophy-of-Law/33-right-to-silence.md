@@ -17,8 +17,8 @@ But why? Wouldn't an innocent person want to explain?
 The right grew partly in reaction to courts like the English Star Chamber, which forced people to swear oaths and answer questions that could incriminate them. Refusing could bring punishment. In 1637, John Lilburne refused to take such an oath and became a symbol of resistance.
 
 **Why the right matters:**
-* **Burden of proof:** The state must prove guilt; the accused shouldn't have to help. (See [*Innocent Until Proven Guilty*](/reading/philosophy-of-law/presumption-of-innocence/).)
-* **Preventing coercion:** Without it, pressure and torture to extract confessions become tempting. History is full of forced confessions. (See [*Human Rights: Where Do They Come From?*](/reading/politics/human-rights/))
+* **Burden of proof:** The state must prove guilt; the accused shouldn't have to help. (See [[*Innocent Until Proven Guilty*](/reading/philosophy-of-law/presumption-of-innocence/)](/reading/philosophy-of-law/presumption-of-innocence/).)
+* **Preventing coercion:** Without it, pressure and torture to extract confessions become tempting. History is full of forced confessions. (See [[*Human Rights: Where Do They Come From?*](/reading/politics/human-rights/)](/reading/politics/human-rights/))
 * **False confessions:** Innocent people sometimes confess under pressure, exhaustion or confusion. Some later exonerations involved false confessions.
 * **Dignity:** Being forced to become the instrument of your own conviction seems degrading.
 

@@ -12,7 +12,7 @@ permalink: "/reading/the-moderns/elizabeth-anscombe/"
 G.E.M. (Elizabeth) Anscombe (1919–2001) was a student and translator of Wittgenstein and one of the most important philosophers of the 20th century. (See *Wittgenstein*.)
 
 **Standing alone:**
-In 1956, Oxford University proposed an honorary degree for former US President Harry Truman. Anscombe publicly opposed it, arguing that ordering the atomic bombings of Hiroshima and Nagasaki, which killed civilians deliberately, was murder. She lost the vote, but made her case. (See [*Can a War Ever Be Just?*](/reading/politics/just-war/))
+In 1956, Oxford University proposed an honorary degree for former US President Harry Truman. Anscombe publicly opposed it, arguing that ordering the atomic bombings of Hiroshima and Nagasaki, which killed civilians deliberately, was murder. She lost the vote, but made her case. (See [[*Can a War Ever Be Just?*](/reading/politics/just-war/)](/reading/politics/just-war/))
 
 **Modern Moral Philosophy (1958):**
 In a famous essay, she argued that modern ethics had gone wrong:

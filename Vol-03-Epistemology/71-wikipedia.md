@@ -23,17 +23,17 @@ Today, it's among the most visited websites in the world.
 * Quality varies: popular, well-watched articles tend to be better than obscure ones.
 
 **Epistemic lessons:**
-* **Wisdom of crowds:** Many independent contributors can catch each other's errors. (See [*Can Crowds Be Wise?*](/reading/epistemology/wisdom-of-crowds/))
-* **Process over persons:** Trust comes from transparent processes, citations and correction, not from individual authority. (See [*Peer Review: Science Checking Itself*](/reading/philosophy-of-science/peer-review/).)
-* **Vulnerabilities:** Coordinated editing, bias in who edits, and subtle errors can slip through. (See [*Does It Matter Who Does Science?*](/reading/philosophy-of-science/who-does-science/))
+* **Wisdom of crowds:** Many independent contributors can catch each other's errors. (See [[*Can Crowds Be Wise?*](/reading/epistemology/wisdom-of-crowds/)](/reading/epistemology/wisdom-of-crowds/))
+* **Process over persons:** Trust comes from transparent processes, citations and correction, not from individual authority. (See [[*Peer Review: Science Checking Itself*](/reading/philosophy-of-science/peer-review/)](/reading/philosophy-of-science/peer-review/).)
+* **Vulnerabilities:** Coordinated editing, bias in who edits, and subtle errors can slip through. (See [[*Does It Matter Who Does Science?*](/reading/philosophy-of-science/who-does-science/)](/reading/philosophy-of-science/who-does-science/))
 
 **How to use it wisely:**
-* As a starting point, not the final source. (See [*Go to the Source: Primary vs. Secondary*](/reading/epistemology/primary-sources/).)
+* As a starting point, not the final source. (See [[*Go to the Source: Primary vs. Secondary*](/reading/epistemology/primary-sources/)](/reading/epistemology/primary-sources/).)
 * Check the citations.
 * Look at the talk page and history for disputes.
 
 **A bigger question:**
-In an age of AI-generated text trained on Wikipedia and the web, how will we keep reliable shared knowledge? (See [*Should You Trust What an AI Tells You?*](/reading/epistemology/trusting-ai/))
+In an age of AI-generated text trained on Wikipedia and the web, how will we keep reliable shared knowledge? (See [[*Should You Trust What an AI Tells You?*](/reading/epistemology/trusting-ai/)](/reading/epistemology/trusting-ai/))
 
 ### Reflection
 *When you look something up, how do you decide whether to trust what you find? Do you ever check the sources behind it?*

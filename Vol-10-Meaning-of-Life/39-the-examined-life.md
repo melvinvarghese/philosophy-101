@@ -16,7 +16,7 @@ It's a strong claim. Many people live good, kind lives without ever reading phil
 **What examining a life might involve:**
 * **Asking what you value**, and whether you actually live by it. (See *Know Thyself*.)
 * **Questioning beliefs** you inherited. (See *Dare to Know*.)
-* **Noticing your habits** of mind and action. (See *Habits* and [*Thinking About Thinking*](/reading/the-toolbox/thinking-about-thinking/).)
+* **Noticing your habits** of mind and action. (See *Habits* and [[*Thinking About Thinking*](/reading/the-toolbox/thinking-about-thinking/)](/reading/the-toolbox/thinking-about-thinking/).)
 * **Facing big questions** (death, meaning, goodness) instead of only avoiding them. (See *Death* and *Nihilism*.)
 * **Staying open** to being wrong. (See *Intellectual Humility*.)
 

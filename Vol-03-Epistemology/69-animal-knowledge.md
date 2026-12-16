@@ -23,14 +23,14 @@ Some philosophers, like Alvin Goldman, argue knowledge is true belief produced b
 Ernest Sosa distinguished:
 * **Animal knowledge:** reliable, competent true belief, without needing to reflect on it.
 * **Reflective knowledge:** knowing that you know, understanding why your belief is reliable.
-Humans have both; animals likely have mainly the first. Much human knowledge is "animal" too. (See [*Knowing How vs. Knowing That*](/reading/epistemology/knowing-how/).)
+Humans have both; animals likely have mainly the first. Much human knowledge is "animal" too. (See [[*Knowing How vs. Knowing That*](/reading/epistemology/knowing-how/)](/reading/epistemology/knowing-how/).)
 
 **Evidence of animal minds:**
-Scrub jays seem to remember what, where and when they cached food. Some apes appear to understand what others can and can't see. (See [*Animal Minds: Crows, Octopuses and Us*](/reading/the-mind/animal-intelligence/).)
+Scrub jays seem to remember what, where and when they cached food. Some apes appear to understand what others can and can't see. (See [[*Animal Minds: Crows, Octopuses and Us*](/reading/the-mind/animal-intelligence/)](/reading/the-mind/animal-intelligence/).)
 
 **Why it matters:**
-* It challenges the idea that knowledge requires language. (See [*Can You Think Without Words?*](/reading/the-mind/thinking-without-words/))
-* It affects how we treat animals. (See [*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/))
+* It challenges the idea that knowledge requires language. (See [[*Can You Think Without Words?*](/reading/the-mind/thinking-without-words/)](/reading/the-mind/thinking-without-words/))
+* It affects how we treat animals. (See [[*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/)](/reading/ethics/do-animals-matter/))
 
 ### Reflection
 *What do you think an animal you know well "knows"? How could you tell the difference between knowing and just reacting?*

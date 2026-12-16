@@ -20,7 +20,7 @@ The typographer Beatrice Warde, in a 1930s talk, compared good typography to a c
 * A heavy, blocky typeface feels loud and urgent.
 * A flowing script feels personal or elegant.
 * A typewriter style feels old, or official.
-The same words can feel different in different typefaces. (See [*Do Colors Have Feelings?*](/reading/aesthetics/color-and-emotion/))
+The same words can feel different in different typefaces. (See [[*Do Colors Have Feelings?*](/reading/aesthetics/color-and-emotion/)](/reading/aesthetics/color-and-emotion/))
 
 **Is it art?**
 * **Yes:** Type designers make thousands of careful choices about curves, weight and spacing. Calligraphy traditions, like Arabic, Chinese and Japanese calligraphy, are widely considered high art.

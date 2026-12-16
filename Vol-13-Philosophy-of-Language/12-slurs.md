@@ -28,7 +28,7 @@ Philosophers agree slurs carry something extra beyond who they refer to. But wha
 * **Change over time:** Some words once neutral became slurs, and some slurs faded.
 
 **Why it matters:**
-Slurs show that language isn't just about information. Words carry history, power and attitudes, and can harm. (See [*How to Do Things With Words*](/reading/philosophy-of-language/speech-acts/) and [*Free Speech: Where Is the Line?*](/reading/politics/free-speech/))
+Slurs show that language isn't just about information. Words carry history, power and attitudes, and can harm. (See [[*How to Do Things With Words*](/reading/philosophy-of-language/speech-acts/)](/reading/philosophy-of-language/speech-acts/) and [*Free Speech: Where Is the Line?*](/reading/politics/free-speech/))
 
 ### Reflection
 *Have you ever been called a name that stung more than the literal meaning? Where do you think its power came from?*

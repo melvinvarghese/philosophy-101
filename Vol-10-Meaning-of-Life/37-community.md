@@ -16,11 +16,11 @@ That's freedom. But many also report feeling isolated. (See *Loneliness*.)
 **What community gives:**
 * **Belonging:** being known and having a place. (See *Belonging*.)
 * **Support:** help in hard times, shared joy in good ones.
-* **Meaning:** contributing to something bigger than yourself. (See [*Is Meaning Found in Helping Others?*](/reading/meaning-of-life/helping-others/))
+* **Meaning:** contributing to something bigger than yourself. (See [[*Is Meaning Found in Helping Others?*](/reading/meaning-of-life/helping-others/)](/reading/meaning-of-life/helping-others/))
 * **Identity:** traditions, stories and values passed between generations. (See *Rituals*.)
 
 **Philosophers on community:**
-* **Aristotle:** humans are social animals; flourishing happens in community. (See [*What Makes a Good City?*](/reading/politics/what-makes-a-good-city/))
+* **Aristotle:** humans are social animals; flourishing happens in community. (See [[*What Makes a Good City?*](/reading/politics/what-makes-a-good-city/)](/reading/politics/what-makes-a-good-city/))
 * **Confucius:** we become good through our relationships. (See *Confucius*.)
 * **Communitarians** like Michael Sandel and Alasdair MacIntyre criticized modern individualism, arguing that we're shaped by the communities and traditions we belong to.
 

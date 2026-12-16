@@ -20,10 +20,10 @@ Iqbal's central idea is **khudi**, the self or ego. Against teachings that encou
 For Iqbal, a strong self isn't selfish. The more fully a person develops, the closer they come to God, who is the ultimate Self. Humans are co-workers with God in shaping the world.
 
 **Action and change:**
-Iqbal criticized passivity and fatalism. He admired dynamic thinkers, including Nietzsche (whom he also criticized) and Bergson. (See [*Henri Bergson: Clock Time and Lived Time*](/reading/the-moderns/henri-bergson/) and [*Friedrich Nietzsche: Dynamite*](/reading/the-moderns/nietzsche/).)
+Iqbal criticized passivity and fatalism. He admired dynamic thinkers, including Nietzsche (whom he also criticized) and Bergson. (See [[*Henri Bergson: Clock Time and Lived Time*](/reading/the-moderns/henri-bergson/)](/reading/the-moderns/henri-bergson/) and [*Friedrich Nietzsche: Dynamite*](/reading/the-moderns/nietzsche/).)
 
 **The Reconstruction of Religious Thought in Islam (1930):**
-In this prose work, Iqbal argued that Islamic thought should be renewed through independent reasoning (ijtihad), engaging with modern science and philosophy. (See [*Averroes: Can Faith and Reason Both Be True?*](/reading/epistemology/averroes/))
+In this prose work, Iqbal argued that Islamic thought should be renewed through independent reasoning (ijtihad), engaging with modern science and philosophy. (See [[*Averroes: Can Faith and Reason Both Be True?*](/reading/epistemology/averroes/)](/reading/epistemology/averroes/))
 
 **Politics:**
 Iqbal's 1930 address is often credited with helping shape the idea of a separate Muslim homeland in South Asia, later Pakistan, though historians debate how his proposal related to the eventual state. He is honored as Pakistan's national poet.

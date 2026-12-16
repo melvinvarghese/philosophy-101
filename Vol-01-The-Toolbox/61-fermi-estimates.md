@@ -28,14 +28,14 @@ Each step might be off, but errors often partly cancel out. The final answer is 
 
 **Why it's useful:**
 * **Reality checks:** If a headline says something absurd, a quick estimate can show it's impossible. (See *'Compared to What?' The Question That Beats Headlines*.)
-* **Decisions:** Rough numbers beat no numbers. (See [*Expected Value: Weighing Chances and Payoffs*](/reading/the-toolbox/expected-value/).)
-* **Thinking clearly:** Breaking a big question into small ones reveals what you actually need to know. (See [*How to Ask Good Questions*](/reading/the-toolbox/asking-good-questions/).)
+* **Decisions:** Rough numbers beat no numbers. (See [[*Expected Value: Weighing Chances and Payoffs*](/reading/the-toolbox/expected-value/)](/reading/the-toolbox/expected-value/).)
+* **Thinking clearly:** Breaking a big question into small ones reveals what you actually need to know. (See [[*How to Ask Good Questions*](/reading/the-toolbox/asking-good-questions/)](/reading/the-toolbox/asking-good-questions/).)
 
 **Fermi's paradox:**
-Fermi also asked: if the universe is so vast, why haven't we found signs of other civilizations? (See [*Are We Alone in the Universe?*](/reading/metaphysics/are-we-alone/))
+Fermi also asked: if the universe is so vast, why haven't we found signs of other civilizations? (See [[*Are We Alone in the Universe?*](/reading/metaphysics/are-we-alone/)](/reading/metaphysics/are-we-alone/))
 
 **Stay humble:**
-Estimates are starting points. Write down your assumptions, so you can see where you might be wrong. (See [*Precise but Wrong: Precision vs. Accuracy*](/reading/the-toolbox/precision-vs-accuracy/).)
+Estimates are starting points. Write down your assumptions, so you can see where you might be wrong. (See [[*Precise but Wrong: Precision vs. Accuracy*](/reading/the-toolbox/precision-vs-accuracy/)](/reading/the-toolbox/precision-vs-accuracy/).)
 
 ### Reflection
 *Estimate how many hours you'll spend on your phone in the next year. Break it down. Does the number surprise you?*

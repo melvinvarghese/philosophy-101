@@ -18,7 +18,7 @@ According to a famous story, the king asked Archimedes to find out if a crown wa
 "Give me a place to stand, and I will move the Earth." Archimedes understood that with a long enough lever and a fixed point, a small force can move an enormous weight.
 
 **Mathematics:**
-He estimated π with remarkable accuracy, calculated areas and volumes of curved shapes using methods that anticipated calculus, and was proudest of finding the relationship between a sphere and the cylinder around it. (See [*The Beauty of Mathematics*](/reading/aesthetics/beauty-of-mathematics/).)
+He estimated π with remarkable accuracy, calculated areas and volumes of curved shapes using methods that anticipated calculus, and was proudest of finding the relationship between a sphere and the cylinder around it. (See [[*The Beauty of Mathematics*](/reading/aesthetics/beauty-of-mathematics/)](/reading/aesthetics/beauty-of-mathematics/).)
 
 **His death:**
 When Roman forces captured Syracuse, a soldier found Archimedes absorbed in a geometry problem drawn in the sand. Legend says he said, "Do not disturb my circles," and the soldier killed him.

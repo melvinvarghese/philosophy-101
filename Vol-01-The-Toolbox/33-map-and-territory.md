@@ -22,7 +22,7 @@ Philosopher Alfred Korzybski summed it up: **"The map is not the territory."**
 
 **Common mistakes:**
 * **Confusing the map with reality:** "The model says the economy is fine," while real people struggle.
-* **Using an old map:** Your picture of someone may be years out of date. (See [*Can People Really Change?*](/reading/meaning-of-life/can-people-change/))
+* **Using an old map:** Your picture of someone may be years out of date. (See [[*Can People Really Change?*](/reading/meaning-of-life/can-people-change/)](/reading/meaning-of-life/can-people-change/))
 * **Forgetting what's left out:** Every map ignores something. Ask what.
 * **Only trusting one map:** Different maps show different things, like a road map and a terrain map.
 

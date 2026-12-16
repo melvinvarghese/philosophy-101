@@ -24,11 +24,11 @@ Pascal noticed how people constantly seek diversions so they don't have to face 
 Pascal argued that if you can't prove whether God exists, think of it as a bet:
 * If you believe and God exists, you gain infinitely.
 * If you believe and God doesn't exist, you lose little.
-* So belief is the rational bet. (See [*Good Decision, Bad Outcome*](/reading/the-toolbox/decisions-vs-outcomes/).)
+* So belief is the rational bet. (See [[*Good Decision, Bad Outcome*](/reading/the-toolbox/decisions-vs-outcomes/)](/reading/the-toolbox/decisions-vs-outcomes/).)
 
 **Objections:**
 * Which God? Many religions make competing claims.
-* Can you choose to believe just because it's a good bet? (See [*Can You Choose What to Believe?*](/reading/the-mind/can-you-choose-beliefs/))
+* Can you choose to believe just because it's a good bet? (See [[*Can You Choose What to Believe?*](/reading/the-mind/can-you-choose-beliefs/)](/reading/the-mind/can-you-choose-beliefs/))
 
 ### Reflection
 *What do you use to distract yourself from big questions? What would happen if you sat quietly with one of them for ten minutes?*

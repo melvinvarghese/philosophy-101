@@ -23,7 +23,7 @@ Some religions teach that people will be raised again, bodily, at the end of tim
 Hindu, Buddhist and other traditions describe cycles of rebirth shaped by one's actions (karma). Buddhism adds that there's no fixed self being reborn, only a continuing process. (See *The Self*.)
 
 **4. Nothing**
-Many materialists think consciousness depends on the brain, so it ends when the brain dies. Epicurus argued that this is nothing to fear: "Where death is, I am not." (See [*Death: Should We Fear It?*](/reading/meaning-of-life/death/))
+Many materialists think consciousness depends on the brain, so it ends when the brain dies. Epicurus argued that this is nothing to fear: "Where death is, I am not." (See [[*Death: Should We Fear It?*](/reading/meaning-of-life/death/)](/reading/meaning-of-life/death/))
 
 **5. Living on through others**
 Some find a kind of survival in their children, work and the people they've influenced. (See *Legacy*.)

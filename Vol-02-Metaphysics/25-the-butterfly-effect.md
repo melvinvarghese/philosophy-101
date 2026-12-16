@@ -17,7 +17,7 @@ A tiny difference at the start had grown into a huge difference later. Lorenz la
 Some systems (weather, populations, a dripping tap) are **chaotic**: perfectly lawful and determined, yet so sensitive to starting conditions that long-term prediction is practically impossible.
 
 **What this means philosophically:**
-* **Determined but unpredictable:** Even if the universe is fully determined, no one, not even Laplace's demon with merely "very good" information, could predict it far ahead. (See [*Chance: Is Anything Truly Random?*](/reading/metaphysics/is-anything-random/))
+* **Determined but unpredictable:** Even if the universe is fully determined, no one, not even Laplace's demon with merely "very good" information, could predict it far ahead. (See [[*Chance: Is Anything Truly Random?*](/reading/metaphysics/is-anything-random/)](/reading/metaphysics/is-anything-random/))
 * **Small choices matter:** A missed train, a chance meeting, a single kind word can send a life in a different direction. (See *Possible Worlds*.)
 * **History:** Small accidents (a wrong turn, a delayed message) have sometimes changed the course of wars and nations.
 

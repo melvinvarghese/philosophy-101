@@ -17,7 +17,7 @@ Yet today, people talk about burnout, rest and the dangers of overwork. So is la
 The old idea of sloth (*acedia*) wasn't just lying on the sofa. It meant a kind of spiritual apathy: not caring about anything good, a weariness of the soul. (Compare *Boredom*.)
 
 **Arguments that laziness is a vice:**
-* **Wasted potential:** Kant argued we have a duty to develop our talents. (See [*Do You Have Duties to Yourself?*](/reading/ethics/duties-to-yourself/))
+* **Wasted potential:** Kant argued we have a duty to develop our talents. (See [[*Do You Have Duties to Yourself?*](/reading/ethics/duties-to-yourself/)](/reading/ethics/duties-to-yourself/))
 * **Burden on others:** If you don't do your share, others carry it. (See *Fairness*.)
 * **Character:** Aristotle thought virtues are built through effort and habit. (See *Habits*.)
 
@@ -27,7 +27,7 @@ The old idea of sloth (*acedia*) wasn't just lying on the sofa. It meant a kind 
 * **Not all "laziness" is laziness:** Exhaustion, illness, depression or lack of meaning can look like laziness from the outside. (See *Who Gets Believed?*)
 
 **A balance:**
-Perhaps the vice isn't rest, but not caring: drifting through life without committing to anything worthwhile. (See [*Does Your Work Need to Mean Something?*](/reading/meaning-of-life/meaningful-work/))
+Perhaps the vice isn't rest, but not caring: drifting through life without committing to anything worthwhile. (See [[*Does Your Work Need to Mean Something?*](/reading/meaning-of-life/meaningful-work/)](/reading/meaning-of-life/meaningful-work/))
 
 ### Reflection
 *When you call yourself lazy, is it true laziness, or tiredness, fear or lack of meaning? What would actually help?*

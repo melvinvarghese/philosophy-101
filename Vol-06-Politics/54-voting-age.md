@@ -20,7 +20,7 @@ Where should the line be?
 * **Capacity:** Some research suggests 16-year-olds can reason about political issues about as well as many adults, even if they're more impulsive in emotional situations.
 
 **Arguments against:**
-* **Maturity:** Teenagers may be more easily influenced by parents, teachers or social media. (See [*How Propaganda Works*](/reading/epistemology/propaganda/).)
+* **Maturity:** Teenagers may be more easily influenced by parents, teachers or social media. (See [[*How Propaganda Works*](/reading/epistemology/propaganda/)](/reading/epistemology/propaganda/).)
 * **Experience:** They have less experience of work, taxes and adult life.
 * **A line must be drawn somewhere:** 18 is a common marker of adulthood for many rights.
 

@@ -14,8 +14,8 @@ The English jurist William Blackstone wrote in the 1760s that it is better that 
 This is the spirit behind the **presumption of innocence**: an accused person is treated as innocent unless the prosecution proves guilt.
 
 **What it means in practice:**
-* **The burden of proof** is on the accuser, not the accused. (See [*Burden of Proof: Who Has to Prove It?*](/reading/the-toolbox/burden-of-proof/))
-* **A high standard:** In criminal cases, many systems require proof "beyond reasonable doubt." (See [*Beyond Reasonable Doubt: How Juries Decide*](/reading/epistemology/how-juries-know/).)
+* **The burden of proof** is on the accuser, not the accused. (See [[*Burden of Proof: Who Has to Prove It?*](/reading/the-toolbox/burden-of-proof/)](/reading/the-toolbox/burden-of-proof/))
+* **A high standard:** In criminal cases, many systems require proof "beyond reasonable doubt." (See [[*Beyond Reasonable Doubt: How Juries Decide*](/reading/epistemology/how-juries-know/)](/reading/epistemology/how-juries-know/).)
 * **No need to prove innocence:** The accused can stay silent.
 
 **Why stack the odds this way?**
@@ -27,7 +27,7 @@ This is the spirit behind the **presumption of innocence**: an accused person is
 Blackstone said ten. Others have said a hundred, or just one. The number reflects a moral choice about which mistakes are worse. Every system will make some errors; the question is which kind it prefers. (See *Thinking in Probabilities*.)
 
 **Challenges:**
-* **Public opinion:** Media and social media can treat accused people as guilty before trial. (See [*How Rumors Spread*](/reading/epistemology/how-rumors-spread/).)
+* **Public opinion:** Media and social media can treat accused people as guilty before trial. (See [[*How Rumors Spread*](/reading/epistemology/how-rumors-spread/)](/reading/epistemology/how-rumors-spread/).)
 * **Detention:** People held in jail before trial may suffer punishment without conviction.
 * **Beyond courts:** Should schools, workplaces or friends also presume innocence when someone is accused?
 

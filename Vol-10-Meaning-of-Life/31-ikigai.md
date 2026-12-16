@@ -23,8 +23,8 @@ In Japan, ikigai is usually something simpler and more personal. It can be:
 It doesn't have to be your job, a big mission, or something that earns money.
 
 **Why the idea resonates:**
-* **Small, daily meaning:** It fits the idea that meaning often lives in ordinary moments. (See [*Meaning in Small Things*](/reading/meaning-of-life/small-things/).)
-* **Belonging:** Many people's ikigai involves others: family, community, being needed. (See [*Is Meaning Found in Helping Others?*](/reading/meaning-of-life/helping-others/))
+* **Small, daily meaning:** It fits the idea that meaning often lives in ordinary moments. (See [[*Meaning in Small Things*](/reading/meaning-of-life/small-things/)](/reading/meaning-of-life/small-things/).)
+* **Belonging:** Many people's ikigai involves others: family, community, being needed. (See [[*Is Meaning Found in Helping Others?*](/reading/meaning-of-life/helping-others/)](/reading/meaning-of-life/helping-others/))
 * **Resilience:** Researcher Ken Mogi argues ikigai can survive setbacks because it rests on small joys, not one big goal.
 
 **How to find yours:**

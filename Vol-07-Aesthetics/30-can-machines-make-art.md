@@ -19,8 +19,8 @@ Is it art?
 * **Borrowed work:** These systems learn from huge amounts of human-made art, often without the creators' consent. (See *Originality*.)
 
 **Arguments that it can be:**
-* **The audience matters:** If a work moves people, perhaps that's enough. Natural beauty moves us without an artist too. (See [*Is Nature Beautiful Without Us?*](/reading/aesthetics/beauty-of-nature/))
-* **Tools have always changed art:** People once doubted photography too. (See [*Can a Photograph Be Art?*](/reading/aesthetics/can-photography-be-art/))
+* **The audience matters:** If a work moves people, perhaps that's enough. Natural beauty moves us without an artist too. (See [[*Is Nature Beautiful Without Us?*](/reading/aesthetics/beauty-of-nature/)](/reading/aesthetics/beauty-of-nature/))
+* **Tools have always changed art:** People once doubted photography too. (See [[*Can a Photograph Be Art?*](/reading/aesthetics/can-photography-be-art/)](/reading/aesthetics/can-photography-be-art/))
 * **The human is still there:** Someone chooses the prompt, selects results, edits and arranges. That might be the art.
 
 **Who is the artist?**

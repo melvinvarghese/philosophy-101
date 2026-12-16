@@ -32,7 +32,7 @@ Many successful theories of the past turned out false: the ether that light was 
 * **Entity realism:** Ian Hacking suggested that if you can **use** something, like spraying electrons in experiments, it's real.
 
 **Connection:**
-This debate is a scientific version of a broader metaphysical question. (See [*Is There a World Beyond Our Minds?*](/reading/metaphysics/realism-vs-anti-realism/))
+This debate is a scientific version of a broader metaphysical question. (See [[*Is There a World Beyond Our Minds?*](/reading/metaphysics/realism-vs-anti-realism/)](/reading/metaphysics/realism-vs-anti-realism/))
 
 ### Reflection
 *Do you believe in things you've never seen, like electrons, black holes or viruses? What makes you confident they're real?*

@@ -14,7 +14,7 @@ Today, "leisure" often means time off: scrolling, resting, recovering so we can 
 The ancient Greeks saw it differently. Their word for leisure was ***schole***, the root of the English word "school."
 
 **Leisure as the goal:**
-Aristotle said, "We are busy so that we may have leisure." Work is for the sake of leisure, not the other way round. Leisure is when we do the most valuable human things: thinking, learning, conversation, art, friendship, contemplation. (See [*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/))
+Aristotle said, "We are busy so that we may have leisure." Work is for the sake of leisure, not the other way round. Leisure is when we do the most valuable human things: thinking, learning, conversation, art, friendship, contemplation. (See [[*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/)](/reading/meaning-of-life/what-is-happiness/))
 
 **Josef Pieper:**
 In 1948, the German philosopher Josef Pieper wrote *Leisure: The Basis of Culture*. He warned that a world of "total work," where everything is judged by productivity, would lose the capacity for wonder, celebration and deep thought. (See *Wonder* and *Max Weber*.)

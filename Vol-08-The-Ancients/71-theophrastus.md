@@ -15,7 +15,7 @@ But he's best remembered for a short, funny book: the **Characters**.
 
 **The Characters:**
 It contains around thirty brief sketches of personality types, each defined by a single flaw:
-* **The Flatterer,** who praises everything you do. (See [*Flattery: Kindness or Manipulation?*](/reading/ethics/flattery/))
+* **The Flatterer,** who praises everything you do. (See [[*Flattery: Kindness or Manipulation?*](/reading/ethics/flattery/)](/reading/ethics/flattery/))
 * **The Chatterbox,** who can't stop talking.
 * **The Boaster,** who exaggerates his wealth and connections.
 * **The Penny-Pincher,** the **Superstitious Man,** the **Late Learner,** the **Rude Man**, and more.
@@ -23,9 +23,9 @@ It contains around thirty brief sketches of personality types, each defined by a
 Each sketch describes small, concrete behaviors: what the person says at dinner, how they act in the market.
 
 **Why it matters:**
-* **Ethics in daily life:** Like Aristotle, Theophrastus saw character in ordinary habits. (See [*Virtue Ethics: Be a Good Person*](/reading/ethics/virtue-ethics/).)
-* **Observation:** He studied people like he studied plants: carefully noting traits and behavior. (See [*Personality: What Makes You 'You'?*](/reading/the-mind/personality/))
-* **Humor:** Laughing at recognizable faults can be a gentle way of encouraging self-reflection. (See [*Laughing at Yourself: Humor as Wisdom*](/reading/meaning-of-life/laughing-at-yourself/).)
+* **Ethics in daily life:** Like Aristotle, Theophrastus saw character in ordinary habits. (See [[*Virtue Ethics: Be a Good Person*](/reading/ethics/virtue-ethics/)](/reading/ethics/virtue-ethics/).)
+* **Observation:** He studied people like he studied plants: carefully noting traits and behavior. (See [[*Personality: What Makes You 'You'?*](/reading/the-mind/personality/)](/reading/the-mind/personality/))
+* **Humor:** Laughing at recognizable faults can be a gentle way of encouraging self-reflection. (See [[*Laughing at Yourself: Humor as Wisdom*](/reading/meaning-of-life/laughing-at-yourself/)](/reading/meaning-of-life/laughing-at-yourself/).)
 
 **Influence:**
 The *Characters* inspired later writers of "character sketches," including the French moralist Jean de La Bruyère in the 1600s, and shaped how novelists and playwrights portray personality types.

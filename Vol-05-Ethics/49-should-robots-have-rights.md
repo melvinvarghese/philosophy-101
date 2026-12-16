@@ -15,9 +15,9 @@ Could we ever owe them moral consideration?
 
 **What usually grounds rights?**
 Philosophers often point to:
-* **Sentience:** the ability to feel pleasure and pain. (See [*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/))
+* **Sentience:** the ability to feel pleasure and pain. (See [[*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/)](/reading/ethics/do-animals-matter/))
 * **Consciousness:** having experiences at all. (See *The Hard Problem*.)
-* **Personhood:** self-awareness, reason, plans for the future. (See [*What Is a Person?*](/reading/metaphysics/what-is-a-person/))
+* **Personhood:** self-awareness, reason, plans for the future. (See [[*What Is a Person?*](/reading/metaphysics/what-is-a-person/)](/reading/metaphysics/what-is-a-person/))
 
 **Today's machines:**
 Most researchers believe current AI systems don't have feelings or experiences, even when they talk as if they do. (See *The Chinese Room*.) But no one has a reliable test for consciousness.

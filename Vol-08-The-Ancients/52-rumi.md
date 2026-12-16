@@ -18,9 +18,9 @@ In 1244, Rumi met a wandering mystic named Shams of Tabriz. Their intense spirit
 His great poem, the *Masnavi*, is a vast collection of stories, teachings and reflections. It opens with a reed flute lamenting that it was cut from its reed bed; its song is the soul's longing to return to its source. (Compare *Plotinus*.)
 
 **Key themes:**
-* **Love:** Divine love as the deepest force in the universe. (See [*What Is Love?*](/reading/meaning-of-life/what-is-love/))
+* **Love:** Divine love as the deepest force in the universe. (See [[*What Is Love?*](/reading/meaning-of-life/what-is-love/)](/reading/meaning-of-life/what-is-love/))
 * **Longing:** The ache of separation is itself a sign of connection.
-* **Welcoming experience:** In one famous poem, Rumi compares a human being to a guest house: every feeling, joy or sorrow, is a visitor to be welcomed, because each may bring something new. (See *Faith and Doubt* and [*Philosophy as Therapy for the Mind*](/reading/the-mind/philosophy-as-therapy/).)
+* **Welcoming experience:** In one famous poem, Rumi compares a human being to a guest house: every feeling, joy or sorrow, is a visitor to be welcomed, because each may bring something new. (See *Faith and Doubt* and [[*Philosophy as Therapy for the Mind*](/reading/the-mind/philosophy-as-therapy/)](/reading/the-mind/philosophy-as-therapy/).)
 
 **The whirling dervishes:**
 His followers founded the Mevlevi order, known for their spinning meditative dance. (See *Dance*.)

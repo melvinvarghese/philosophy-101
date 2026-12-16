@@ -16,7 +16,7 @@ Yet "compromise" has a bad name. Being "uncompromising" sounds heroic.
 **Why compromise is valuable:**
 * **Peace:** In a society of people with different values, the alternative to compromise is often endless conflict or force.
 * **Respect:** Compromising treats the other side as people whose views matter, not just enemies to defeat.
-* **Humility:** You might be partly wrong. (See [*When Smart People Disagree With You*](/reading/epistemology/disagreement/).)
+* **Humility:** You might be partly wrong. (See [[*When Smart People Disagree With You*](/reading/epistemology/disagreement/)](/reading/epistemology/disagreement/).)
 * **Democracy needs it:** Laws affecting everyone usually require building agreement across differences. (See *Democracy*.)
 
 **When compromise goes wrong:**

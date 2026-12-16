@@ -9,7 +9,7 @@ permalink: "/reading/the-ancients/han-feizi/"
 
 # Han Feizi: Rule by Law and Punishment
 
-Han Feizi (around 280–233 BCE) was a prince of the state of Han in ancient China and a student of the Confucian philosopher Xunzi. But he took his teacher's ideas in a very different direction. (See [*Xunzi: Goodness Takes Practice*](/reading/the-ancients/xunzi/).)
+Han Feizi (around 280–233 BCE) was a prince of the state of Han in ancient China and a student of the Confucian philosopher Xunzi. But he took his teacher's ideas in a very different direction. (See [[*Xunzi: Goodness Takes Practice*](/reading/the-ancients/xunzi/)](/reading/the-ancients/xunzi/).)
 
 **Legalism:**
 Han Feizi became the greatest thinker of the **Legalist** school. Confucians hoped rulers would govern by moral example. Han Feizi thought this was naive.
@@ -30,7 +30,7 @@ A farmer saw a rabbit run into a tree stump and break its neck. He abandoned his
 Legalist ideas helped the state of Qin unify China in 221 BCE. Ironically, Han Feizi himself died in a Qin prison, reportedly after a rival, his former classmate Li Si, turned the king against him. The Qin dynasty's harshness made Legalism unpopular, but its methods of administration lasted.
 
 **Compared with others:**
-Han Feizi is sometimes compared to Machiavelli. (See [*Machiavelli: Is It Better to Be Feared or Loved?*](/reading/politics/machiavelli/) and [*The Rule of Law: Why No One Is Above It*](/reading/politics/rule-of-law/).)
+Han Feizi is sometimes compared to Machiavelli. (See [[*Machiavelli: Is It Better to Be Feared or Loved?*](/reading/politics/machiavelli/)](/reading/politics/machiavelli/) and [*The Rule of Law: Why No One Is Above It*](/reading/politics/rule-of-law/).)
 
 ### Reflection
 *Do people behave well mainly because of rewards and punishments, or because of character and example? What makes you follow rules?*

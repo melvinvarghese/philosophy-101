@@ -17,7 +17,7 @@ Linguists Edward Sapir and his student Benjamin Lee Whorf suggested in the early
 * **Weak version (linguistic relativity):** Language **influences** thought, making some distinctions easier or more natural.
 
 **The strong version fell:**
-Whorf claimed, for example, that the Hopi language lacked ways to talk about time like English does. Later research challenged this. And people clearly think things they struggle to put in words. Most researchers now reject strong determinism. (See [*Can You Think Without Words?*](/reading/the-mind/thinking-without-words/))
+Whorf claimed, for example, that the Hopi language lacked ways to talk about time like English does. Later research challenged this. And people clearly think things they struggle to put in words. Most researchers now reject strong determinism. (See [[*Can You Think Without Words?*](/reading/the-mind/thinking-without-words/)](/reading/the-mind/thinking-without-words/))
 
 **The weak version returned:**
 Later experiments found subtler effects:
@@ -26,8 +26,8 @@ Later experiments found subtler effects:
 * **Grammar and attention:** Languages that require marking certain details may lead speakers to notice them more.
 
 **Why it matters:**
-* **Understanding others:** Different languages may highlight different aspects of experience. (See [*Untranslatable Words*](/reading/philosophy-of-language/untranslatable-words/).)
-* **Political language:** If words influence thought, choosing words carefully matters. (See [*Metaphor: Thinking in Comparisons*](/reading/philosophy-of-language/metaphor/) and [*Loaded Language: Words That Decide for You*](/reading/the-toolbox/loaded-language/).)
+* **Understanding others:** Different languages may highlight different aspects of experience. (See [[*Untranslatable Words*](/reading/philosophy-of-language/untranslatable-words/)](/reading/philosophy-of-language/untranslatable-words/).)
+* **Political language:** If words influence thought, choosing words carefully matters. (See [[*Metaphor: Thinking in Comparisons*](/reading/philosophy-of-language/metaphor/)](/reading/philosophy-of-language/metaphor/) and [*Loaded Language: Words That Decide for You*](/reading/the-toolbox/loaded-language/).)
 
 ### Reflection
 *If you speak more than one language, do you feel like a slightly different person in each? What changes?*

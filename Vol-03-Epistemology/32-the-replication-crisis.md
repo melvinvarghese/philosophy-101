@@ -14,13 +14,13 @@ In 2015, a large team of researchers tried to repeat 100 published psychology st
 Some famous, widely reported findings were among those that didn't hold up. This became known as the **replication crisis**, and it has affected other fields too, including parts of medicine.
 
 **Why it happened:**
-* **Small samples:** Studies with few participants can find "effects" that are really just chance. (See [*Seeing Patterns That Aren't There*](/reading/epistemology/false-patterns/).)
+* **Small samples:** Studies with few participants can find "effects" that are really just chance. (See [[*Seeing Patterns That Aren't There*](/reading/epistemology/false-patterns/)](/reading/epistemology/false-patterns/).)
 * **Publication bias:** Exciting positive results get published; boring "no effect" results often sit in drawers.
 * **Flexible analysis:** Trying many ways of analyzing data until something looks significant.
 * **Incentives:** Careers reward new, surprising findings more than careful checking.
 
 **Is science broken?**
-Not exactly. Replication is how science is *supposed* to catch errors. The crisis shows that self-correction works, but can be slow. (See [*Can Science Prove Anything?*](/reading/epistemology/can-science-prove-anything/))
+Not exactly. Replication is how science is *supposed* to catch errors. The crisis shows that self-correction works, but can be slow. (See [[*Can Science Prove Anything?*](/reading/epistemology/can-science-prove-anything/)](/reading/epistemology/can-science-prove-anything/))
 
 **Reforms:**
 * Registering study plans before collecting data.
@@ -29,7 +29,7 @@ Not exactly. Replication is how science is *supposed* to catch errors. The crisi
 
 **Lessons for everyone:**
 * One study is rarely the final word.
-* Surprising headlines deserve extra caution. (See [*How to Read the News Without Being Fooled*](/reading/the-toolbox/reading-the-news/).)
+* Surprising headlines deserve extra caution. (See [[*How to Read the News Without Being Fooled*](/reading/the-toolbox/reading-the-news/)](/reading/the-toolbox/reading-the-news/).)
 * Trust grows when findings are repeated by different people.
 
 ### Reflection

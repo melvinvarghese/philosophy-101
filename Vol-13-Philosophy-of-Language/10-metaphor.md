@@ -22,7 +22,7 @@ In *Metaphors We Live By* (1980), the linguist George Lakoff and philosopher Mar
 * **Time is money:** We "spend," "save" and "waste" time.
 * **Up is good:** We feel "high" or "down"; things are "looking up."
 
-They suggested these metaphors don't just describe our thinking; they **shape** it. If argument is war, we try to win instead of to understand. (See [*How to Disagree Well*](/reading/the-toolbox/how-to-disagree-well/).)
+They suggested these metaphors don't just describe our thinking; they **shape** it. If argument is war, we try to win instead of to understand. (See [[*How to Disagree Well*](/reading/the-toolbox/how-to-disagree-well/)](/reading/the-toolbox/how-to-disagree-well/).)
 
 **What does a metaphor mean?**
 * **Comparison:** A metaphor is a short simile. "Juliet is like the sun."
@@ -30,7 +30,7 @@ They suggested these metaphors don't just describe our thinking; they **shape** 
 * **No special meaning:** The philosopher Donald Davidson argued metaphors mean only what their words literally mean. Their power lies in what they make us **notice**.
 
 **Metaphors in science and politics:**
-* The "selfish gene," the "clockwork universe" and the "computer brain" shaped research. (See [*Is Your Mind a Computer?*](/reading/the-mind/is-the-mind-a-computer/))
+* The "selfish gene," the "clockwork universe" and the "computer brain" shaped research. (See [[*Is Your Mind a Computer?*](/reading/the-mind/is-the-mind-a-computer/)](/reading/the-mind/is-the-mind-a-computer/))
 * Calling immigrants a "flood" or illness a "battle" frames how we respond. (See *Loaded Language*.)
 
 ### Reflection

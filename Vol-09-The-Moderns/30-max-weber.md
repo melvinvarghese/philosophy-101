@@ -18,7 +18,7 @@ In older worlds, forests had spirits, illnesses had divine causes, and the unive
 More and more of life is organized by efficiency, rules and measurement: schedules, paperwork, targets, prices. This brings enormous benefits: reliability, fairness, productivity.
 
 **The iron cage:**
-But Weber worried we'd become trapped in systems we built: bureaucracies and economic machinery that run by their own logic, where people become specialists "without spirit" and pleasure-seekers "without heart." (See *Karl Marx* and [*Does Your Work Need to Mean Something?*](/reading/meaning-of-life/meaningful-work/))
+But Weber worried we'd become trapped in systems we built: bureaucracies and economic machinery that run by their own logic, where people become specialists "without spirit" and pleasure-seekers "without heart." (See *Karl Marx* and [[*Does Your Work Need to Mean Something?*](/reading/meaning-of-life/meaningful-work/)](/reading/meaning-of-life/meaningful-work/))
 
 **The Protestant ethic:**
 In his most famous book, Weber argued that certain religious attitudes toward hard work and discipline helped give rise to modern capitalism. Historians still debate the details.

@@ -18,7 +18,7 @@ The Zen teacher Shunryu Suzuki wrote: "In the beginner's mind there are many pos
 
 **Why learning feels good:**
 * **Flow:** Challenges that stretch you just enough can absorb you completely. (See *Flow*.)
-* **Growth:** Aristotle thought using and developing our abilities is part of flourishing. (See [*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/))
+* **Growth:** Aristotle thought using and developing our abilities is part of flourishing. (See [[*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/)](/reading/meaning-of-life/what-is-happiness/))
 * **Humility:** Being a beginner reminds you how much there is to learn. (See *Intellectual Humility*.)
 
 **Why we avoid it:**

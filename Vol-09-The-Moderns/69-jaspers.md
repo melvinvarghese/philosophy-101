@@ -18,7 +18,7 @@ In *The Origin and Goal of History* (1949), Jaspers pointed out something remark
 * **Persia:** traditions associated with Zarathustra.
 * **Israel:** the prophets.
 * **Greece:** philosophers from the Pre-Socratics to Plato and Aristotle.
-(See [*Confucius: Becoming a Good Person Among Others*](/reading/the-ancients/confucius/), [*The Upanishads: You Are That*](/reading/the-ancients/the-upanishads/) and [*The Pre-Socratics: The First Scientists*](/reading/the-ancients/the-pre-socratics/).)
+(See [[*Confucius: Becoming a Good Person Among Others*](/reading/the-ancients/confucius/)](/reading/the-ancients/confucius/), [*The Upanishads: You Are That*](/reading/the-ancients/the-upanishads/) and [*The Pre-Socratics: The First Scientists*](/reading/the-ancients/the-pre-socratics/).)
 
 He called this the **Axial Age**, a turning point when humans began reflecting on existence, ethics and the universe in new ways, asking universal questions.
 
@@ -26,10 +26,10 @@ He called this the **Axial Age**, a turning point when humans began reflecting o
 Historians question whether the period was as unified as Jaspers claimed, and whether developments elsewhere fit the pattern. Still, the idea remains influential.
 
 **Limit situations:**
-Jaspers also wrote about **limit situations**: death, suffering, struggle, guilt. These moments, which we can't escape or control, can awaken us to authentic existence. (See [*Death: Should We Fear It?*](/reading/meaning-of-life/death/))
+Jaspers also wrote about **limit situations**: death, suffering, struggle, guilt. These moments, which we can't escape or control, can awaken us to authentic existence. (See [[*Death: Should We Fear It?*](/reading/meaning-of-life/death/)](/reading/meaning-of-life/death/))
 
 **German guilt:**
-After the war, in *The Question of German Guilt* (1946), he distinguished criminal, political, moral and metaphysical guilt, asking how a nation should face its crimes. (See [*Nuremberg: Can 'I Was Following Orders' Excuse a Crime?*](/reading/philosophy-of-law/war-crimes/))
+After the war, in *The Question of German Guilt* (1946), he distinguished criminal, political, moral and metaphysical guilt, asking how a nation should face its crimes. (See [[*Nuremberg: Can 'I Was Following Orders' Excuse a Crime?*](/reading/philosophy-of-law/war-crimes/)](/reading/philosophy-of-law/war-crimes/))
 
 ### Reflection
 *What "limit situation" in your life, a loss, an illness, a crisis, made you see things more deeply?*

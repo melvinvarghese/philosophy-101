@@ -15,16 +15,16 @@ The word **mentor** comes from Homer's *Odyssey*. Mentor was an old friend of Od
 
 **What a good mentor gives:**
 * **Belief:** Seeing potential before you see it yourself. (See *Hope*.)
-* **Wisdom:** Lessons learned from experience, saving you some of your own mistakes. (See [*Growing Older: Loss or Gain?*](/reading/meaning-of-life/wisdom-of-age/))
-* **Honesty:** Telling you hard truths kindly. (See [*Brutal Honesty or Kind Tact?*](/reading/ethics/honesty-and-tact/))
+* **Wisdom:** Lessons learned from experience, saving you some of your own mistakes. (See [[*Growing Older: Loss or Gain?*](/reading/meaning-of-life/wisdom-of-age/)](/reading/meaning-of-life/wisdom-of-age/))
+* **Honesty:** Telling you hard truths kindly. (See [[*Brutal Honesty or Kind Tact?*](/reading/ethics/honesty-and-tact/)](/reading/ethics/honesty-and-tact/))
 * **Example:** Showing, not just telling, how to live. (Compare *Virtue Ethics*: we learn virtue by imitating good people.)
 
 **Philosophy's great mentors:**
-Socrates taught Plato. Plato taught Aristotle. Aristotle tutored a young Alexander. Much of philosophy was passed on through relationships, not just books. (See [*The Big Three: Socrates, Plato, Aristotle*](/reading/the-ancients/socrates-plato-aristotle/).)
+Socrates taught Plato. Plato taught Aristotle. Aristotle tutored a young Alexander. Much of philosophy was passed on through relationships, not just books. (See [[*The Big Three: Socrates, Plato, Aristotle*](/reading/the-ancients/socrates-plato-aristotle/)](/reading/the-ancients/socrates-plato-aristotle/).)
 
 **Being a mentor:**
-* You don't have to be old or famous. Anyone who knows a little more about something can help someone just starting. (See [*The Joy of Being a Beginner*](/reading/meaning-of-life/being-a-beginner/).)
-* Helping others grow can give your own life deeper meaning. (See *Legacy* and [*Is Meaning Found in Helping Others?*](/reading/meaning-of-life/helping-others/))
+* You don't have to be old or famous. Anyone who knows a little more about something can help someone just starting. (See [[*The Joy of Being a Beginner*](/reading/meaning-of-life/being-a-beginner/)](/reading/meaning-of-life/being-a-beginner/).)
+* Helping others grow can give your own life deeper meaning. (See *Legacy* and [[*Is Meaning Found in Helping Others?*](/reading/meaning-of-life/helping-others/)](/reading/meaning-of-life/helping-others/))
 
 **Gratitude:**
 Many people never tell their mentors what difference they made. (See *Gratitude*.)

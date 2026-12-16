@@ -21,7 +21,7 @@ Some psychologists argue there's a **general intelligence** factor ("g"): people
 
 **Philosophical questions:**
 * **Intelligence vs. wisdom:** Very clever people can still make terrible choices. Is intelligence the same as thinking well?
-* **Machines:** If an AI can solve problems and hold conversations, is it intelligent, even if it isn't conscious? (See *The Turing Test* and [*Is Your Mind a Computer?*](/reading/the-mind/is-the-mind-a-computer/))
+* **Machines:** If an AI can solve problems and hold conversations, is it intelligent, even if it isn't conscious? (See *The Turing Test* and [[*Is Your Mind a Computer?*](/reading/the-mind/is-the-mind-a-computer/)](/reading/the-mind/is-the-mind-a-computer/))
 * **Animals:** Crows and octopuses solve problems in ways different from us. (See *Animal Minds*.)
 
 **A caution:**

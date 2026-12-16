@@ -25,14 +25,14 @@ He argued that time, as we usually understand it, cannot exist.
 
 **Responses:**
 Few accept his conclusion, but his distinction became central:
-* **A-theorists** say the present is special and time truly passes. (See [*Is Only the Present Real?*](/reading/metaphysics/the-present-moment/))
-* **B-theorists** say all times are equally real, and "now" is like "here." (See [*Are You Spread Out in Time?*](/reading/metaphysics/spread-out-in-time/))
+* **A-theorists** say the present is special and time truly passes. (See [[*Is Only the Present Real?*](/reading/metaphysics/the-present-moment/)](/reading/metaphysics/the-present-moment/))
+* **B-theorists** say all times are equally real, and "now" is like "here." (See [[*Are You Spread Out in Time?*](/reading/metaphysics/spread-out-in-time/)](/reading/metaphysics/spread-out-in-time/))
 
 **Physics:**
-Relativity's lack of a universal "now" is often taken to favor the B-theory, though debate continues. (See [*Einstein: Space and Time Are Not What They Seem*](/reading/philosophy-of-science/relativity/).)
+Relativity's lack of a universal "now" is often taken to favor the B-theory, though debate continues. (See [[*Einstein: Space and Time Are Not What They Seem*](/reading/philosophy-of-science/relativity/)](/reading/philosophy-of-science/relativity/).)
 
 **Felt time:**
-Even if the B-theory is right, we experience time as flowing. Is that an illusion? (See [*Why Does Time Fly, or Drag?*](/reading/the-mind/time-perception/) and [*Henri Bergson: Clock Time and Lived Time*](/reading/the-moderns/henri-bergson/).)
+Even if the B-theory is right, we experience time as flowing. Is that an illusion? (See [[*Why Does Time Fly, or Drag?*](/reading/the-mind/time-perception/)](/reading/the-mind/time-perception/) and [*Henri Bergson: Clock Time and Lived Time*](/reading/the-moderns/henri-bergson/).)
 
 ### Reflection
 *Does time really pass, or does it only seem to? What would change for you if the passage of time were an illusion?*

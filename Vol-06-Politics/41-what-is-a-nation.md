@@ -21,7 +21,7 @@ What holds a nation together?
 
 **Why it matters:**
 * **Belonging and solidarity:** National identity can motivate people to support one another, pay taxes and share sacrifices. (See *Community*.)
-* **Danger:** It can also define outsiders as enemies and justify cruelty. (See [*How Propaganda Works*](/reading/epistemology/propaganda/).)
+* **Danger:** It can also define outsiders as enemies and justify cruelty. (See [[*How Propaganda Works*](/reading/epistemology/propaganda/)](/reading/epistemology/propaganda/).)
 * **Borders and migration:** Who counts as "one of us" shapes immigration debates. (See *Borders*.)
 
 **Patriotism vs. nationalism:**

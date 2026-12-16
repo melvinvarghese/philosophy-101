@@ -27,7 +27,7 @@ Many people who live as outsiders in their society (immigrants, minorities, peop
 * A lifelong argument for education, dignity and full equality. (See *Human Rights*.)
 
 **A connection:**
-Du Bois's insight links to a theme across this guide: how much of who we are is shaped by how others see us, and how to remain ourselves. (See [*Are You the Same Person Everywhere?*](/reading/the-mind/many-selves/))
+Du Bois's insight links to a theme across this guide: how much of who we are is shaped by how others see us, and how to remain ourselves. (See [[*Are You the Same Person Everywhere?*](/reading/the-mind/many-selves/)](/reading/the-mind/many-selves/))
 
 ### Reflection
 *Have you ever felt yourself seeing yourself through others' eyes, especially eyes that judged you? How did it change how you acted?*

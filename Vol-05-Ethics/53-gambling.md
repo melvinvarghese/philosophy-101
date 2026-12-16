@@ -20,13 +20,13 @@ Is it a harmless pleasure or a moral problem?
 
 **Arguments for concern:**
 * **Addiction:** For some people, gambling becomes compulsive, wrecking finances and families. (See *Weakness of Will*.)
-* **Exploiting biases:** Gambling systems are designed to exploit how badly we judge probability. (See [*Thinking Clearly About Risk*](/reading/the-toolbox/thinking-about-risk/) and *Coincidences*.)
-* **Who pays:** Some research suggests poorer people spend a larger share of income on lotteries. (See [*Why Should Society Help the Poor?*](/reading/politics/why-help-the-poor/))
+* **Exploiting biases:** Gambling systems are designed to exploit how badly we judge probability. (See [[*Thinking Clearly About Risk*](/reading/the-toolbox/thinking-about-risk/)](/reading/the-toolbox/thinking-about-risk/) and *Coincidences*.)
+* **Who pays:** Some research suggests poorer people spend a larger share of income on lotteries. (See [[*Why Should Society Help the Poor?*](/reading/politics/why-help-the-poor/)](/reading/politics/why-help-the-poor/))
 * **Design:** Lights, sounds, near-misses and endless online access are engineered to keep people playing. (See *Attention*.)
 
 **Who is responsible?**
 * The individual gambler?
-* Companies designing addictive products? (See [*Can a Company Be Morally Responsible?*](/reading/ethics/can-companies-be-moral/))
+* Companies designing addictive products? (See [[*Can a Company Be Morally Responsible?*](/reading/ethics/can-companies-be-moral/)](/reading/ethics/can-companies-be-moral/))
 * Governments that profit from lotteries and taxes?
 
 **A middle view:**

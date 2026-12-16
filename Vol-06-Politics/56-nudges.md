@@ -22,17 +22,17 @@ The economist Richard Thaler and the legal scholar Cass Sunstein popularized the
 * **Reminders and labels:** Text messages before appointments, calorie counts on menus.
 
 **The case for nudges:**
-* There's no neutral way to present choices. Something has to go first on the menu. Why not choose wisely? (See [*Are Tools Neutral?*](/reading/philosophy-of-technology/are-tools-neutral/))
+* There's no neutral way to present choices. Something has to go first on the menu. Why not choose wisely? (See [[*Are Tools Neutral?*](/reading/philosophy-of-technology/are-tools-neutral/)](/reading/philosophy-of-technology/are-tools-neutral/))
 * They preserve freedom while helping people do what they themselves want.
 
 **Concerns:**
-* **Manipulation:** Steering people by exploiting quirks of the mind may disrespect them as reasoners. (See [*Persuasion or Manipulation?*](/reading/philosophy-of-language/persuasion-or-manipulation/))
+* **Manipulation:** Steering people by exploiting quirks of the mind may disrespect them as reasoners. (See [[*Persuasion or Manipulation?*](/reading/philosophy-of-language/persuasion-or-manipulation/)](/reading/philosophy-of-language/persuasion-or-manipulation/))
 * **Who decides what's good?** Governments and companies can nudge toward their own interests.
 * **Dark patterns:** Apps use the same techniques to keep you scrolling or spending.
 * **Transparency:** Would a nudge still work if people knew about it? Some argue a good nudge should.
 
 **The deeper question:**
-How much should anyone, even with good intentions, shape our choices for us? (See [*Two Concepts of Liberty*](/reading/politics/liberty-positive-vs-negative/).)
+How much should anyone, even with good intentions, shape our choices for us? (See [[*Two Concepts of Liberty*](/reading/politics/liberty-positive-vs-negative/)](/reading/politics/liberty-positive-vs-negative/).)
 
 ### Reflection
 *Think of a default setting on your phone or in your life. Did you choose it, or did someone choose it for you?*

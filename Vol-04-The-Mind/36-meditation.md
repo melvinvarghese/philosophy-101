@@ -28,7 +28,7 @@ For many ancient thinkers, philosophy wasn't just theory but a training of the m
 Studies suggest regular meditation may help with stress, attention and mood for many people, though results vary and some early claims were overstated. (See *The Replication Crisis*.) It isn't a cure-all, and some people find it unsettling.
 
 **Watching the watcher:**
-Meditation raises a philosophical puzzle: if you can observe your thoughts, who is doing the observing? (See [*Do You Know Your Own Mind?*](/reading/the-mind/do-you-know-your-own-mind/))
+Meditation raises a philosophical puzzle: if you can observe your thoughts, who is doing the observing? (See [[*Do You Know Your Own Mind?*](/reading/the-mind/do-you-know-your-own-mind/)](/reading/the-mind/do-you-know-your-own-mind/))
 
 ### Reflection
 *Try one minute of watching your breath. What did your mind do? What did you notice about how thoughts arrive?*

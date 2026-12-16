@@ -14,7 +14,7 @@ Ask a chatbot almost anything and you get a fluent, confident answer in seconds.
 The old questions of epistemology apply in a new way.
 
 **Testimony from a strange witness:**
-Most of what we know comes from testimony. (See [*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/)) But AI is an unusual source:
+Most of what we know comes from testimony. (See [[*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/)](/reading/epistemology/trusting-experts/)) But AI is an unusual source:
 * It can sound equally confident when right and when wrong.
 * It may produce plausible-sounding details, quotes or sources that don't exist.
 * It can't always tell you *why* it believes something or where it learned it.

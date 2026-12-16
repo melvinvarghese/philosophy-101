@@ -20,12 +20,12 @@ Modern research has blurred that line dramatically.
 * **Elephants and dolphins** show signs of self-recognition in mirrors and appear to mourn their dead.
 
 **Philosophical questions:**
-* **Are they conscious?** If thinking and feeling don't require a human brain, what do they require? (See [*What Is It Like to Be a Bat?*](/reading/the-mind/what-is-it-like-to-be-a-bat/))
+* **Are they conscious?** If thinking and feeling don't require a human brain, what do they require? (See [[*What Is It Like to Be a Bat?*](/reading/the-mind/what-is-it-like-to-be-a-bat/)](/reading/the-mind/what-is-it-like-to-be-a-bat/))
 * **Different kinds of minds:** Philosopher Peter Godfrey-Smith suggests the octopus is the closest we'll come to meeting an alien intelligence, evolved completely separately from ours.
 * **Language and thought:** Can you think without words? Animals suggest that a lot of thinking happens without language.
 
 **Why it matters:**
-* Our view of animal minds shapes how we treat them. (See [*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/))
+* Our view of animal minds shapes how we treat them. (See [[*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/)](/reading/ethics/do-animals-matter/))
 * It shows that intelligence isn't one ladder with humans at the top, but many different branches.
 
 ### Reflection

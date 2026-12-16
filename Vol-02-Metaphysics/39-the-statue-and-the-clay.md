@@ -26,7 +26,7 @@ It seems absurd to say there are two objects there. If you weighed them, would y
 **Possible solutions:**
 * **Constitution:** The clay *constitutes* the statue without being identical to it. (Lynne Rudder Baker.)
 * **Only one thing, described two ways:** "statue" and "clay" are just different labels.
-* **Temporal parts:** They share a stage now, but have different histories. (See [*Are You Spread Out in Time?*](/reading/metaphysics/spread-out-in-time/))
+* **Temporal parts:** They share a stage now, but have different histories. (See [[*Are You Spread Out in Time?*](/reading/metaphysics/spread-out-in-time/)](/reading/metaphysics/spread-out-in-time/))
 * **Nihilism about objects:** Some say there are really no statues or lumps, only particles arranged statue-wise. (Compare *Do Holes Exist?*)
 
 **Why it matters for you:**

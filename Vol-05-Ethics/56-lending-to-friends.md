@@ -18,9 +18,9 @@ Shakespeare's Polonius famously advised against lending to friends, warning that
 * **Reciprocity:** Friends help each other over time, not in exact balance.
 
 **Reasons for caution:**
-* **Power shifts:** A debt can make the borrower feel ashamed and the lender feel resentful. (See [*Shame and Guilt: What's the Difference?*](/reading/the-mind/shame-and-guilt/))
+* **Power shifts:** A debt can make the borrower feel ashamed and the lender feel resentful. (See [[*Shame and Guilt: What's the Difference?*](/reading/the-mind/shame-and-guilt/)](/reading/the-mind/shame-and-guilt/))
 * **Awkwardness:** Asking for repayment can feel like an accusation.
-* **Your own duties:** You may have responsibilities to your family or your own future. (See [*Saying No: Boundaries and a Good Life*](/reading/meaning-of-life/boundaries/).)
+* **Your own duties:** You may have responsibilities to your family or your own future. (See [[*Saying No: Boundaries and a Good Life*](/reading/meaning-of-life/boundaries/)](/reading/meaning-of-life/boundaries/).)
 
 **Practical wisdom:**
 * **Give, don't lend:** Some people only lend what they could afford to give away. If it comes back, it's a bonus.

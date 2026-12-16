@@ -19,7 +19,7 @@ One of the charges against Socrates was introducing "new divinities." His privat
 
 **What was it?**
 * **A religious experience:** Socrates himself treated it as divine.
-* **Conscience:** Many later readers interpreted it as an early picture of conscience, the inner sense that something is wrong. (See [*Where Does Our Moral Sense Come From?*](/reading/the-mind/moral-sense/))
+* **Conscience:** Many later readers interpreted it as an early picture of conscience, the inner sense that something is wrong. (See [[*Where Does Our Moral Sense Come From?*](/reading/the-mind/moral-sense/)](/reading/the-mind/moral-sense/))
 * **Intuition:** A quick, wordless judgment from experience. (See *Gut Feelings*.)
 
 **Trusting the inner voice:**

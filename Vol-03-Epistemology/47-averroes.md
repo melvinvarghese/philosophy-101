@@ -22,10 +22,10 @@ In *The Decisive Treatise*, Averroes argued:
 * Where a literal reading of scripture conflicts with demonstrated reasoning, the text should be interpreted more deeply.
 
 **Different people, different paths:**
-He suggested people reach truth in different ways: some by rigorous demonstration, some by persuasive argument, many by vivid images and stories. Each is valuable. (See [*Can Fiction Teach You Truth?*](/reading/epistemology/can-fiction-teach-truth/))
+He suggested people reach truth in different ways: some by rigorous demonstration, some by persuasive argument, many by vivid images and stories. Each is valuable. (See [[*Can Fiction Teach You Truth?*](/reading/epistemology/can-fiction-teach-truth/)](/reading/epistemology/can-fiction-teach-truth/))
 
 **Answering al-Ghazali:**
-Al-Ghazali had attacked the philosophers in *The Incoherence of the Philosophers*. Averroes replied with *The Incoherence of the Incoherence*. (See [*Al-Ghazali: The Crisis of Doubt*](/reading/epistemology/al-ghazali/).)
+Al-Ghazali had attacked the philosophers in *The Incoherence of the Philosophers*. Averroes replied with *The Incoherence of the Incoherence*. (See [[*Al-Ghazali: The Crisis of Doubt*](/reading/epistemology/al-ghazali/)](/reading/epistemology/al-ghazali/).)
 
 **His legacy:**
 His work helped bring Aristotle back to Christian Europe, influencing Aquinas and the universities. (See *Thomas Aquinas*.)

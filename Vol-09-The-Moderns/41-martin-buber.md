@@ -25,7 +25,7 @@ I–Thou moments can't be forced or kept forever. They happen: a deep conversati
 **Connections:**
 * Kant's principle of treating people never merely as means. (See *Kant's Ethics*.)
 * Murdoch and Weil on attention as love. (See *Iris Murdoch* and *Simone Weil*.)
-* Knowing a person rather than knowing about them. (See [*Knowing a Person vs. Knowing About Them*](/reading/epistemology/knowing-a-person/).)
+* Knowing a person rather than knowing about them. (See [[*Knowing a Person vs. Knowing About Them*](/reading/epistemology/knowing-a-person/)](/reading/epistemology/knowing-a-person/).)
 
 **For Buber,** every genuine I–Thou encounter also opened a glimpse of the "eternal Thou," his way of speaking about God.
 

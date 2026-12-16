@@ -19,14 +19,14 @@ In research studies, people who are paralyzed have used implanted devices to con
 * **Treating conditions:** Brain stimulation devices are already used for some people with Parkinson's disease.
 
 **Philosophical questions:**
-* **The extended mind:** If a device becomes part of how you think and act, is it part of **you**? (See [*The Extended Mind: Is Your Phone Part of You?*](/reading/the-mind/the-extended-mind/))
-* **Agency:** If a device helps decide your movements, who is acting: you or the machine? (See [*Libet's Experiment: Does Your Brain Decide First?*](/reading/the-mind/libets-experiment/))
-* **Identity:** Some patients with brain stimulators have reported feeling like a different person. (See [*The Self: Is There a 'You' at All?*](/reading/the-mind/the-self/))
+* **The extended mind:** If a device becomes part of how you think and act, is it part of **you**? (See [[*The Extended Mind: Is Your Phone Part of You?*](/reading/the-mind/the-extended-mind/)](/reading/the-mind/the-extended-mind/))
+* **Agency:** If a device helps decide your movements, who is acting: you or the machine? (See [[*Libet's Experiment: Does Your Brain Decide First?*](/reading/the-mind/libets-experiment/)](/reading/the-mind/libets-experiment/))
+* **Identity:** Some patients with brain stimulators have reported feeling like a different person. (See [[*The Self: Is There a 'You' at All?*](/reading/the-mind/the-self/)](/reading/the-mind/the-self/))
 
 **Ethical concerns:**
 * **Mental privacy:** Brain data could reveal intentions, emotions or health conditions. Some ethicists propose new **neurorights**, like the right to mental privacy. Chile amended its constitution in 2021 to address neuro-rights. (See *Privacy: 'I Have Nothing to Hide'*.)
 * **Security:** Could brain devices be hacked?
-* **Enhancement:** If BCIs move beyond therapy to enhancing healthy people, will they increase inequality? (See [*Transhumanism: Should We Upgrade Humans?*](/reading/philosophy-of-technology/transhumanism/))
+* **Enhancement:** If BCIs move beyond therapy to enhancing healthy people, will they increase inequality? (See [[*Transhumanism: Should We Upgrade Humans?*](/reading/philosophy-of-technology/transhumanism/)](/reading/philosophy-of-technology/transhumanism/))
 * **Consent and vulnerability:** Patients in early trials may have few options.
 
 ### Reflection

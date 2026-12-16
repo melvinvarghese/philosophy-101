@@ -14,7 +14,7 @@ permalink: "/reading/meaning-of-life/faith-and-doubt/"
 This chapter isn't about which beliefs are true. It's about how people live with uncertainty.
 
 **Different ideas of faith:**
-* **Belief without proof:** Faith as believing more than the evidence shows. Critics like W.K. Clifford argued this is irresponsible. (See [*Can You Choose What to Believe?*](/reading/the-mind/can-you-choose-beliefs/))
+* **Belief without proof:** Faith as believing more than the evidence shows. Critics like W.K. Clifford argued this is irresponsible. (See [[*Can You Choose What to Believe?*](/reading/the-mind/can-you-choose-beliefs/)](/reading/the-mind/can-you-choose-beliefs/))
 * **Trust:** Faith as trust in a person or a commitment, like faith in a friend.
 * **A leap:** Kierkegaard saw faith as a passionate commitment that reason can't fully justify. (See *Kierkegaard*.)
 * **The will to believe:** William James argued that when evidence can't settle a vital question, it can be reasonable to choose a belief to live by. (See *William James and Pragmatism*.)
@@ -28,7 +28,7 @@ This chapter isn't about which beliefs are true. It's about how people live with
 Religious believers, agnostics and atheists all face the same human situation: making life choices without certainty. (See *Thinking in Probabilities*.)
 
 **A respectful conversation:**
-Understanding why others believe, or doubt, often teaches more than arguing about who's right. (See [*How to Disagree Well*](/reading/the-toolbox/how-to-disagree-well/).)
+Understanding why others believe, or doubt, often teaches more than arguing about who's right. (See [[*How to Disagree Well*](/reading/the-toolbox/how-to-disagree-well/)](/reading/the-toolbox/how-to-disagree-well/).)
 
 ### Reflection
 *What do you live by that you can't fully prove? How do you hold it: firmly, loosely, or with doubt?*

@@ -14,7 +14,7 @@ A weasel can suck out an egg's insides and leave the shell looking whole. **Weas
 **Common weasel words:**
 * **"Up to":** "Save up to 70%!" (Maybe one item is 70% off. Most aren't.)
 * **"Helps":** "Helps reduce wrinkles." (How much? Compared to what?)
-* **"Some say / experts believe / studies show":** Which experts? Which studies? (See [*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/))
+* **"Some say / experts believe / studies show":** Which experts? Which studies? (See [[*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/)](/reading/epistemology/trusting-experts/))
 * **"Virtually," "nearly," "may":** "May improve memory." It also may not.
 * **"Natural":** sounds healthy, but poison ivy is natural too.
 

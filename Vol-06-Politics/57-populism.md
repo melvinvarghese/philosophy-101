@@ -18,7 +18,7 @@ Political scientists like Cas Mudde describe populism as a way of seeing politic
 Populists claim to speak for the true will of the people.
 
 **What populism gets right:**
-* **Real grievances:** Many people do feel ignored by distant elites, and sometimes they're right. (See [*Power: Who Really Has It?*](/reading/politics/power/))
+* **Real grievances:** Many people do feel ignored by distant elites, and sometimes they're right. (See [[*Power: Who Really Has It?*](/reading/politics/power/)](/reading/politics/power/))
 * **Participation:** Populist movements can bring new voters into politics.
 * **Accountability:** Elites do sometimes protect their own interests. (See *Corruption*.)
 
@@ -28,10 +28,10 @@ Populists claim to speak for the true will of the people.
 * **Simple answers:** Complex problems get reduced to villains.
 
 **Democracy's tension:**
-Democracy means rule by the people, but also protections for minorities and limits on power. Populism can push hard on the first and weaken the second. (See [*Tocqueville: The Promise and Peril of Democracy*](/reading/politics/tocqueville/).)
+Democracy means rule by the people, but also protections for minorities and limits on power. Populism can push hard on the first and weaken the second. (See [[*Tocqueville: The Promise and Peril of Democracy*](/reading/politics/tocqueville/)](/reading/politics/tocqueville/).)
 
 **A useful test:**
-Does a movement accept that its opponents are also legitimate citizens? (See [*Polarization: Why Are We So Divided?*](/reading/politics/polarization/))
+Does a movement accept that its opponents are also legitimate citizens? (See [[*Polarization: Why Are We So Divided?*](/reading/politics/polarization/)](/reading/politics/polarization/))
 
 ### Reflection
 *Do you feel your voice is heard by those in power? What would make you trust political institutions more?*

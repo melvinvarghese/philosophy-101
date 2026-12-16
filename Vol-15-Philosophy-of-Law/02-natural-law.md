@@ -23,7 +23,7 @@ Basic goods that all humans seek, such as life, knowledge, friendship and fair d
 
 **Why it's attractive:**
 * It explains how we can criticize laws as unjust.
-* It supported trials after the Second World War, where officials could not hide behind laws that ordered atrocities. (See [*Is an Unjust Law Still a Law?*](/reading/philosophy-of-law/unjust-law/))
+* It supported trials after the Second World War, where officials could not hide behind laws that ordered atrocities. (See [[*Is an Unjust Law Still a Law?*](/reading/philosophy-of-law/unjust-law/)](/reading/philosophy-of-law/unjust-law/))
 
 **Objections:**
 * **Whose nature?** People disagree about what's natural and good. (See *Moral Relativism*.)

@@ -27,7 +27,7 @@ He wrote the long epic poem *Savitri*, and essays on Indian culture, nationalism
 His collaborator Mirra Alfassa, known as "the Mother," founded the experimental township of Auroville near Pondicherry in 1968, intended as a place of human unity.
 
 **Critics:**
-Some find his metaphysics speculative and hard to test; others see it as a bold attempt to combine spiritual tradition with evolutionary thinking. (See [*Science and Religion: Enemies, Strangers or Partners?*](/reading/philosophy-of-religion/science-and-religion/))
+Some find his metaphysics speculative and hard to test; others see it as a bold attempt to combine spiritual tradition with evolutionary thinking. (See [[*Science and Religion: Enemies, Strangers or Partners?*](/reading/philosophy-of-religion/science-and-religion/)](/reading/philosophy-of-religion/science-and-religion/))
 
 ### Reflection
 *Do you think human consciousness is finished developing, or could it grow into something more? What would "more" mean?*

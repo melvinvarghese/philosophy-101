@@ -17,7 +17,7 @@ A small number of people own more wealth than billions of others combined. Is th
 * **Freedom:** People should be free to keep what they make.
 
 **The case against extreme wealth:**
-* **The drowning child:** Peter Singer argues that if you can prevent great suffering without sacrificing anything comparably important, you should. Spending millions on luxuries while others die of preventable causes is hard to justify. (See [*Peter Singer and the Drowning Child*](/reading/ethics/the-drowning-child/).)
+* **The drowning child:** Peter Singer argues that if you can prevent great suffering without sacrificing anything comparably important, you should. Spending millions on luxuries while others die of preventable causes is hard to justify. (See [[*Peter Singer and the Drowning Child*](/reading/ethics/the-drowning-child/)](/reading/ethics/the-drowning-child/).)
 * **Luck:** Much wealth depends on birth, timing and inherited advantages. (See *Moral Luck*.)
 * **Power:** Great wealth can buy political influence, which threatens equal citizenship. (See *Equality*.)
 
@@ -27,7 +27,7 @@ A small number of people own more wealth than billions of others combined. Is th
 * **Andrew Carnegie**, one of the richest men of his age, wrote: "The man who dies thus rich dies disgraced," urging the wealthy to give their fortunes away in life.
 
 **Maybe the question is how:**
-How was it gained? How is it used? How much is enough? (See [*How Much Is Enough?*](/reading/meaning-of-life/enough/))
+How was it gained? How is it used? How much is enough? (See [[*How Much Is Enough?*](/reading/meaning-of-life/enough/)](/reading/meaning-of-life/enough/))
 
 ### Reflection
 *If you suddenly had a billion dollars, how much would you keep? How did you decide on that number?*

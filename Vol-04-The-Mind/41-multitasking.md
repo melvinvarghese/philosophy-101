@@ -26,7 +26,7 @@ You can combine an automatic task with a thinking task, like walking while talki
 
 **Philosophical angle:**
 * **Attention shapes experience:** "My experience is what I agree to attend to," said William James. (See *Attention*.)
-* **Presence:** Being half-present everywhere may mean being fully present nowhere. (See [*Living in the Present*](/reading/meaning-of-life/living-in-the-present/).)
+* **Presence:** Being half-present everywhere may mean being fully present nowhere. (See [[*Living in the Present*](/reading/meaning-of-life/living-in-the-present/)](/reading/meaning-of-life/living-in-the-present/).)
 * **Respect:** Giving someone divided attention can feel like a small insult. (See *Martin Buber*.)
 
 **Single-tasking:**

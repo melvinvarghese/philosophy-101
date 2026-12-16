@@ -17,21 +17,21 @@ Which approach is right?
 There's no universal definition. It usually means speech attacking people based on characteristics like race, religion, ethnicity, gender, sexual orientation or disability.
 
 **Arguments for legal limits:**
-* **Harm:** Hate speech can lead to discrimination and violence, and history shows how propaganda prepares the ground for atrocities. (See [*How Propaganda Works*](/reading/epistemology/propaganda/).)
+* **Harm:** Hate speech can lead to discrimination and violence, and history shows how propaganda prepares the ground for atrocities. (See [[*How Propaganda Works*](/reading/epistemology/propaganda/)](/reading/epistemology/propaganda/).)
 * **Dignity:** The legal philosopher Jeremy Waldron argues hate speech undermines the assurance that all citizens are equal members of society.
 * **Silencing:** Hateful speech can drive targeted groups out of public discussion, reducing overall free expression.
 
 **Arguments against:**
-* **Free speech:** Mill argued that even false and offensive views should be heard, so they can be challenged. (See [*Free Speech: Where Is the Line?*](/reading/politics/free-speech/))
+* **Free speech:** Mill argued that even false and offensive views should be heard, so they can be challenged. (See [[*Free Speech: Where Is the Line?*](/reading/politics/free-speech/)](/reading/politics/free-speech/))
 * **Who decides?** Governments could abuse hate speech laws to silence critics or minorities themselves.
 * **Counter-speech:** Better speech may be a stronger answer than bans.
 * **Driving it underground:** Banned views may spread unseen.
 
 **Words and acts:**
-Philosophers like Rae Langton argue that some speech **does** things, like subordinating people, not just expressing ideas. (See [*How to Do Things With Words*](/reading/philosophy-of-language/speech-acts/) and [*Why Do Slurs Hurt?*](/reading/philosophy-of-language/slurs/))
+Philosophers like Rae Langton argue that some speech **does** things, like subordinating people, not just expressing ideas. (See [[*How to Do Things With Words*](/reading/philosophy-of-language/speech-acts/)](/reading/philosophy-of-language/speech-acts/) and [*Why Do Slurs Hurt?*](/reading/philosophy-of-language/slurs/))
 
 **Context matters:**
-Countries with histories of genocide or ethnic violence often choose stricter laws. (See [*The Harm Principle: When May the Law Stop You?*](/reading/philosophy-of-law/harm-principle/))
+Countries with histories of genocide or ethnic violence often choose stricter laws. (See [[*The Harm Principle: When May the Law Stop You?*](/reading/philosophy-of-law/harm-principle/)](/reading/philosophy-of-law/harm-principle/))
 
 ### Reflection
 *Is there any speech you think should be illegal? What would you worry about if the government had the power to ban it?*

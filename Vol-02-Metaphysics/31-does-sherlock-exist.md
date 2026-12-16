@@ -23,7 +23,7 @@ We talk about fictional characters all the time, and some statements about them 
 * **Pretense:** When we talk about Holmes, we're playing a game of make-believe together. (See *Play*.)
 
 **Why it matters:**
-The same puzzles come up for other strange "things": numbers, nations, money, songs. What does it mean for something to exist? (See [*Do Numbers Exist?*](/reading/metaphysics/do-numbers-exist/) and [*Do Holes Exist?*](/reading/metaphysics/do-holes-exist/))
+The same puzzles come up for other strange "things": numbers, nations, money, songs. What does it mean for something to exist? (See [[*Do Numbers Exist?*](/reading/metaphysics/do-numbers-exist/)](/reading/metaphysics/do-numbers-exist/) and [*Do Holes Exist?*](/reading/metaphysics/do-holes-exist/))
 
 ### Reflection
 *Is there a fictional character who feels more real to you than some real people you've met? What makes them feel real?*

@@ -19,15 +19,15 @@ Some research suggests that people who intensely value feeling happy can end up 
 **What seems to help (indirectly):**
 * **Relationships:** Long-term studies, like Harvard's study of adult development, have found close relationships strongly linked to well-being. (See *Community* and *Aristotle on Friendship*.)
 * **Meaningful activity:** Being absorbed in something worthwhile. (See *Flow*.)
-* **Helping others.** (See [*Is Meaning Found in Helping Others?*](/reading/meaning-of-life/helping-others/))
-* **Gratitude and attention.** (See *Gratitude* and [*Living in the Present*](/reading/meaning-of-life/living-in-the-present/).)
-* **Movement, sleep, nature.** (See [*Nature as a Teacher*](/reading/meaning-of-life/nature-as-teacher/).)
+* **Helping others.** (See [[*Is Meaning Found in Helping Others?*](/reading/meaning-of-life/helping-others/)](/reading/meaning-of-life/helping-others/))
+* **Gratitude and attention.** (See *Gratitude* and [[*Living in the Present*](/reading/meaning-of-life/living-in-the-present/)](/reading/meaning-of-life/living-in-the-present/).)
+* **Movement, sleep, nature.** (See [[*Nature as a Teacher*](/reading/meaning-of-life/nature-as-teacher/)](/reading/meaning-of-life/nature-as-teacher/).)
 
 **What helps less than expected:**
-More money beyond a certain point, more possessions, constant pleasure. (See [*How Much Is Enough?*](/reading/meaning-of-life/enough/) and *Pleasure*.)
+More money beyond a certain point, more possessions, constant pleasure. (See [[*How Much Is Enough?*](/reading/meaning-of-life/enough/)](/reading/meaning-of-life/enough/) and *Pleasure*.)
 
 **Philosophers' angle:**
-* **Aristotle:** Happiness (*eudaimonia*) is a way of living, not a feeling to chase. (See [*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/))
+* **Aristotle:** Happiness (*eudaimonia*) is a way of living, not a feeling to chase. (See [[*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/)](/reading/meaning-of-life/what-is-happiness/))
 * **The Stoics:** Peace comes from wanting what is in your control.
 * **Epicurus:** Simple pleasures, friends and freedom from fear.
 

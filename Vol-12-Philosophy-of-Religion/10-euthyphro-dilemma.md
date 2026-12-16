@@ -26,13 +26,13 @@ This is called **divine command theory**. But then:
 **Horn two: God commands it because it's good.**
 Then goodness exists **independently** of God. God recognizes it, like a wise teacher. But then:
 * God seems less ultimate, answering to a standard outside God.
-* We might be able to know right and wrong without God. (See [*Can We Know Right from Wrong?*](/reading/epistemology/moral-knowledge/))
+* We might be able to know right and wrong without God. (See [[*Can We Know Right from Wrong?*](/reading/epistemology/moral-knowledge/)](/reading/epistemology/moral-knowledge/))
 
 **A third way:**
-Many religious thinkers, including Thomas Aquinas, argue that goodness flows from God's **nature**, not from arbitrary commands. God couldn't command cruelty, because God is essentially good. Critics ask whether this just moves the dilemma: is God's nature good because it's God's, or because it meets a standard? (See [*Thomas Aquinas: Faith and Reason Together*](/reading/the-ancients/thomas-aquinas/).)
+Many religious thinkers, including Thomas Aquinas, argue that goodness flows from God's **nature**, not from arbitrary commands. God couldn't command cruelty, because God is essentially good. Critics ask whether this just moves the dilemma: is God's nature good because it's God's, or because it meets a standard? (See [[*Thomas Aquinas: Faith and Reason Together*](/reading/the-ancients/thomas-aquinas/)](/reading/the-ancients/thomas-aquinas/).)
 
 **Why it matters:**
-It raises the question of whether people of different faiths, and none, can share a common morality. (See [*Moral Relativism: Is Morality Just Opinion?*](/reading/ethics/moral-relativism/))
+It raises the question of whether people of different faiths, and none, can share a common morality. (See [[*Moral Relativism: Is Morality Just Opinion?*](/reading/ethics/moral-relativism/)](/reading/ethics/moral-relativism/))
 
 ### Reflection
 *Do you think something can be good or bad even if no one, human or divine, says so? Why?*

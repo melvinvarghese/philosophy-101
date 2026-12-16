@@ -23,15 +23,15 @@ Are plants intelligent? Could they have minds?
 Some scientists use the phrase "plant neurobiology" or "plant intelligence" to describe complex, adaptive behavior. Others object strongly, saying plants lack nervous systems and talk of plant minds is misleading.
 
 **Philosophical questions:**
-* **What is intelligence?** If it means solving problems flexibly, plants might count. If it means thought or understanding, likely not. (See [*What Is Intelligence?*](/reading/the-mind/what-is-intelligence/))
-* **Consciousness:** Does sensing require experience? Most scientists think plants don't have conscious experiences. (See [*Consciousness and Qualia*](/reading/the-mind/consciousness-and-qualia/).)
-* **Panpsychism:** Some philosophers suggest consciousness might be widespread in nature. (See [*Panpsychism: Is Everything Conscious?*](/reading/the-mind/panpsychism/))
+* **What is intelligence?** If it means solving problems flexibly, plants might count. If it means thought or understanding, likely not. (See [[*What Is Intelligence?*](/reading/the-mind/what-is-intelligence/)](/reading/the-mind/what-is-intelligence/))
+* **Consciousness:** Does sensing require experience? Most scientists think plants don't have conscious experiences. (See [[*Consciousness and Qualia*](/reading/the-mind/consciousness-and-qualia/)](/reading/the-mind/consciousness-and-qualia/).)
+* **Panpsychism:** Some philosophers suggest consciousness might be widespread in nature. (See [[*Panpsychism: Is Everything Conscious?*](/reading/the-mind/panpsychism/)](/reading/the-mind/panpsychism/))
 
 **Ethical questions:**
-If plants respond to harm, should we care? Some note this doesn't make eating plants equivalent to eating animals, since animals almost certainly feel pain. (See [*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/) and [*Is It Wrong to Eat Meat?*](/reading/ethics/is-eating-meat-wrong/))
+If plants respond to harm, should we care? Some note this doesn't make eating plants equivalent to eating animals, since animals almost certainly feel pain. (See [[*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/)](/reading/ethics/do-animals-matter/) and [*Is It Wrong to Eat Meat?*](/reading/ethics/is-eating-meat-wrong/))
 
 **Old ideas:**
-Aristotle gave plants a "nutritive soul": alive and growing, but without sensation. (See [*What Makes Something Alive?*](/reading/metaphysics/what-is-life/))
+Aristotle gave plants a "nutritive soul": alive and growing, but without sensation. (See [[*What Makes Something Alive?*](/reading/metaphysics/what-is-life/)](/reading/metaphysics/what-is-life/))
 
 ### Reflection
 *Do you treat plants as things or as living beings? Does learning what they can do change how you see them?*

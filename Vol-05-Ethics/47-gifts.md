@@ -27,7 +27,7 @@ Not necessarily. These obligations build trust and connection. A gift that expec
 Philosopher Jacques Derrida argued that a truly pure gift, given with no expectation, not even of gratitude, is almost impossible: once recognized as a gift, it creates a sense of debt.
 
 **Gifts we can't repay:**
-* Parents' care, a teacher's encouragement, the efforts of people long dead who built the world we live in. (See [*What Do We Owe Our Parents?*](/reading/ethics/what-we-owe-parents/) and *Gratitude*.)
+* Parents' care, a teacher's encouragement, the efforts of people long dead who built the world we live in. (See [[*What Do We Owe Our Parents?*](/reading/ethics/what-we-owe-parents/)](/reading/ethics/what-we-owe-parents/) and *Gratitude*.)
 * Perhaps the only response is to "pay it forward" to others.
 
 **Giving well:**

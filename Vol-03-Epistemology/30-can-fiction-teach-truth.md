@@ -14,7 +14,7 @@ permalink: "/reading/epistemology/can-fiction-teach-truth/"
 How can something made-up teach anything true?
 
 **The skeptics:**
-* **Plato** worried that poets spread falsehoods and stir emotions instead of reason. (See [*Why Does Poetry Exist?*](/reading/aesthetics/why-poetry/))
+* **Plato** worried that poets spread falsehoods and stir emotions instead of reason. (See [[*Why Does Poetry Exist?*](/reading/aesthetics/why-poetry/)](/reading/aesthetics/why-poetry/))
 * Fiction can teach *false* things too: stereotypes, romantic myths, misleading history.
 * A story can feel true without being true.
 

@@ -24,7 +24,7 @@ For a long time, Western culture drew a line between the **fine arts** (painting
 * **Skill and meaning:** A quilt can tell a family's history; a cathedral is "just" a building.
 
 **Is the distinction useful at all?**
-Maybe it says more about who had power to define taste than about the objects themselves. (See *Kitsch* and [*Is Beauty in the Eye of the Beholder?*](/reading/aesthetics/is-beauty-in-the-eye/))
+Maybe it says more about who had power to define taste than about the objects themselves. (See *Kitsch* and [[*Is Beauty in the Eye of the Beholder?*](/reading/aesthetics/is-beauty-in-the-eye/)](/reading/aesthetics/is-beauty-in-the-eye/))
 
 ### Reflection
 *What everyday object do you own that you think is genuinely beautiful? Would you call it art? Why or why not?*

@@ -15,9 +15,9 @@ Statues of Justice often show a woman holding scales, sometimes with a **blindfo
 **Equality before the law** means the same laws apply to everyone, and everyone is entitled to equal protection. It appears in many constitutions and in the Universal Declaration of Human Rights.
 
 **An old ideal:**
-* Pericles praised Athenian democracy for giving equal justice to all in private disputes. (See [*Pericles' Funeral Oration: Democracy's First Ideal*](/reading/the-ancients/pericles-funeral-oration/).)
-* Han Feizi insisted laws apply equally to high and low. (See [*Han Feizi: Rule by Law and Punishment*](/reading/the-ancients/han-feizi/).)
-* Modern thinkers made it central to the rule of law. (See [*The Rule of Law: Why No One Is Above It*](/reading/politics/rule-of-law/).)
+* Pericles praised Athenian democracy for giving equal justice to all in private disputes. (See [[*Pericles' Funeral Oration: Democracy's First Ideal*](/reading/the-ancients/pericles-funeral-oration/)](/reading/the-ancients/pericles-funeral-oration/).)
+* Han Feizi insisted laws apply equally to high and low. (See [[*Han Feizi: Rule by Law and Punishment*](/reading/the-ancients/han-feizi/)](/reading/the-ancients/han-feizi/).)
+* Modern thinkers made it central to the rule of law. (See [[*The Rule of Law: Why No One Is Above It*](/reading/politics/rule-of-law/)](/reading/politics/rule-of-law/).)
 
 **The gap with reality:**
 * **Money:** Wealthy defendants can hire better lawyers and afford bail.
@@ -27,7 +27,7 @@ Anatole France wrote ironically about the "majestic equality" of laws that forbi
 
 **Formal vs. substantive equality:**
 * **Formal equality:** The same rules for everyone.
-* **Substantive equality:** Considering real differences so outcomes are fair. Ramps, translators, legal aid. (See [*Equality: Equal in What?*](/reading/politics/equality/))
+* **Substantive equality:** Considering real differences so outcomes are fair. Ramps, translators, legal aid. (See [[*Equality: Equal in What?*](/reading/politics/equality/)](/reading/politics/equality/))
 
 **Responses:**
 Legal aid, public defenders, anti-discrimination laws, training to reduce bias, and data monitoring of outcomes.

@@ -19,7 +19,7 @@ What did real participants do?
 * But a large share of answers stayed independent, and some people never conformed at all.
 
 **Why do we conform?**
-* **Information:** If everyone disagrees with you, maybe they know something. (See [*Can Crowds Be Wise?*](/reading/epistemology/wisdom-of-crowds/))
+* **Information:** If everyone disagrees with you, maybe they know something. (See [[*Can Crowds Be Wise?*](/reading/epistemology/wisdom-of-crowds/)](/reading/epistemology/wisdom-of-crowds/))
 * **Belonging:** Disagreeing feels uncomfortable and risks rejection. (See *Community*.)
 
 **The power of one ally:**
@@ -29,7 +29,7 @@ When just one other person gave the correct answer, conformity dropped sharply. 
 Knowing something isn't enough; you also need the courage to say it. (See *Dare to Know* and *Courage*.)
 
 **But don't overcorrect:**
-Sometimes the group *is* right and you're wrong. Healthy independence means weighing others' views seriously while still trusting clear evidence. (See [*When Smart People Disagree With You*](/reading/epistemology/disagreement/).)
+Sometimes the group *is* right and you're wrong. Healthy independence means weighing others' views seriously while still trusting clear evidence. (See [[*When Smart People Disagree With You*](/reading/epistemology/disagreement/)](/reading/epistemology/disagreement/).)
 
 ### Reflection
 *When did you last go along with a group even though you thought they were wrong? What would it have taken for you to speak up?*

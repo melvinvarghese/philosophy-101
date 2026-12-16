@@ -19,7 +19,7 @@ Many people's first wonder at animals came from a zoo: the first elephant, the f
 
 **The case against:**
 * **Confinement:** Wide-ranging animals like elephants and orcas may suffer in limited spaces. Some show repetitive, distressed behaviors.
-* **Interests vs. entertainment:** If animals can suffer, their interests count. (See [*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/)) Is human curiosity a good enough reason to confine them?
+* **Interests vs. entertainment:** If animals can suffer, their interests count. (See [[*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/)](/reading/ethics/do-animals-matter/)) Is human curiosity a good enough reason to confine them?
 * **Freedom:** Some argue animals have a right to live wild lives, regardless of comfort.
 * **Better alternatives:** Sanctuaries, protected habitats and documentaries might achieve similar goals.
 

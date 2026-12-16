@@ -31,7 +31,7 @@ Some research suggests awe can:
 (As always, findings vary; see *The Replication Crisis*.)
 
 **Finding awe:**
-You don't need the Grand Canyon. Awe can come from nature, art, ideas, acts of courage or kindness, or noticing everyday miracles. (See [*Meaning in Small Things*](/reading/meaning-of-life/small-things/).)
+You don't need the Grand Canyon. Awe can come from nature, art, ideas, acts of courage or kindness, or noticing everyday miracles. (See [[*Meaning in Small Things*](/reading/meaning-of-life/small-things/)](/reading/meaning-of-life/small-things/).)
 
 ### Reflection
 *When did you last feel awe? What triggered it, and how did it change how you saw your own problems?*

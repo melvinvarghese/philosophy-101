@@ -14,8 +14,8 @@ A great song often repeats its chorus three or four times. Children ask for the 
 In most of life, repetition bores us. In art, it often delights. Why?
 
 **Reasons repetition works:**
-* **Familiarity:** We tend to like what we've encountered before. (See [*Why Do We Like the Music We Like?*](/reading/aesthetics/musical-taste/))
-* **Expectation and reward:** When something returns as expected, there's pleasure in recognition. (See [*Why Does Music Move Us?*](/reading/aesthetics/why-music-moves-us/))
+* **Familiarity:** We tend to like what we've encountered before. (See [[*Why Do We Like the Music We Like?*](/reading/aesthetics/musical-taste/)](/reading/aesthetics/musical-taste/))
+* **Expectation and reward:** When something returns as expected, there's pleasure in recognition. (See [[*Why Does Music Move Us?*](/reading/aesthetics/why-music-moves-us/)](/reading/aesthetics/why-music-moves-us/))
 * **Memory:** Repetition makes art easy to remember and share: rhymes, refrains, chants.
 * **Structure:** Repetition gives shape, like the frame of a building. (See *Symmetry*.)
 
@@ -29,7 +29,7 @@ Kierkegaard wrote a book called *Repetition*, about trying to relive a happy tri
 Repetition also appears in prayer, chanting and ritual, where it can quiet the mind. (See *Rituals* and *Meditation*.)
 
 **In life:**
-Daily routines can feel dull, or, seen differently, like a rhythm that holds a life together. (See [*One Must Imagine Sisyphus Happy*](/reading/meaning-of-life/sisyphus/).)
+Daily routines can feel dull, or, seen differently, like a rhythm that holds a life together. (See [[*One Must Imagine Sisyphus Happy*](/reading/meaning-of-life/sisyphus/)](/reading/meaning-of-life/sisyphus/).)
 
 ### Reflection
 *What song, story or ritual do you love returning to again and again? What do you get from it that something new can't give?*

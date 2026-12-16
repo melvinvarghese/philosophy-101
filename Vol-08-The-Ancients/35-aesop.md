@@ -17,7 +17,7 @@ But the stories have lasted far longer than most philosophy books.
 Each fable is a tiny thought experiment, with a lesson anyone can grasp:
 * **The Fox and the Grapes:** A fox can't reach some grapes and decides they must be sour anyway. (A perfect picture of rationalizing; see *Self-Deception*.)
 * **The Tortoise and the Hare:** Slow and steady can beat fast and careless. (See *Habits*.)
-* **The Boy Who Cried Wolf:** Lie often enough, and no one believes you when you tell the truth. (See [*Is Lying Ever Okay?*](/reading/ethics/is-lying-ever-okay/))
+* **The Boy Who Cried Wolf:** Lie often enough, and no one believes you when you tell the truth. (See [[*Is Lying Ever Okay?*](/reading/ethics/is-lying-ever-okay/)](/reading/ethics/is-lying-ever-okay/))
 * **The Ant and the Grasshopper:** Prepare for hard times. (Though some readers sympathize with the grasshopper. See *Play*.)
 * **The Lion and the Mouse:** Even the small can help the mighty. Kindness returns.
 

@@ -9,13 +9,13 @@ permalink: "/reading/the-ancients/william-of-ockham/"
 
 # William of Ockham: The Man Behind the Razor
 
-William of Ockham (around 1287–1347) was an English Franciscan friar, named after the village of Ockham in Surrey. Today he's best known for "Ockham's razor." (See [*Mental Razors: Occam and Hanlon*](/reading/the-toolbox/razors-occam-hanlon/).)
+William of Ockham (around 1287–1347) was an English Franciscan friar, named after the village of Ockham in Surrey. Today he's best known for "Ockham's razor." (See [[*Mental Razors: Occam and Hanlon*](/reading/the-toolbox/razors-occam-hanlon/)](/reading/the-toolbox/razors-occam-hanlon/).)
 
 **The razor:**
 The principle usually stated as "entities should not be multiplied beyond necessity" doesn't appear in those exact words in his writings, but he repeatedly used the idea: don't assume more things than you need to explain something. Prefer the simpler explanation.
 
 **Against universals:**
-Many medieval thinkers believed in real universals: "redness" or "humanity" existing as something shared by many things. Ockham was a **nominalist**: only individual things exist. "Humanity" is just a name or concept we use for many individual humans. (See [*Universals: What Do All Red Things Share?*](/reading/metaphysics/universals/))
+Many medieval thinkers believed in real universals: "redness" or "humanity" existing as something shared by many things. Ockham was a **nominalist**: only individual things exist. "Humanity" is just a name or concept we use for many individual humans. (See [[*Universals: What Do All Red Things Share?*](/reading/metaphysics/universals/)](/reading/metaphysics/universals/))
 
 **Faith and reason:**
 Ockham thought many religious truths couldn't be proven by reason and must be accepted by faith, a sharper separation than Aquinas allowed. (See *Thomas Aquinas*.)

@@ -13,7 +13,7 @@ Abu Nasr al-Farabi (around 870–950) was a philosopher in Baghdad and Damascus.
 
 **The Virtuous City:**
 In *The Opinions of the People of the Virtuous City*, al-Farabi described an ideal political community, inspired by Plato's *Republic*. (See *Utopia*.)
-* The purpose of a city is to help its citizens reach **true happiness**: the perfection of their minds and characters. (See [*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/))
+* The purpose of a city is to help its citizens reach **true happiness**: the perfection of their minds and characters. (See [[*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/)](/reading/meaning-of-life/what-is-happiness/))
 * Like a healthy body, each part of the city has its role, working together for the good of the whole.
 * The ideal ruler combines philosophy, wisdom and the ability to lead and persuade, much like Plato's philosopher-king.
 

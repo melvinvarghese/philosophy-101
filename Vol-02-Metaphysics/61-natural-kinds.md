@@ -26,14 +26,14 @@ Other categories seem to depend on us:
 * **Furniture, vegetables, sports.**
 
 **Kripke and Putnam:**
-Saul Kripke and Hilary Putnam argued that natural kind words like "water" refer to whatever has the same deep nature as the stuff we originally named, even if we didn't know that nature. Water was H₂O before anyone knew chemistry. (See [*How Do Names Work?*](/reading/philosophy-of-language/how-names-work/))
+Saul Kripke and Hilary Putnam argued that natural kind words like "water" refer to whatever has the same deep nature as the stuff we originally named, even if we didn't know that nature. Water was H₂O before anyone knew chemistry. (See [[*How Do Names Work?*](/reading/philosophy-of-language/how-names-work/)](/reading/philosophy-of-language/how-names-work/))
 
 **Complications:**
-* **Species are fuzzy:** Organisms change gradually over evolution, and biologists use several definitions of "species." (See [*What Evolution Doesn't Say*](/reading/philosophy-of-science/evolution-misunderstood/).)
-* **Human kinds:** Are categories like mental illnesses, races or personality types natural kinds? Often they're partly natural, partly social. (See [*Is Money Real?*](/reading/metaphysics/social-construction/) and [*What Is Mental Illness?*](/reading/the-mind/mental-illness/))
+* **Species are fuzzy:** Organisms change gradually over evolution, and biologists use several definitions of "species." (See [[*What Evolution Doesn't Say*](/reading/philosophy-of-science/evolution-misunderstood/)](/reading/philosophy-of-science/evolution-misunderstood/).)
+* **Human kinds:** Are categories like mental illnesses, races or personality types natural kinds? Often they're partly natural, partly social. (See [[*Is Money Real?*](/reading/metaphysics/social-construction/)](/reading/metaphysics/social-construction/) and [*What Is Mental Illness?*](/reading/the-mind/mental-illness/))
 
 **Why it matters:**
-* **Science:** Good predictions depend on choosing categories that reflect real similarities. (See [*Grue: The New Riddle of Induction*](/reading/epistemology/grue/).)
+* **Science:** Good predictions depend on choosing categories that reflect real similarities. (See [[*Grue: The New Riddle of Induction*](/reading/epistemology/grue/)](/reading/epistemology/grue/).)
 * **Society:** Treating social categories as natural can make injustice seem inevitable.
 
 ### Reflection

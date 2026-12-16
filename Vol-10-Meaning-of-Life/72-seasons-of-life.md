@@ -19,21 +19,21 @@ Classical Hindu thought described four stages (**ashramas**):
 * **Grihastha:** householder life, work, family and duties to society.
 * **Vanaprastha:** gradual withdrawal, passing on responsibilities.
 * **Sannyasa:** renunciation, seeking liberation.
-(See [*The Upanishads: You Are That*](/reading/the-ancients/the-upanishads/).)
+(See [[*The Upanishads: You Are That*](/reading/the-ancients/the-upanishads/)](/reading/the-ancients/the-upanishads/).)
 
 **Confucius's stages:**
-Confucius described his life: at fifteen he set his heart on learning, at thirty he took his stand, at forty he had no doubts, at fifty he knew heaven's mandate, at sixty his ear was attuned, and at seventy he could follow his heart's desire without overstepping. (See [*Confucius: Becoming a Good Person Among Others*](/reading/the-ancients/confucius/).)
+Confucius described his life: at fifteen he set his heart on learning, at thirty he took his stand, at forty he had no doubts, at fifty he knew heaven's mandate, at sixty his ear was attuned, and at seventy he could follow his heart's desire without overstepping. (See [[*Confucius: Becoming a Good Person Among Others*](/reading/the-ancients/confucius/)](/reading/the-ancients/confucius/).)
 
 **Modern psychology:**
 The psychologist Erik Erikson described eight stages of life, each with a central challenge, from trust in infancy to integrity in old age.
 
 **Why stages help:**
-* **Permission:** Each season has its own goods; you don't have to do everything at once. (See [*Is Life a Journey or a Destination?*](/reading/meaning-of-life/journey-or-destination/))
-* **Letting go:** What fits one season may not fit the next. (See [*Endings: Why Things Have to End*](/reading/meaning-of-life/endings/).)
-* **Aging well:** Later stages aren't just decline; they have their own wisdom. (See [*Growing Older: Loss or Gain?*](/reading/meaning-of-life/wisdom-of-age/))
+* **Permission:** Each season has its own goods; you don't have to do everything at once. (See [[*Is Life a Journey or a Destination?*](/reading/meaning-of-life/journey-or-destination/)](/reading/meaning-of-life/journey-or-destination/))
+* **Letting go:** What fits one season may not fit the next. (See [[*Endings: Why Things Have to End*](/reading/meaning-of-life/endings/)](/reading/meaning-of-life/endings/).)
+* **Aging well:** Later stages aren't just decline; they have their own wisdom. (See [[*Growing Older: Loss or Gain?*](/reading/meaning-of-life/wisdom-of-age/)](/reading/meaning-of-life/wisdom-of-age/))
 
 **Modern lives:**
-Today, life stages are less fixed: people study late, change careers, start families at different ages. (See [*Starting Over: Is It Ever Too Late?*](/reading/meaning-of-life/starting-over/))
+Today, life stages are less fixed: people study late, change careers, start families at different ages. (See [[*Starting Over: Is It Ever Too Late?*](/reading/meaning-of-life/starting-over/)](/reading/meaning-of-life/starting-over/))
 
 ### Reflection
 *What season of life are you in now? What is it asking of you, and what is it offering?*

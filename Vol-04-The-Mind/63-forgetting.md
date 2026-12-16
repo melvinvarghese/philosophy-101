@@ -20,21 +20,21 @@ In a short story by Jorge Luis Borges, a young man named Funes, after an acciden
 A few people have been documented with extraordinarily detailed autobiographical memory. Some describe it as a burden, unable to let go of painful moments.
 
 **Why forgetting helps:**
-* **Generalizing:** Forgetting details helps us form general concepts and patterns. (See [*Universals: What Do All Red Things Share?*](/reading/metaphysics/universals/))
-* **Focus:** Clearing out the irrelevant lets us attend to what matters. (See [*Attention: Your Most Precious Resource*](/reading/the-mind/attention/).)
-* **Healing:** Fading painful memories can help us move on. (See [*Forgiving Yourself*](/reading/meaning-of-life/forgiving-yourself/).)
+* **Generalizing:** Forgetting details helps us form general concepts and patterns. (See [[*Universals: What Do All Red Things Share?*](/reading/metaphysics/universals/)](/reading/metaphysics/universals/))
+* **Focus:** Clearing out the irrelevant lets us attend to what matters. (See [[*Attention: Your Most Precious Resource*](/reading/the-mind/attention/)](/reading/the-mind/attention/).)
+* **Healing:** Fading painful memories can help us move on. (See [[*Forgiving Yourself*](/reading/meaning-of-life/forgiving-yourself/)](/reading/meaning-of-life/forgiving-yourself/).)
 * **Updating:** Old information may be wrong now; forgetting makes room for new.
 
 **Nietzsche's praise of forgetting:**
-Nietzsche argued that a certain forgetfulness is necessary for happiness and action: without it, we'd be crushed by the past. (See [*Friedrich Nietzsche: Dynamite*](/reading/the-moderns/nietzsche/).)
+Nietzsche argued that a certain forgetfulness is necessary for happiness and action: without it, we'd be crushed by the past. (See [[*Friedrich Nietzsche: Dynamite*](/reading/the-moderns/nietzsche/)](/reading/the-moderns/nietzsche/).)
 
 **But some things shouldn't be forgotten:**
 * Promises and debts.
-* Lessons from mistakes. (See [*Learning From Mistakes*](/reading/epistemology/learning-from-mistakes/).)
-* Historical injustices. (See [*Reparations: Repairing Historical Wrongs*](/reading/politics/reparations/).)
+* Lessons from mistakes. (See [[*Learning From Mistakes*](/reading/epistemology/learning-from-mistakes/)](/reading/epistemology/learning-from-mistakes/).)
+* Historical injustices. (See [[*Reparations: Repairing Historical Wrongs*](/reading/politics/reparations/)](/reading/politics/reparations/).)
 
 **Forgetting and forgiveness:**
-"Forgive and forget" may not go together. Many argue you can forgive without forgetting. (See [*Forgiveness: Should You Always Forgive?*](/reading/ethics/forgiveness/))
+"Forgive and forget" may not go together. Many argue you can forgive without forgetting. (See [[*Forgiveness: Should You Always Forgive?*](/reading/ethics/forgiveness/)](/reading/ethics/forgiveness/))
 
 ### Reflection
 *Is there a memory you wish you could forget? Is there one you're afraid of losing? What would each change?*

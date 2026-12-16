@@ -20,7 +20,7 @@ We focus on vivid details (shy, tidy) and ignore how common the categories are.
 
 **Where it matters:**
 * **Medical tests:** A positive result for a rare disease is often a false alarm, because the disease is so rare. (See *Thinking in Probabilities*.)
-* **Fears:** Plane crashes are vivid, but rare. Car accidents are dull, but far more common. (See [*Thinking Clearly About Risk*](/reading/the-toolbox/thinking-about-risk/).)
+* **Fears:** Plane crashes are vivid, but rare. Car accidents are dull, but far more common. (See [[*Thinking Clearly About Risk*](/reading/the-toolbox/thinking-about-risk/)](/reading/the-toolbox/thinking-about-risk/).)
 * **Stereotypes:** Judging individuals by vivid group images while ignoring actual numbers.
 * **Success stories:** "Startups like this one succeed!" What fraction of all startups succeed? (See *Survivorship Bias*.)
 

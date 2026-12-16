@@ -25,12 +25,12 @@ A trend that appears in separate groups can **disappear or reverse** when the gr
 In 1973, graduate admissions at the University of California, Berkeley appeared to favor men overall. But when researchers looked department by department, most departments admitted women at similar or higher rates. Women had applied more to departments with low acceptance rates for everyone.
 
 **The lesson:**
-* **Hidden variables matter:** Ask what else differs between the groups. (See [*Correlation Is Not Causation*](/reading/the-toolbox/correlation-and-causation/).)
-* **Aggregates can mislead:** Overall averages can tell a different story from the parts. (See [*Parts and Wholes: Two Sneaky Fallacies*](/reading/the-toolbox/parts-and-wholes/).)
+* **Hidden variables matter:** Ask what else differs between the groups. (See [[*Correlation Is Not Causation*](/reading/the-toolbox/correlation-and-causation/)](/reading/the-toolbox/correlation-and-causation/).)
+* **Aggregates can mislead:** Overall averages can tell a different story from the parts. (See [[*Parts and Wholes: Two Sneaky Fallacies*](/reading/the-toolbox/parts-and-wholes/)](/reading/the-toolbox/parts-and-wholes/).)
 * **Which level is right?** It depends on the question and on the causes involved. Statistics alone can't always say.
 
 **How to use it:**
-When you hear an overall statistic, ask: "How does it look when broken down?" And when you see broken-down numbers, ask: "What's the bigger picture?" (See [*How to Read a Graph Without Being Fooled*](/reading/the-toolbox/how-to-read-a-graph/).)
+When you hear an overall statistic, ask: "How does it look when broken down?" And when you see broken-down numbers, ask: "What's the bigger picture?" (See [[*How to Read a Graph Without Being Fooled*](/reading/the-toolbox/how-to-read-a-graph/)](/reading/the-toolbox/how-to-read-a-graph/).)
 
 ### Reflection
 *Can you think of a situation where an overall average might hide what's really happening in different groups, at school, work or in your community?*

@@ -24,7 +24,7 @@ We tend to search where it's easiest to look, not where the answer is likely to 
 
 **Where it shows up:**
 * **Research:** Scientists study what's easy to measure, not always what matters most. (See *Goodhart's Law*.)
-* **Data:** Decisions get made from available numbers, ignoring things that are hard to count, like trust, happiness or long-term harm. (See [*The Map Is Not the Territory*](/reading/the-toolbox/map-and-territory/).)
+* **Data:** Decisions get made from available numbers, ignoring things that are hard to count, like trust, happiness or long-term harm. (See [[*The Map Is Not the Territory*](/reading/the-toolbox/map-and-territory/)](/reading/the-toolbox/map-and-territory/).)
 * **Personal life:** Fixing easy, visible problems (a messy room) while avoiding hard, hidden ones (a difficult conversation).
 * **Searching online:** Accepting the first results instead of digging deeper. (See *Go to the Source*.)
 

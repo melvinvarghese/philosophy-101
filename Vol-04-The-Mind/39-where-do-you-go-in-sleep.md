@@ -26,7 +26,7 @@ Where were you?
 Some Indian philosophies (the Mandukya Upanishad) describe deep sleep as a state of blissful rest, where the self is present but without objects of awareness.
 
 **And death?**
-Epicurus and others compared death to dreamless sleep: nothing to experience, so nothing to fear. (See [*Death: Should We Fear It?*](/reading/meaning-of-life/death/))
+Epicurus and others compared death to dreamless sleep: nothing to experience, so nothing to fear. (See [[*Death: Should We Fear It?*](/reading/meaning-of-life/death/)](/reading/meaning-of-life/death/))
 
 ### Reflection
 *When you wake up, how do you know you're the same person who fell asleep? Does the question worry you, or not at all?*

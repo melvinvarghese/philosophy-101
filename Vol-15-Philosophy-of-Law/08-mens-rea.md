@@ -30,13 +30,13 @@ Many legal systems distinguish:
 Punishment usually increases with each level of mental involvement.
 
 **Why intentions matter:**
-* **Responsibility:** We blame people for what they choose, not for bad luck. (See [*Moral Luck: Blame for Things You Can't Control*](/reading/ethics/moral-luck/).)
+* **Responsibility:** We blame people for what they choose, not for bad luck. (See [[*Moral Luck: Blame for Things You Can't Control*](/reading/ethics/moral-luck/)](/reading/ethics/moral-luck/).)
 * **Character:** Deliberate harm shows something about a person that an accident doesn't.
-* **Deterrence:** Punishment can influence intentional choices, but not accidents. (See [*Why Do We Punish People?*](/reading/politics/why-punish/))
+* **Deterrence:** Punishment can influence intentional choices, but not accidents. (See [[*Why Do We Punish People?*](/reading/politics/why-punish/)](/reading/politics/why-punish/))
 
 **Hard questions:**
 * **How can a court know what someone was thinking?** Juries infer intentions from actions and circumstances.
-* **Should outcomes matter?** A failed murder attempt is usually punished less than a successful one, even if the intention is identical. Is that fair? (See [*Blame: When Is Someone Really Responsible?*](/reading/ethics/blame/))
+* **Should outcomes matter?** A failed murder attempt is usually punished less than a successful one, even if the intention is identical. Is that fair? (See [[*Blame: When Is Someone Really Responsible?*](/reading/ethics/blame/)](/reading/ethics/blame/))
 
 ### Reflection
 *Have you ever been judged for the outcome of something when you had good intentions, or excused for bad intentions because nothing went wrong? Was it fair?*

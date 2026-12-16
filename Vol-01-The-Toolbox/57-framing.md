@@ -24,12 +24,12 @@ The outcomes were mathematically the same. People tend to avoid risk when thinki
 **Everyday frames:**
 * "75% lean" vs. "25% fat."
 * "A 5% discount for paying cash" vs. "a 5% surcharge for paying by card."
-* "Tax relief" vs. "tax cuts for the rich." (See [*Loaded Language: Words That Decide for You*](/reading/the-toolbox/loaded-language/).)
+* "Tax relief" vs. "tax cuts for the rich." (See [[*Loaded Language: Words That Decide for You*](/reading/the-toolbox/loaded-language/)](/reading/the-toolbox/loaded-language/).)
 
 **Why it matters:**
-* **Persuasion:** Advertisers, politicians and activists choose frames carefully. (See [*Persuasion or Manipulation?*](/reading/philosophy-of-language/persuasion-or-manipulation/))
+* **Persuasion:** Advertisers, politicians and activists choose frames carefully. (See [[*Persuasion or Manipulation?*](/reading/philosophy-of-language/persuasion-or-manipulation/)](/reading/philosophy-of-language/persuasion-or-manipulation/))
 * **Fairness:** If choices shift with wording, which choice reflects what we really want?
-* **No neutral frame:** Every description emphasizes something. (See [*How Small Nudges Shape Choices*](/reading/politics/nudges/).)
+* **No neutral frame:** Every description emphasizes something. (See [[*How Small Nudges Shape Choices*](/reading/politics/nudges/)](/reading/politics/nudges/).)
 
 **How to see through frames:**
 1. **Flip it:** Restate the information the other way. How does it feel now?

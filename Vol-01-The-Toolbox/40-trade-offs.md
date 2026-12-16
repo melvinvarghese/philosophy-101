@@ -15,7 +15,7 @@ permalink: "/reading/the-toolbox/trade-offs/"
 * A safer car is often heavier and uses more fuel.
 * More freedom can mean less security, and vice versa. (See *Privacy*.)
 * A more detailed answer takes longer to read.
-* A cheaper product may cost workers or the environment. (See [*Does What You Buy Matter Morally?*](/reading/ethics/ethics-of-shopping/))
+* A cheaper product may cost workers or the environment. (See [[*Does What You Buy Matter Morally?*](/reading/ethics/ethics-of-shopping/)](/reading/ethics/ethics-of-shopping/))
 
 **Why we miss them:**
 * Advocates for an idea talk about its benefits, opponents about its costs. (See *Confirmation Bias*.)
@@ -29,7 +29,7 @@ permalink: "/reading/the-toolbox/trade-offs/"
 4. **Look for ways to soften the cost**, rather than pretending there isn't one.
 
 **Philosophy is full of trade-offs:**
-Many debates in ethics and politics are clashes between real goods: liberty and equality, loyalty and fairness, honesty and kindness. (See [*Brutal Honesty or Kind Tact?*](/reading/ethics/honesty-and-tact/) and *Compromise*.) Seeing both sides isn't weakness; it's clarity.
+Many debates in ethics and politics are clashes between real goods: liberty and equality, loyalty and fairness, honesty and kindness. (See [[*Brutal Honesty or Kind Tact?*](/reading/ethics/honesty-and-tact/)](/reading/ethics/honesty-and-tact/) and *Compromise*.) Seeing both sides isn't weakness; it's clarity.
 
 ### Reflection
 *What's a choice you're facing where you've only been looking at the benefits? What's the hidden cost?*

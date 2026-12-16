@@ -17,7 +17,7 @@ If voting takes time and effort, and your vote almost certainly won't change the
 **Reasons to vote anyway:**
 * **Fairness:** If everyone reasoned "my vote doesn't matter," democracy would collapse. Voting is doing your share. (See *Kant's Ethics*.)
 * **Expression:** Voting expresses your values and identity as a citizen, whether or not it decides the result.
-* **Collective impact:** Your vote is part of a pattern that, together with others, really does determine outcomes. (See [*Can a Group Have a Mind?*](/reading/metaphysics/group-minds/))
+* **Collective impact:** Your vote is part of a pattern that, together with others, really does determine outcomes. (See [[*Can a Group Have a Mind?*](/reading/metaphysics/group-minds/)](/reading/metaphysics/group-minds/))
 * **Close elections:** Some elections are decided by tiny margins.
 
 **But should you vote badly?**

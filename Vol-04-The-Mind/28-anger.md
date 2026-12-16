@@ -20,10 +20,10 @@ The Stoic Seneca wrote a whole book, *On Anger*, arguing it's "a brief insanity.
 Aristotle disagreed. Feeling no anger when you or others are wronged is a flaw too: it shows you don't care. The virtuous person is angry "at the right things, with the right people, in the right way, at the right time, for the right length of time." (See *Virtue Ethics*.)
 
 **Anger as information:**
-Modern philosophers point out that anger often contains a judgment: *I've been wronged.* (See [*Are Emotions Smart or Stupid?*](/reading/the-mind/are-emotions-rational/)) It can alert us to injustice, and fuel movements that changed history.
+Modern philosophers point out that anger often contains a judgment: *I've been wronged.* (See [[*Are Emotions Smart or Stupid?*](/reading/the-mind/are-emotions-rational/)](/reading/the-mind/are-emotions-rational/)) It can alert us to injustice, and fuel movements that changed history.
 
 **Martha Nussbaum's warning:**
-Nussbaum argues anger often contains a wish for payback, which rarely helps. She recommends "transition anger": letting anger say *this is wrong*, then moving quickly to *what can make it better?* (See [*Is Revenge Ever Justified?*](/reading/ethics/revenge/))
+Nussbaum argues anger often contains a wish for payback, which rarely helps. She recommends "transition anger": letting anger say *this is wrong*, then moving quickly to *what can make it better?* (See [[*Is Revenge Ever Justified?*](/reading/ethics/revenge/)](/reading/ethics/revenge/))
 
 **Practical wisdom:**
 * Pause before acting.

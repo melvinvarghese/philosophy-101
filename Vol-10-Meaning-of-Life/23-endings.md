@@ -15,7 +15,7 @@ Endings hurt. But would we really want things to go on forever?
 
 **The case that endings give meaning:**
 * **Bernard Williams** argued that immortality would eventually become unbearably boring. With infinite time, you'd do everything, then everything again. Our desires and projects need a horizon.
-* **A story needs an end** to be a story. A song that never stopped wouldn't be a better song. (See [*What Makes a Good Story?*](/reading/aesthetics/what-makes-a-good-story/))
+* **A story needs an end** to be a story. A song that never stopped wouldn't be a better song. (See [[*What Makes a Good Story?*](/reading/aesthetics/what-makes-a-good-story/)](/reading/aesthetics/what-makes-a-good-story/))
 * **Scarcity makes things precious.** A sunset matters partly because it won't last.
 
 **Impermanence:**

@@ -19,15 +19,15 @@ Your partner laughs a little too long at someone else's joke. Your best friend s
 Evolutionary psychologists suggest jealousy helped protect important bonds and relationships in our ancestors' lives. It's a signal that something valuable may be threatened.
 
 **Is it ever reasonable?**
-* **Sometimes:** If there's real evidence of betrayal, jealousy may be a fitting response to a real threat. (See [*Are Emotions Smart or Stupid?*](/reading/the-mind/are-emotions-rational/))
-* **Often not:** Jealousy can be triggered by imagination, insecurity or past wounds, rather than present facts. (See [*Seeing Patterns That Aren't There*](/reading/epistemology/false-patterns/).)
+* **Sometimes:** If there's real evidence of betrayal, jealousy may be a fitting response to a real threat. (See [[*Are Emotions Smart or Stupid?*](/reading/the-mind/are-emotions-rational/)](/reading/the-mind/are-emotions-rational/))
+* **Often not:** Jealousy can be triggered by imagination, insecurity or past wounds, rather than present facts. (See [[*Seeing Patterns That Aren't There*](/reading/epistemology/false-patterns/)](/reading/epistemology/false-patterns/).)
 
 **The danger:**
-* **Possessiveness:** Treating a person as property to guard. (See [*Freedom as Not Having a Master*](/reading/politics/freedom-as-non-domination/).)
+* **Possessiveness:** Treating a person as property to guard. (See [[*Freedom as Not Having a Master*](/reading/politics/freedom-as-non-domination/)](/reading/politics/freedom-as-non-domination/).)
 * **Control:** Checking phones, restricting friendships. These can damage or destroy relationships and can become abusive.
 
 **Philosophical angle:**
-Is jealousy a sign of love, or of lack of trust? Some argue that loving someone means wanting their good, including their freedom, which doesn't fit well with jealousy. (See [*What Is Love?*](/reading/meaning-of-life/what-is-love/))
+Is jealousy a sign of love, or of lack of trust? Some argue that loving someone means wanting their good, including their freedom, which doesn't fit well with jealousy. (See [[*What Is Love?*](/reading/meaning-of-life/what-is-love/)](/reading/meaning-of-life/what-is-love/))
 
 **Handling it:**
 Name the feeling. Ask what evidence you have. Talk honestly rather than accusing. Work on the insecurity behind it.

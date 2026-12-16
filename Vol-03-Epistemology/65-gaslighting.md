@@ -17,19 +17,19 @@ Manipulating someone into doubting their own perceptions, memory or judgment, of
 * "You're too sensitive."
 * "You're remembering it wrong."
 
-Of course, sometimes people **do** remember wrongly or overreact. (See [*Memory: Can You Trust Your Own Past?*](/reading/epistemology/can-you-trust-memory/)) Gaslighting is the deliberate or systematic undermining of someone's trust in their own mind.
+Of course, sometimes people **do** remember wrongly or overreact. (See [[*Memory: Can You Trust Your Own Past?*](/reading/epistemology/can-you-trust-memory/)](/reading/epistemology/can-you-trust-memory/)) Gaslighting is the deliberate or systematic undermining of someone's trust in their own mind.
 
 **Why it's a special kind of wrong:**
 The philosopher Kate Abramson argues gaslighting aims to destroy a person's standing as an independent thinker: to make them unable to trust their own judgment at all. It attacks not just a belief, but a person's ability to know.
 
 **Connection to epistemic injustice:**
-Gaslighting is often linked to power: within families, workplaces and society. It can rely on stereotypes, like women being "hysterical." (See [*Who Gets Believed? Epistemic Injustice*](/reading/epistemology/who-gets-believed/).)
+Gaslighting is often linked to power: within families, workplaces and society. It can rely on stereotypes, like women being "hysterical." (See [[*Who Gets Believed? Epistemic Injustice*](/reading/epistemology/who-gets-believed/)](/reading/epistemology/who-gets-believed/).)
 
 **Self-trust:**
-Philosophers discuss **self-trust**: a reasonable confidence in your own faculties. We need it to function, but it must also be open to correction. (See [*Trust: Why Do We Rely on Others?*](/reading/the-mind/trust/))
+Philosophers discuss **self-trust**: a reasonable confidence in your own faculties. We need it to function, but it must also be open to correction. (See [[*Trust: Why Do We Rely on Others?*](/reading/the-mind/trust/)](/reading/the-mind/trust/))
 
 **Protecting yourself:**
-* Write things down when they happen. (See [*Writing to Yourself: The Philosophy of a Journal*](/reading/meaning-of-life/journaling/).)
+* Write things down when they happen. (See [[*Writing to Yourself: The Philosophy of a Journal*](/reading/meaning-of-life/journaling/)](/reading/meaning-of-life/journaling/).)
 * Check with trusted others.
 * Notice patterns of repeated denial.
 

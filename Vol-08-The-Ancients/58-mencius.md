@@ -24,13 +24,13 @@ From such examples, Mencius argued that all people have **four sprouts** of good
 Like seedlings, these must be **cultivated**. Neglected or damaged, they wither.
 
 **The farmer of Song:**
-Mencius told of a foolish farmer who, worried his crops were growing too slowly, went out and pulled on each plant to help it grow. Next day, they had all withered. Moral growth can't be forced; it needs patient care. (See [*Patience: The Lost Art of Waiting*](/reading/meaning-of-life/patience/).)
+Mencius told of a foolish farmer who, worried his crops were growing too slowly, went out and pulled on each plant to help it grow. Next day, they had all withered. Moral growth can't be forced; it needs patient care. (See [[*Patience: The Lost Art of Waiting*](/reading/meaning-of-life/patience/)](/reading/meaning-of-life/patience/).)
 
 **Debate with Xunzi:**
-Later, Xunzi argued the opposite: human nature is selfish, and goodness must be built through effort and ritual. (See [*Xunzi: Goodness Takes Practice*](/reading/the-ancients/xunzi/).)
+Later, Xunzi argued the opposite: human nature is selfish, and goodness must be built through effort and ritual. (See [[*Xunzi: Goodness Takes Practice*](/reading/the-ancients/xunzi/)](/reading/the-ancients/xunzi/).)
 
 **Politics:**
-Mencius taught that rulers must care for the people. A ruler who oppresses them loses the "mandate of heaven," and the people may rightly overthrow him. (See [*Revolution: When Is It Right to Overthrow a Government?*](/reading/politics/revolution/))
+Mencius taught that rulers must care for the people. A ruler who oppresses them loses the "mandate of heaven," and the people may rightly overthrow him. (See [[*Revolution: When Is It Right to Overthrow a Government?*](/reading/politics/revolution/)](/reading/politics/revolution/))
 
 ### Reflection
 *Think of a moment you felt sudden compassion for a stranger. What do you think it shows about human nature?*

@@ -24,17 +24,17 @@ The modern movement grew in the 1970s and 1980s, with criminologists like Howard
 
 **Why supporters favor it:**
 * **Victims get a voice:** Many victims want answers and acknowledgment more than punishment.
-* **Responsibility:** Facing those you've harmed can be harder, and more transformative, than a sentence. (See [*What Makes a Real Apology?*](/reading/ethics/apologies/))
-* **Reintegration:** Braithwaite distinguished **stigmatizing** shame, which pushes people out, from **reintegrative** shame, which condemns the act but welcomes the person back. (See [*Shame and Guilt: What's the Difference?*](/reading/the-mind/shame-and-guilt/))
+* **Responsibility:** Facing those you've harmed can be harder, and more transformative, than a sentence. (See [[*What Makes a Real Apology?*](/reading/ethics/apologies/)](/reading/ethics/apologies/))
+* **Reintegration:** Braithwaite distinguished **stigmatizing** shame, which pushes people out, from **reintegrative** shame, which condemns the act but welcomes the person back. (See [[*Shame and Guilt: What's the Difference?*](/reading/the-mind/shame-and-guilt/)](/reading/the-mind/shame-and-guilt/))
 * Some studies suggest it can improve victim satisfaction and may reduce reoffending in some cases.
 
 **Concerns:**
 * **Not for every crime:** In cases of serious violence or abuse, meeting the offender may retraumatize victims.
-* **Pressure:** Victims shouldn't feel forced to forgive. (See [*Forgiveness: Should You Always Forgive?*](/reading/ethics/forgiveness/))
+* **Pressure:** Victims shouldn't feel forced to forgive. (See [[*Forgiveness: Should You Always Forgive?*](/reading/ethics/forgiveness/)](/reading/ethics/forgiveness/))
 * **Fairness:** Outcomes may vary more than in formal courts.
 
 **The deeper question:**
-Is justice mainly about giving people what they deserve, or about repairing relationships? (See [*Why Do We Punish People?*](/reading/politics/why-punish/))
+Is justice mainly about giving people what they deserve, or about repairing relationships? (See [[*Why Do We Punish People?*](/reading/politics/why-punish/)](/reading/politics/why-punish/))
 
 ### Reflection
 *Think of a time someone wronged you. What would have made it right: punishment, an apology, or something else?*

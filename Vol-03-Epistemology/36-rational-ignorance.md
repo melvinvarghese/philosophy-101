@@ -15,12 +15,12 @@ That's not laziness. It's **rational ignorance**: learning costs time and effort
 
 **When ignorance is sensible:**
 * The information wouldn't change any decision you make.
-* You can rely on trusted others who know. (See [*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/))
+* You can rely on trusted others who know. (See [[*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/)](/reading/epistemology/trusting-experts/))
 * The cost of learning outweighs the benefit.
 
 **When it becomes a problem:**
 * **Democracy:** Economist Anthony Downs pointed out that a single vote rarely decides an election, so voters have little personal incentive to study every issue. If everyone reasons that way, democracy suffers. (See *Democracy*.)
-* **Willful ignorance:** Choosing not to know something because the truth would be uncomfortable or require action. (See *Self-Deception*.) Not knowing where your clothes come from, for instance. (See [*Does What You Buy Matter Morally?*](/reading/ethics/ethics-of-shopping/))
+* **Willful ignorance:** Choosing not to know something because the truth would be uncomfortable or require action. (See *Self-Deception*.) Not knowing where your clothes come from, for instance. (See [[*Does What You Buy Matter Morally?*](/reading/ethics/ethics-of-shopping/)](/reading/ethics/ethics-of-shopping/))
 * **Moral responsibility:** Sometimes you're blameworthy for not knowing what you should have. (See *Blame*.)
 
 **Choosing what to know:**

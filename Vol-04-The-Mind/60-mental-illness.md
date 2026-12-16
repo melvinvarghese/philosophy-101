@@ -22,14 +22,14 @@ This is a practical question for doctors and a philosophical one about what "dis
 **Why definitions matter:**
 * **Help:** A diagnosis can open access to treatment and understanding, and relieve self-blame.
 * **Stigma:** Labels can also bring shame or define a person by their condition.
-* **Overdiagnosis:** Some worry ordinary grief or shyness gets turned into a disorder. (See [*Grief: The Price of Love*](/reading/meaning-of-life/grief/).)
+* **Overdiagnosis:** Some worry ordinary grief or shyness gets turned into a disorder. (See [[*Grief: The Price of Love*](/reading/meaning-of-life/grief/)](/reading/meaning-of-life/grief/).)
 
 **Responsibility and identity:**
-* If depression affects your choices, how responsible are you for them? (See [*Blame: When Is Someone Really Responsible?*](/reading/ethics/blame/))
+* If depression affects your choices, how responsible are you for them? (See [[*Blame: When Is Someone Really Responsible?*](/reading/ethics/blame/)](/reading/ethics/blame/))
 * Is a condition part of who you are, or something that happens to you? Some people, for example in neurodiversity movements, see conditions like autism as differences, not disorders.
 
 **Important:**
-If you're struggling, talking with someone you trust, or a doctor or counselor, is a sign of strength, not weakness. (See [*Philosophy as Therapy for the Mind*](/reading/the-mind/philosophy-as-therapy/).)
+If you're struggling, talking with someone you trust, or a doctor or counselor, is a sign of strength, not weakness. (See [[*Philosophy as Therapy for the Mind*](/reading/the-mind/philosophy-as-therapy/)](/reading/the-mind/philosophy-as-therapy/).)
 
 ### Reflection
 *How do you tell the difference between a hard time and something that needs help? Who would you talk to?*

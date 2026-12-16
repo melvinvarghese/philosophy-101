@@ -25,11 +25,11 @@ Psychologist Kristin Neff describes three parts:
 Self-compassion doesn't mean pretending you did nothing wrong. It means facing mistakes honestly while still treating yourself as worth caring for. (See *Shame and Guilt*.)
 
 **Does it make us lazy?**
-Many people fear that being kind to themselves will remove motivation. Research suggests the opposite can be true: people who are kind to themselves after failure are often more willing to try again. (See [*Learning From Mistakes*](/reading/epistemology/learning-from-mistakes/).)
+Many people fear that being kind to themselves will remove motivation. Research suggests the opposite can be true: people who are kind to themselves after failure are often more willing to try again. (See [[*Learning From Mistakes*](/reading/epistemology/learning-from-mistakes/)](/reading/epistemology/learning-from-mistakes/).)
 
 **Philosophical roots:**
 * **Buddhism:** compassion (karuna) extends to all beings, including yourself.
-* **Kant:** we have duties to respect the humanity in our own person. (See [*Do You Have Duties to Yourself?*](/reading/ethics/duties-to-yourself/))
+* **Kant:** we have duties to respect the humanity in our own person. (See [[*Do You Have Duties to Yourself?*](/reading/ethics/duties-to-yourself/)](/reading/ethics/duties-to-yourself/))
 * **Aristotle:** a good person can be a good friend to themselves.
 
 **A simple practice:**

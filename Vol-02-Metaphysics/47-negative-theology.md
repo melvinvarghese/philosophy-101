@@ -26,7 +26,7 @@ Several traditions held that we can't say what the ultimate reality (often God) 
 * Some Hindu and Buddhist texts use "neti, neti" ("not this, not this").
 
 **Beyond religion:**
-The question applies to other things too: Can you fully describe a color to someone who's never seen it, or love to someone who's never felt it? (See [*Consciousness and Qualia*](/reading/the-mind/consciousness-and-qualia/).)
+The question applies to other things too: Can you fully describe a color to someone who's never seen it, or love to someone who's never felt it? (See [[*Consciousness and Qualia*](/reading/the-mind/consciousness-and-qualia/)](/reading/the-mind/consciousness-and-qualia/).)
 
 **The value of silence:**
 Sometimes the most honest response to something vast is wonder, not words. (See *Wonder*.)

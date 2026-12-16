@@ -9,13 +9,13 @@ permalink: "/reading/the-moderns/isaiah-berlin/"
 
 # Isaiah Berlin: Many Goods, No Perfect Answer
 
-Isaiah Berlin (1909–1997) was born in Riga, witnessed the Russian Revolution as a child, and became one of Britain's best-known thinkers. He's famous for his essay on two kinds of liberty. (See [*Two Concepts of Liberty*](/reading/politics/liberty-positive-vs-negative/).)
+Isaiah Berlin (1909–1997) was born in Riga, witnessed the Russian Revolution as a child, and became one of Britain's best-known thinkers. He's famous for his essay on two kinds of liberty. (See [[*Two Concepts of Liberty*](/reading/politics/liberty-positive-vs-negative/)](/reading/politics/liberty-positive-vs-negative/).)
 
 **Value pluralism:**
 Berlin's central idea is that there are many genuine human values (freedom, equality, justice, mercy, loyalty, security), and they can **truly conflict**. Sometimes you can't have all of them fully at once. Gaining more of one may mean losing some of another.
 
 **No perfect answer:**
-This isn't because we're not clever enough. It's because the values themselves are different and sometimes incompatible. (See [*There Are No Solutions, Only Trade-offs*](/reading/the-toolbox/trade-offs/) and *Moral Dilemmas*.)
+This isn't because we're not clever enough. It's because the values themselves are different and sometimes incompatible. (See [[*There Are No Solutions, Only Trade-offs*](/reading/the-toolbox/trade-offs/)](/reading/the-toolbox/trade-offs/) and *Moral Dilemmas*.)
 
 **The danger of utopia:**
 Berlin warned that belief in a single final solution, where all good things fit together perfectly, has justified terrible cruelty. If you think you know the perfect society, any sacrifice might seem worth it. (See *Utopia* and *Karl Popper*.)

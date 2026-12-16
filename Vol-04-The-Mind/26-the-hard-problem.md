@@ -15,7 +15,7 @@ In 1994, a young philosopher with long hair, David Chalmers, stood up at a confe
 How does the brain recognize faces, focus attention, store memories, control behavior, report what it sees? These are hard in practice, but scientists know roughly how to attack them: find the mechanisms.
 
 **The hard problem:**
-Why are any of these processes **felt**? Why is there *something it is like* to see red, taste coffee or feel pain, rather than all the processing happening "in the dark," with no experience at all? (See [*Consciousness and Qualia*](/reading/the-mind/consciousness-and-qualia/) and [*What Is It Like to Be a Bat?*](/reading/the-mind/what-is-it-like-to-be-a-bat/))
+Why are any of these processes **felt**? Why is there *something it is like* to see red, taste coffee or feel pain, rather than all the processing happening "in the dark," with no experience at all? (See [[*Consciousness and Qualia*](/reading/the-mind/consciousness-and-qualia/)](/reading/the-mind/consciousness-and-qualia/) and [*What Is It Like to Be a Bat?*](/reading/the-mind/what-is-it-like-to-be-a-bat/))
 
 Explaining the mechanisms doesn't seem to explain the feeling.
 

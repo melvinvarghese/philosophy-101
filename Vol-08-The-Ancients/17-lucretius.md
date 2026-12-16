@@ -19,7 +19,7 @@ If atoms only fell in straight lines, everything would be fixed. Lucretius said 
 
 **No need to fear the gods or death:**
 * Storms and earthquakes have natural causes, not angry gods.
-* When you die, your atoms scatter. You won't be there to suffer. (See [*Death: Should We Fear It?*](/reading/meaning-of-life/death/))
+* When you die, your atoms scatter. You won't be there to suffer. (See [[*Death: Should We Fear It?*](/reading/meaning-of-life/death/)](/reading/meaning-of-life/death/))
 
 **A lost book that changed history:**
 The poem was nearly lost. In 1417, an Italian book hunter found a copy in a German monastery. It spread through Renaissance Europe and influenced thinkers and scientists who helped build the modern world.

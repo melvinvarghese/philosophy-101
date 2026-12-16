@@ -27,7 +27,7 @@ Kripke suggested names work through a **chain of communication**. Someone named 
 For Kripke, a name picks out the same person in every possible situation, even ones where they did different things. (See *Possible Worlds*.)
 
 **Why it matters:**
-It shows that meaning isn't only in our heads. It depends on history and on our connections to other people. (See [*What Does It Mean to Mean Something?*](/reading/philosophy-of-language/what-is-meaning/))
+It shows that meaning isn't only in our heads. It depends on history and on our connections to other people. (See [[*What Does It Mean to Mean Something?*](/reading/philosophy-of-language/what-is-meaning/)](/reading/philosophy-of-language/what-is-meaning/))
 
 ### Reflection
 *Think of a historical figure you know only a little about. How do you think your use of their name connects back to them?*

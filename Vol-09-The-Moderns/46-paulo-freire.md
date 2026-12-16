@@ -14,7 +14,7 @@ Paulo Freire (1921–1997) grew up in Brazil and experienced hunger as a child d
 His book *Pedagogy of the Oppressed* (1968) became one of the most influential works on education.
 
 **The "banking" model:**
-Freire criticized education where teachers "deposit" information into passive students, who memorize and repeat it. Students become containers, not thinkers. (See [*What Is School For?*](/reading/politics/what-is-school-for/))
+Freire criticized education where teachers "deposit" information into passive students, who memorize and repeat it. Students become containers, not thinkers. (See [[*What Is School For?*](/reading/politics/what-is-school-for/)](/reading/politics/what-is-school-for/))
 
 **Problem-posing education:**
 Instead, he proposed starting from learners' real lives and problems. Teacher and students explore questions together. Literacy lessons began with words that mattered to learners, like "land," "work" or "wages."

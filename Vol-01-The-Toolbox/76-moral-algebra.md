@@ -20,17 +20,17 @@ In 1772, the scientist Joseph Priestley asked Benjamin Franklin for advice on a 
 Franklin called this **moral or prudential algebra**.
 
 **Why it helps:**
-* **Time:** Our minds bring up different reasons at different moments. Spreading the process over days captures more. (See [*Sleep On It: Time as a Thinking Tool*](/reading/the-toolbox/sleep-on-it/).)
+* **Time:** Our minds bring up different reasons at different moments. Spreading the process over days captures more. (See [[*Sleep On It: Time as a Thinking Tool*](/reading/the-toolbox/sleep-on-it/)](/reading/the-toolbox/sleep-on-it/).)
 * **Seeing everything at once:** It's hard to hold many reasons in mind together.
-* **Weighing, not counting:** Reasons differ in importance. (See [*Expected Value: Weighing Chances and Payoffs*](/reading/the-toolbox/expected-value/).)
+* **Weighing, not counting:** Reasons differ in importance. (See [[*Expected Value: Weighing Chances and Payoffs*](/reading/the-toolbox/expected-value/)](/reading/the-toolbox/expected-value/).)
 
 **Limits:**
-* **False precision:** Some values can't be weighed on one scale. (See [*There Are No Solutions, Only Trade-offs*](/reading/the-toolbox/trade-offs/) and [*Isaiah Berlin: Many Goods, No Perfect Answer*](/reading/the-moderns/isaiah-berlin/).)
-* **Gut feelings matter too:** Sometimes the list "wins" but you feel uneasy. That feeling may reflect reasons you haven't named. (See [*Gut Feelings: Is Intuition a Kind of Knowledge?*](/reading/epistemology/intuition/))
+* **False precision:** Some values can't be weighed on one scale. (See [[*There Are No Solutions, Only Trade-offs*](/reading/the-toolbox/trade-offs/)](/reading/the-toolbox/trade-offs/) and [*Isaiah Berlin: Many Goods, No Perfect Answer*](/reading/the-moderns/isaiah-berlin/).)
+* **Gut feelings matter too:** Sometimes the list "wins" but you feel uneasy. That feeling may reflect reasons you haven't named. (See [[*Gut Feelings: Is Intuition a Kind of Knowledge?*](/reading/epistemology/intuition/)](/reading/epistemology/intuition/))
 * **Darwin's list:** Charles Darwin famously wrote a pros and cons list about whether to marry. He married.
 
 **Variations:**
-Consider adding a third column: "What would change my mind?" (See [*Moving the Goalposts*](/reading/the-toolbox/moving-the-goalposts/).)
+Consider adding a third column: "What would change my mind?" (See [[*Moving the Goalposts*](/reading/the-toolbox/moving-the-goalposts/)](/reading/the-toolbox/moving-the-goalposts/).)
 
 ### Reflection
 *Pick a decision you're facing. Write three pros and three cons. Which one, if you're honest, matters most?*

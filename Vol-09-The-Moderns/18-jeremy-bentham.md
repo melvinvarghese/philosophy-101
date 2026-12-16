@@ -12,7 +12,7 @@ permalink: "/reading/the-moderns/jeremy-bentham/"
 Jeremy Bentham (1748–1832) was an English reformer who wanted to make morality as precise as science.
 
 **The greatest happiness principle:**
-"It is the greatest happiness of the greatest number that is the measure of right and wrong." An action, law or policy is good if it produces more pleasure and less pain overall. This is **utilitarianism**. (See [*The Heavyweights: Outcome vs. Duty*](/reading/ethics/utilitarianism-vs-deontology/).)
+"It is the greatest happiness of the greatest number that is the measure of right and wrong." An action, law or policy is good if it produces more pleasure and less pain overall. This is **utilitarianism**. (See [[*The Heavyweights: Outcome vs. Duty*](/reading/ethics/utilitarianism-vs-deontology/)](/reading/ethics/utilitarianism-vs-deontology/).)
 
 **The felicific calculus:**
 Bentham proposed measuring pleasures and pains by their intensity, duration, certainty, nearness and how many people they affect. Add them up, and you'd know what to do.
@@ -23,7 +23,7 @@ Using his principle, Bentham argued, well ahead of his time, for:
 * ending cruel punishments and reforming prisons,
 * equal rights for women,
 * decriminalizing homosexuality,
-* protecting animals: "The question is not, *Can they reason?* nor, *Can they talk?* but, *Can they suffer?*" (See [*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/))
+* protecting animals: "The question is not, *Can they reason?* nor, *Can they talk?* but, *Can they suffer?*" (See [[*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/)](/reading/ethics/do-animals-matter/))
 
 **The panopticon:**
 He designed a prison where guards could watch every cell without being seen. He thought it humane and efficient; later thinkers saw it as a symbol of surveillance. (See *Power*.)

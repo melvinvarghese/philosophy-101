@@ -25,9 +25,9 @@ Then ask:
 * What early signs would tell me which future is arriving?
 
 **Why it helps:**
-* **Less surprise:** You've already thought through alternatives. (See [*What You Don't Know You Don't Know*](/reading/epistemology/unknown-unknowns/).)
+* **Less surprise:** You've already thought through alternatives. (See [[*What You Don't Know You Don't Know*](/reading/epistemology/unknown-unknowns/)](/reading/epistemology/unknown-unknowns/).)
 * **Less anxiety:** Worst cases often look more manageable once you've planned for them. (See *Fear*.)
-* **Better plans:** Choices that hold up across many futures are often wiser than bets on one. (See [*Good Decision, Bad Outcome*](/reading/the-toolbox/decisions-vs-outcomes/).)
+* **Better plans:** Choices that hold up across many futures are often wiser than bets on one. (See [[*Good Decision, Bad Outcome*](/reading/the-toolbox/decisions-vs-outcomes/)](/reading/the-toolbox/decisions-vs-outcomes/).)
 
 **A real-world example:**
 Some companies and governments use scenario planning to prepare for crises, from oil shocks to pandemics.

@@ -14,14 +14,14 @@ Online and off, most arguments go the same way: both sides get louder, nobody ch
 Disagreement doesn't have to be like that. Here's a toolkit drawn from this whole volume.
 
 **Before you argue:**
-* **Ask what you're actually disagreeing about:** facts, values, or the meaning of a word? (See [*Definitions: Are You Just Arguing About Words?*](/reading/the-toolbox/arguing-about-words/))
-* **Decide what would change your mind.** If nothing would, you're not arguing; you're performing. (See [*How to Change Your Mind Gracefully*](/reading/the-toolbox/changing-your-mind/).)
+* **Ask what you're actually disagreeing about:** facts, values, or the meaning of a word? (See [[*Definitions: Are You Just Arguing About Words?*](/reading/the-toolbox/arguing-about-words/)](/reading/the-toolbox/arguing-about-words/))
+* **Decide what would change your mind.** If nothing would, you're not arguing; you're performing. (See [[*How to Change Your Mind Gracefully*](/reading/the-toolbox/changing-your-mind/)](/reading/the-toolbox/changing-your-mind/).)
 
 **During the argument:**
 1. **Restate their view first,** so well that they say "Yes, exactly." (See *Steel-Manning*.)
 2. **Assume the best reading** of what they said. (See *The Principle of Charity*.)
 3. **Ask questions** instead of making speeches. (See *The Socratic Method*.)
-4. **Attack the argument, not the person.** Name-calling is a fallacy and a conversation-ender. (See [*Logical Fallacies*](/reading/the-toolbox/logical-fallacies/).)
+4. **Attack the argument, not the person.** Name-calling is a fallacy and a conversation-ender. (See [[*Logical Fallacies*](/reading/the-toolbox/logical-fallacies/)](/reading/the-toolbox/logical-fallacies/).)
 5. **Find common ground:** shared values or facts you both accept.
 6. **Admit good points** when they make them.
 

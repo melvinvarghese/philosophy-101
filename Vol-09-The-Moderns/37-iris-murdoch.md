@@ -25,7 +25,7 @@ Our biggest obstacle, she wrote, is the ego, which constantly distorts what we s
 Murdoch described looking out of a window, anxious and resentful, and suddenly noticing a hovering kestrel. Absorbed in the bird, her brooding self vanished for a moment. Beauty, nature, art and learning help us "unself" and see reality clearly. (See *Attention* and *Simone Weil*.)
 
 **Love as attention:**
-For Murdoch, love is "the extremely difficult realization that something other than oneself is real." (See [*What Is Love?*](/reading/meaning-of-life/what-is-love/))
+For Murdoch, love is "the extremely difficult realization that something other than oneself is real." (See [[*What Is Love?*](/reading/meaning-of-life/what-is-love/)](/reading/meaning-of-life/what-is-love/))
 
 ### Reflection
 *Is there someone you've "decided" what they're like? What might you see if you looked at them again, more justly and kindly?*

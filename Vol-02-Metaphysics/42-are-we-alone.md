@@ -24,8 +24,8 @@ Physicist Enrico Fermi reportedly asked this over lunch in 1950. If intelligent 
 
 **Why it's philosophical:**
 * **Our place:** Are we special, or ordinary? Copernicus showed Earth isn't the center; is life special or common? (See *Ptolemy*.)
-* **Moral status:** Would aliens have rights? What would make them persons? (See [*What Is a Person?*](/reading/metaphysics/what-is-a-person/))
-* **Responsibility:** If intelligent life is rare, perhaps we have a special duty to survive and protect it. (See [*What Do We Owe Future Generations?*](/reading/ethics/future-generations/))
+* **Moral status:** Would aliens have rights? What would make them persons? (See [[*What Is a Person?*](/reading/metaphysics/what-is-a-person/)](/reading/metaphysics/what-is-a-person/))
+* **Responsibility:** If intelligent life is rare, perhaps we have a special duty to survive and protect it. (See [[*What Do We Owe Future Generations?*](/reading/ethics/future-generations/)](/reading/ethics/future-generations/))
 
 ### Reflection
 *Which would you find more astonishing: that we're alone, or that we're not? How would either answer change how you see humanity?*

@@ -16,7 +16,7 @@ Technology is any **tool, technique or system** humans create to change the worl
 
 **Why philosophers care:**
 We usually think of tools as simple helpers: a hammer helps us build. But philosophers of technology notice that tools also **change us**:
-* **Writing** changed how we remember. (See [*Writing Versus Speaking*](/reading/philosophy-of-language/writing-versus-speaking/).)
+* **Writing** changed how we remember. (See [[*Writing Versus Speaking*](/reading/philosophy-of-language/writing-versus-speaking/)](/reading/philosophy-of-language/writing-versus-speaking/).)
 * **Clocks** changed how we experience time.
 * **Cars** changed how cities are built.
 * **Smartphones** change how we pay attention. (See *Attention*.)
@@ -31,7 +31,7 @@ We usually think of tools as simple helpers: a hammer helps us build. But philos
 **Optimists and pessimists:**
 * **Optimists** point to medicine, communication and the end of much backbreaking labor.
 * **Pessimists** point to weapons, pollution, surveillance and distraction.
-Most philosophers say the truth is complicated: the same tool can heal or harm. (See [*Should We Build It Just Because We Can?*](/reading/ethics/ethics-of-technology/))
+Most philosophers say the truth is complicated: the same tool can heal or harm. (See [[*Should We Build It Just Because We Can?*](/reading/ethics/ethics-of-technology/)](/reading/ethics/ethics-of-technology/))
 
 **Homo faber:**
 Some thinkers describe humans as **homo faber**, "the maker." Making tools may be as central to being human as language or reason.

@@ -14,7 +14,7 @@ Imagine a slave whose master is unusually kind and never interferes with what th
 Is that person free?
 
 **The puzzle:**
-On the "negative liberty" view, freedom means no one interfering with you. (See [*Two Concepts of Liberty*](/reading/politics/liberty-positive-vs-negative/).) By that measure, the slave with the kind master is free. But almost everyone feels that's wrong.
+On the "negative liberty" view, freedom means no one interfering with you. (See [[*Two Concepts of Liberty*](/reading/politics/liberty-positive-vs-negative/)](/reading/politics/liberty-positive-vs-negative/).) By that measure, the slave with the kind master is free. But almost everyone feels that's wrong.
 
 **Freedom as non-domination:**
 Philosopher Philip Pettit, drawing on the ancient Roman republic, argued that freedom means **not being subject to someone else's arbitrary power**. The slave isn't free because the master *could* interfere at any time, at will. The slave lives at the master's mercy.

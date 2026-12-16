@@ -25,7 +25,7 @@ Many later studies found similar patterns. Yet most people still prefer human ju
 **Real concerns about algorithms:**
 * **Biased data:** An algorithm trained on unfair past decisions can repeat that unfairness at scale. (See *Who Gets Believed?*)
 * **Hidden reasoning:** Some modern systems can't easily explain their answers.
-* **What's measured:** Algorithms optimize what they're told to. That may not be what matters. (See [*The Map Is Not the Territory*](/reading/the-toolbox/map-and-territory/).)
+* **What's measured:** Algorithms optimize what they're told to. That may not be what matters. (See [[*The Map Is Not the Territory*](/reading/the-toolbox/map-and-territory/)](/reading/the-toolbox/map-and-territory/).)
 
 **A sensible balance:**
 Use formulas where outcomes are measurable and patterns stable. Keep human judgment for values, exceptions and accountability, and let each check the other.

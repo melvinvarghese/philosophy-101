@@ -22,7 +22,7 @@ What mixes and separates the elements? Two cosmic forces:
 The universe cycles endlessly between a state of complete unity under Love and complete separation under Strife. Our world exists in between.
 
 **An early idea of selection:**
-Empedocles imagined that, long ago, random body parts came together in strange combinations, and only those that fit together well survived. It's a striking, if bizarre, glimpse of an idea later developed scientifically by Darwin. (See [*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/).)
+Empedocles imagined that, long ago, random body parts came together in strange combinations, and only those that fit together well survived. It's a striking, if bizarre, glimpse of an idea later developed scientifically by Darwin. (See [[*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/)](/reading/the-moderns/darwin-and-philosophy/).)
 
 **Why he matters:**
 He offered an answer to Parmenides' challenge: change happens through mixing of unchanging elements. (See *Parmenides*.)

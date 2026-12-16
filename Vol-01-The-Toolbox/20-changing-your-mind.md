@@ -20,7 +20,7 @@ But think about it: the only way to become less wrong is to change your mind whe
 
 **Habits that make it easier:**
 1. **Hold beliefs, don't become them.** Say "I currently think..." rather than "I am a person who believes..."
-2. **Decide in advance what would change your mind.** If you can't name anything, that's a warning sign. (See [*Science and Falsifiability*](/reading/epistemology/falsifiability/).)
+2. **Decide in advance what would change your mind.** If you can't name anything, that's a warning sign. (See [[*Science and Falsifiability*](/reading/epistemology/falsifiability/)](/reading/epistemology/falsifiability/).)
 3. **Update in steps.** You don't have to flip completely; you can become *less sure*. (See *Thinking in Probabilities*.)
 4. **Thank the person who corrected you.** It turns a defeat into a gift.
 
