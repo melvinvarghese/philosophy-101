@@ -27,11 +27,11 @@ Why do we trust "green" and not "grue"?
 "Grue mentions a date; green doesn't." Goodman replied: imagine someone whose basic words are "grue" and "bleen" (blue before 2050, green after). To them, **green** would be the weird word that mentions a date.
 
 **Goodman's answer: entrenchment**
-We prefer predicates that have been used successfully in past predictions. "Green" has a long track record; "grue" doesn't. But is that just habit? (See *The Problem of Induction: Will the Sun Rise Tomorrow?*)
+We prefer predicates that have been used successfully in past predictions. "Green" has a long track record; "grue" doesn't. But is that just habit? (See [*The Problem of Induction: Will the Sun Rise Tomorrow?*](/reading/epistemology/the-problem-of-induction/))
 
 **Why it matters:**
-* **Pattern-finding:** Any set of data fits infinitely many patterns. Choosing which pattern to project needs more than data. (See *Seeing Patterns That Aren't There*.)
-* **Science and AI:** Machine learning faces the same issue: which generalizations will hold for new cases? (See *When the Evidence Fits Two Theories*.)
+* **Pattern-finding:** Any set of data fits infinitely many patterns. Choosing which pattern to project needs more than data. (See [*Seeing Patterns That Aren't There*](/reading/epistemology/false-patterns/).)
+* **Science and AI:** Machine learning faces the same issue: which generalizations will hold for new cases? (See [*When the Evidence Fits Two Theories*](/reading/philosophy-of-science/underdetermination/).)
 * **Natural kinds:** Maybe some categories carve nature at its joints, and others don't.
 
 ### Reflection

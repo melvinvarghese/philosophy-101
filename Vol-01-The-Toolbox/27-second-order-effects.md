@@ -29,7 +29,7 @@ This kind of story, often called the "cobra effect" (its historical details are 
 4. **What happens over time?** Short-term wins can bring long-term costs, and vice versa.
 
 **Connection to philosophy:**
-Utilitarians judge actions by consequences, which only works if we think about *all* the consequences. (See *The Heavyweights*.) Hans Jonas urged the same care with technology. (See *Should We Build It Just Because We Can?*)
+Utilitarians judge actions by consequences, which only works if we think about *all* the consequences. (See *The Heavyweights*.) Hans Jonas urged the same care with technology. (See [*Should We Build It Just Because We Can?*](/reading/ethics/ethics-of-technology/))
 
 ### Reflection
 *Think of a decision you're about to make. Ask "and then what?" three times. Did anything surprising appear?*

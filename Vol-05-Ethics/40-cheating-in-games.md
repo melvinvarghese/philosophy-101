@@ -14,7 +14,7 @@ You're playing a board game with friends. When no one's looking, you sneak an ex
 It's only a game. No one's hurt. So what's the problem?
 
 **What a game is:**
-Philosopher Bernard Suits defined playing a game as "the voluntary attempt to overcome unnecessary obstacles." In golf, you could carry the ball to the hole, but the point is to use a club. The rules *are* the game. (See *Play* and *The Beauty of Sport*.)
+Philosopher Bernard Suits defined playing a game as "the voluntary attempt to overcome unnecessary obstacles." In golf, you could carry the ball to the hole, but the point is to use a club. The rules *are* the game. (See *Play* and [*The Beauty of Sport*](/reading/aesthetics/the-beauty-of-sport/).)
 
 **Why cheating defeats itself:**
 * **The cheater isn't really playing.** If you ignore the rules, you're not overcoming the obstacles; you've left the game. Your "win" isn't a win at the game at all.
@@ -23,7 +23,7 @@ Philosopher Bernard Suits defined playing a game as "the voluntary attempt to ov
 
 **Gray areas:**
 * **Gamesmanship:** using the rules cleverly to unsettle opponents. Clever, or unsporting?
-* **Single-player games:** if you use a cheat code alone, are you only cheating yourself? (See *Is It Wrong If No One Gets Hurt?*)
+* **Single-player games:** if you use a cheat code alone, are you only cheating yourself? (See [*Is It Wrong If No One Gets Hurt?*](/reading/ethics/victimless-wrongs/))
 * **Everyone does it:** if a rule is widely broken, does it still bind?
 
 **Bigger lessons:**

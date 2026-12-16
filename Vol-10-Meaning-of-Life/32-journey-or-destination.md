@@ -14,7 +14,7 @@ permalink: "/reading/meaning-of-life/journey-or-destination/"
 Many of us live as if life is a series of destinations. Arrive at the next one, and *then* life will begin.
 
 **The problem with destinations:**
-* When you arrive, the satisfaction often fades fast. (See *Arthur Schopenhauer: Life as Wanting*.)
+* When you arrive, the satisfaction often fades fast. (See [*Arthur Schopenhauer: Life as Wanting*](/reading/the-moderns/schopenhauer/).)
 * Then a new destination appears.
 * Meanwhile, the years in between, which are most of life, were treated as just the road.
 

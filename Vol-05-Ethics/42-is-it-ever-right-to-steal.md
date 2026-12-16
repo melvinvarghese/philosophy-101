@@ -18,7 +18,7 @@ Psychologist Lawrence Kohlberg used this **Heinz dilemma** to study moral reason
 **Arguments that stealing was right:**
 * **Life outweighs property:** A human life matters more than a pharmacist's profit. (See *The Heavyweights*.)
 * **The pharmacist acted wrongly:** Charging a ruinous price for a life-saving drug is unjust.
-* **Love and duty:** Heinz had a special responsibility to his wife. (See *The Ethics of Care*.)
+* **Love and duty:** Heinz had a special responsibility to his wife. (See [*The Ethics of Care*](/reading/ethics/ethics-of-care/).)
 
 **Arguments that it was wrong:**
 * **Law and order:** If everyone stole when they felt justified, society would break down. (See *The Rule of Law*.)
@@ -26,7 +26,7 @@ Psychologist Lawrence Kohlberg used this **Heinz dilemma** to study moral reason
 * **Other options:** Could Heinz have sought help from others, or public pressure?
 
 **Kohlberg's stages:**
-He thought moral reasoning develops from "avoid punishment" to "follow the rules" to "act on universal principles." Carol Gilligan criticized this for undervaluing care and relationships. (See *The Ethics of Care*.)
+He thought moral reasoning develops from "avoid punishment" to "follow the rules" to "act on universal principles." Carol Gilligan criticized this for undervaluing care and relationships. (See [*The Ethics of Care*](/reading/ethics/ethics-of-care/).)
 
 **The real-world echo:**
 Debates about drug prices, hunger and poverty raise the same questions today.

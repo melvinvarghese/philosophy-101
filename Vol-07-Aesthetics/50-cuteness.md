@@ -21,8 +21,8 @@ Ethologist Konrad Lorenz suggested that certain features (a large head, big eyes
 
 **Philosophical questions:**
 * **A lesser beauty?** Cuteness is sometimes dismissed as trivial compared to beauty or the sublime. But it's one of the most powerful everyday aesthetic responses. (See *The Sublime*.)
-* **Manipulation:** If cuteness automatically triggers care, can it be used to sell, persuade or distract us? (See *How Propaganda Works*.)
-* **Ethics and animals:** We protect cute animals more than "ugly" ones. Should cuteness affect moral concern? (See *Do Animals Matter Morally?*)
+* **Manipulation:** If cuteness automatically triggers care, can it be used to sell, persuade or distract us? (See [*How Propaganda Works*](/reading/epistemology/propaganda/).)
+* **Ethics and animals:** We protect cute animals more than "ugly" ones. Should cuteness affect moral concern? (See [*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/))
 
 **"Cute aggression":**
 Some people feel an urge to squeeze cute things. Researchers think it may be a way the brain balances overwhelming positive feelings.

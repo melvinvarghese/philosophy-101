@@ -14,9 +14,9 @@ Militaries, security experts and companies use **red teams**: groups whose job i
 You can red-team your own beliefs and plans.
 
 **How to do it:**
-1. **State your belief or plan clearly.** (See *A Ten-Question Checklist for Any Claim*.)
+1. **State your belief or plan clearly.** (See [*A Ten-Question Checklist for Any Claim*](/reading/the-toolbox/checklist-for-claims/).)
 2. **Switch sides.** Imagine you're a smart, motivated critic. What's the strongest attack? (See *Steel-Manning*.)
-3. **Find the weakest assumption.** What, if false, would make everything collapse? (See *The Map Is Not the Territory*.)
+3. **Find the weakest assumption.** What, if false, would make everything collapse? (See [*The Map Is Not the Territory*](/reading/the-toolbox/map-and-territory/).)
 4. **Imagine failure.** It's a year later and this went badly. What happened? (See *The Planning Fallacy*.)
 5. **Decide:** strengthen, change, or keep it with your eyes open.
 
@@ -25,7 +25,7 @@ We're good at finding flaws in other people's ideas, and bad at finding them in 
 
 **Tips:**
 * **Write the critique down,** as if for someone else.
-* **Ask a friend to play red team,** and promise not to get defensive. (See *How to Disagree Well*.)
+* **Ask a friend to play red team,** and promise not to get defensive. (See [*How to Disagree Well*](/reading/the-toolbox/how-to-disagree-well/).)
 * **Do it before** big decisions, not after.
 
 **Philosophical roots:**

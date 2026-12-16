@@ -18,7 +18,7 @@ Strictly speaking, science doesn't **prove** things, at least not the way maths 
 * **Science** works from evidence. Theories are supported, tested and refined, but always open to revision. (See *The Problem of Induction*.)
 
 **How science earns trust:**
-* **Testing:** Theories make risky predictions that could fail. (See *Science and Falsifiability*.)
+* **Testing:** Theories make risky predictions that could fail. (See [*Science and Falsifiability*](/reading/epistemology/falsifiability/).)
 * **Replication:** Other scientists repeat experiments to see if results hold.
 * **Peer review:** Experts check each other's work.
 * **Convergence:** When many independent lines of evidence point the same way (as with evolution or climate change), confidence becomes very high.

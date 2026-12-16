@@ -26,7 +26,7 @@ Epictetus: we're disturbed not by things, but by our judgments about them. Much 
 Some anxiety is useful: it helps us prepare and stay alert. Problems come when it's constant or out of proportion. Approaches like cognitive therapy draw directly on Stoic ideas about examining our thoughts.
 
 **Living with it:**
-Name it. Ask what it's about. Separate what you can control from what you can't. Return to the present. (See *Living in the Present*.)
+Name it. Ask what it's about. Separate what you can control from what you can't. Return to the present. (See [*Living in the Present*](/reading/meaning-of-life/living-in-the-present/).)
 
 ### Reflection
 *What possibility in your life makes you feel that "dizziness" of freedom? What might it be telling you?*

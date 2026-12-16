@@ -32,7 +32,7 @@ Same reference, different senses. That's why the second sentence is informative.
 * "Your mother" and "the woman at the door" might be the same person, but you might greet them very differently.
 
 **Why it matters:**
-Frege's idea helped launch modern logic and the philosophy of language. It shows that understanding isn't just about **what** we talk about, but **how** we think of it. (See *What Does It Mean to Mean Something?*)
+Frege's idea helped launch modern logic and the philosophy of language. It shows that understanding isn't just about **what** we talk about, but **how** we think of it. (See [*What Does It Mean to Mean Something?*](/reading/philosophy-of-language/what-is-meaning/))
 
 ### Reflection
 *Can you think of a time you learned that two things you knew by different names were actually the same? What changed?*

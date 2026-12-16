@@ -17,20 +17,20 @@ That's the **halo effect**: a positive impression in one area spills over into j
 The psychologist Edward Thorndike named it in 1920, after noticing that officers rating soldiers tended to rate them high or low across all qualities at once, as if one trait set the tone for the rest.
 
 **Where it shows up:**
-* **Looks:** Attractive people are often judged as more capable or trustworthy. (See *Is Beauty Only Skin-Deep?*)
+* **Looks:** Attractive people are often judged as more capable or trustworthy. (See [*Is Beauty Only Skin-Deep?*](/reading/aesthetics/beauty-in-people/))
 * **Brands:** A company known for one great product gets trusted for everything it makes.
-* **Celebrities:** Fame in sport or film lends authority on unrelated topics. (See *Epistemic Trespassing: Experts Outside Their Field*.)
+* **Celebrities:** Fame in sport or film lends authority on unrelated topics. (See [*Epistemic Trespassing: Experts Outside Their Field*](/reading/epistemology/epistemic-trespassing/).)
 * **Schools and jobs:** A famous university name on a résumé can color how the rest is read.
 
 **The horns effect:**
-It works in reverse too. One bad trait, like a stammer, an accent or a messy appearance, can drag down judgments of everything else. (See *Accents and Prejudice: Judging by How People Sound*.)
+It works in reverse too. One bad trait, like a stammer, an accent or a messy appearance, can drag down judgments of everything else. (See [*Accents and Prejudice: Judging by How People Sound*](/reading/philosophy-of-language/accents/).)
 
 **Why it happens:**
-Our minds prefer a simple, consistent story about a person. It's easier than holding mixed impressions. (See *First Impressions: Can You Judge a Book by Its Cover?*)
+Our minds prefer a simple, consistent story about a person. It's easier than holding mixed impressions. (See [*First Impressions: Can You Judge a Book by Its Cover?*](/reading/epistemology/first-impressions/))
 
 **How to reduce it:**
 * **Judge qualities separately:** Rate each skill on its own before forming an overall view.
-* **Use clear criteria** decided in advance. (See *Implicit Bias: Prejudice You Don't Know You Have*.)
+* **Use clear criteria** decided in advance. (See [*Implicit Bias: Prejudice You Don't Know You Have*](/reading/the-mind/implicit-bias/).)
 * **Ask:** What evidence do I actually have for this particular quality?
 
 ### Reflection

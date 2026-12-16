@@ -14,18 +14,18 @@ A manager suspects accounts are being falsified but never checks. A shopper susp
 When people deliberately avoid knowledge, are they innocent because they "didn't know"?
 
 **Willful blindness in law:**
-Many legal systems treat deliberately avoiding knowledge of a likely crime as equivalent to knowing. You can't escape responsibility by closing your eyes. (See *A Guilty Mind: Why Intentions Matter in Law*.)
+Many legal systems treat deliberately avoiding knowledge of a likely crime as equivalent to knowing. You can't escape responsibility by closing your eyes. (See [*A Guilty Mind: Why Intentions Matter in Law*](/reading/philosophy-of-law/mens-rea/).)
 
 **Why people avoid knowing:**
-* **Comfort:** Knowing would require painful action or change. (See *Self-Deception: Lying to Yourself*.)
-* **Loyalty:** Not wanting to think badly of people or institutions. (See *Loyalty: How Far Should It Go?*)
-* **Fear of consequences:** Knowing might make you complicit or obligated to speak. (See *Whistleblowing: Betrayal or Duty?*)
+* **Comfort:** Knowing would require painful action or change. (See [*Self-Deception: Lying to Yourself*](/reading/ethics/self-deception/).)
+* **Loyalty:** Not wanting to think badly of people or institutions. (See [*Loyalty: How Far Should It Go?*](/reading/ethics/loyalty/))
+* **Fear of consequences:** Knowing might make you complicit or obligated to speak. (See [*Whistleblowing: Betrayal or Duty?*](/reading/ethics/whistleblowing/))
 
 **Culpable ignorance:**
-Philosophers have long distinguished innocent ignorance (you couldn't have known) from **culpable ignorance** (you could and should have found out). Aquinas discussed ignorance that is "affected," deliberately cultivated. (See *Thomas Aquinas: Faith and Reason Together*.)
+Philosophers have long distinguished innocent ignorance (you couldn't have known) from **culpable ignorance** (you could and should have found out). Aquinas discussed ignorance that is "affected," deliberately cultivated. (See [*Thomas Aquinas: Faith and Reason Together*](/reading/the-ancients/thomas-aquinas/).)
 
 **Not all ignorance is blameworthy:**
-We can't investigate everything. Rational ignorance is sometimes reasonable. (See *Rational Ignorance: Why Not Learn Everything?*)
+We can't investigate everything. Rational ignorance is sometimes reasonable. (See [*Rational Ignorance: Why Not Learn Everything?*](/reading/epistemology/rational-ignorance/))
 
 **The test:**
 * Did you suspect something?
@@ -33,7 +33,7 @@ We can't investigate everything. Rational ignorance is sometimes reasonable. (Se
 * Did you avoid finding out **because** of what you might learn?
 
 **Historical warning:**
-After atrocities, many people said they "didn't know." Hannah Arendt and others asked how much was really unknown, and how much people chose not to see. (See *Hannah Arendt: The Banality of Evil*.)
+After atrocities, many people said they "didn't know." Hannah Arendt and others asked how much was really unknown, and how much people chose not to see. (See [*Hannah Arendt: The Banality of Evil*](/reading/the-moderns/hannah-arendt/).)
 
 ### Reflection
 *Is there something you've avoided finding out because you were afraid of what you'd learn? What would knowing require of you?*

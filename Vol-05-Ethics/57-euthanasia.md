@@ -26,13 +26,13 @@ Laws vary widely. Some countries and states allow some forms under strict condit
 * **Consistency:** If we may refuse treatment, why not ask for help in dying?
 
 **Arguments against:**
-* **Sanctity of life:** Many religious and secular thinkers hold that deliberately ending an innocent life is wrong. (See *The Heavyweights: Outcome vs. Duty*.)
+* **Sanctity of life:** Many religious and secular thinkers hold that deliberately ending an innocent life is wrong. (See [*The Heavyweights: Outcome vs. Duty*](/reading/ethics/utilitarianism-vs-deontology/).)
 * **Pressure:** Vulnerable people might feel they're a burden and choose death for others' sake. Disability advocates have raised this concern.
 * **The slippery slope:** Critics worry that safeguards might weaken over time. Supporters reply that careful laws can prevent this.
-* **The role of doctors:** Some think killing conflicts with medicine's purpose to heal. (See *Hippocrates: First, Do No Harm*.)
+* **The role of doctors:** Some think killing conflicts with medicine's purpose to heal. (See [*Hippocrates: First, Do No Harm*](/reading/the-ancients/hippocrates/).)
 
 **Common ground:**
-Almost everyone agrees on the importance of good palliative care, honest conversations and listening to patients. (See *Death: Should We Fear It?*)
+Almost everyone agrees on the importance of good palliative care, honest conversations and listening to patients. (See [*Death: Should We Fear It?*](/reading/meaning-of-life/death/))
 
 **If this topic touches you personally,** talking with doctors, counselors or people you trust can help.
 

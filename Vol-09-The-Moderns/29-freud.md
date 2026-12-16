@@ -25,11 +25,11 @@ Freud pictured the mind as having parts in conflict:
 To protect ourselves from painful truths, we use strategies like denial, projection (seeing our own feelings in others) and rationalization. (See *Self-Deception*.)
 
 **The criticism:**
-* Many of Freud's specific theories are not well supported by evidence and are hard to test. Karl Popper used psychoanalysis as an example of an unfalsifiable theory. (See *Science and Falsifiability*.)
+* Many of Freud's specific theories are not well supported by evidence and are hard to test. Karl Popper used psychoanalysis as an example of an unfalsifiable theory. (See [*Science and Falsifiability*](/reading/epistemology/falsifiability/).)
 * Some of his views on women are now widely rejected.
 
 **What survives:**
-The broad idea that we don't fully know our own minds, and that the past shapes us in hidden ways, is supported in many forms by modern psychology. (See *Do You Know Your Own Mind?*)
+The broad idea that we don't fully know our own minds, and that the past shapes us in hidden ways, is supported in many forms by modern psychology. (See [*Do You Know Your Own Mind?*](/reading/the-mind/do-you-know-your-own-mind/))
 
 ### Reflection
 *Have you ever realized, long afterward, the real reason you did something? What hid it from you at the time?*

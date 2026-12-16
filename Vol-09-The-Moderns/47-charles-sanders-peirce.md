@@ -23,10 +23,10 @@ In *The Fixation of Belief* (1877), he compared four methods:
 2. **Authority:** believing what you're told.
 3. **A priori:** believing what seems agreeable to reason.
 4. **Science:** testing beliefs against reality, which doesn't care what we want.
-Only the fourth, he argued, can correct itself. (See *Science and Falsifiability*.)
+Only the fourth, he argued, can correct itself. (See [*Science and Falsifiability*](/reading/epistemology/falsifiability/).)
 
 **Truth:**
-Truth is the opinion that all honest investigators would eventually agree on if inquiry continued long enough. (See *What Is Truth?*)
+Truth is the opinion that all honest investigators would eventually agree on if inquiry continued long enough. (See [*What Is Truth?*](/reading/epistemology/what-is-truth/))
 
 **Fallibilism:**
 Any belief might be wrong. "Do not block the way of inquiry." (See *Intellectual Humility*.)

@@ -25,7 +25,7 @@ Epicurus thought the best pleasure is quiet: freedom from pain and worry, simple
 Researchers distinguish **wanting** (craving, driven by dopamine) from **liking** (actual enjoyment). We can want things intensely that we don't much enjoy, which may explain compulsive scrolling and some addictions.
 
 **Pleasure isn't everything:**
-Nozick's experience machine suggests most people want more than pleasant feelings. (See *What Is Happiness?*)
+Nozick's experience machine suggests most people want more than pleasant feelings. (See [*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/))
 
 ### Reflection
 *Which pleasures in your life do you want most? Which do you actually enjoy most? Are they the same?*

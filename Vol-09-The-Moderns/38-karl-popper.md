@@ -12,7 +12,7 @@ permalink: "/reading/the-moderns/karl-popper/"
 Karl Popper (1902–1994) grew up in Vienna, fled the rise of Nazism, and spent the war years in New Zealand writing a defense of freedom. His ideas connect science and politics in a surprising way.
 
 **Science as bold guesses:**
-Popper argued that science doesn't prove theories true. It makes bold guesses (conjectures) and tries hard to **refute** them. A theory that could never be shown wrong isn't scientific. (See *Science and Falsifiability*.)
+Popper argued that science doesn't prove theories true. It makes bold guesses (conjectures) and tries hard to **refute** them. A theory that could never be shown wrong isn't scientific. (See [*Science and Falsifiability*](/reading/epistemology/falsifiability/).)
 We learn by finding our mistakes.
 
 **Society works the same way:**

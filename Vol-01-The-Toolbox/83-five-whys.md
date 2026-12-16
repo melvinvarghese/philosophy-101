@@ -21,20 +21,20 @@ Ask "why?" repeatedly, around five times, to dig from the surface problem to a d
 * **Why?** I was scrolling in bed until I fell asleep.
 * **Why?** I've got into the habit of using my phone to fall asleep.
 
-The real problem isn't the alarm. It's a habit. (See *Habits: How Much of You Runs on Autopilot?*)
+The real problem isn't the alarm. It's a habit. (See [*Habits: How Much of You Runs on Autopilot?*](/reading/the-mind/habits/))
 
 **Why it works:**
-* It moves from blame to understanding. (See *Blameless Post-Mortems: Learning Without Blaming*.)
+* It moves from blame to understanding. (See [*Blameless Post-Mortems: Learning Without Blaming*](/reading/the-toolbox/blameless-post-mortems/).)
 * It reveals causes that can actually be changed.
-* It connects to philosophy's oldest habit: asking why. (See *The Socratic Method: Asking Better Questions*.)
+* It connects to philosophy's oldest habit: asking why. (See [*The Socratic Method: Asking Better Questions*](/reading/the-toolbox/the-socratic-method/).)
 
 **Limits:**
-* **Many causes:** Problems often have several causes, not one chain. (See *Feedback Loops: When Effects Become Causes*.)
+* **Many causes:** Problems often have several causes, not one chain. (See [*Feedback Loops: When Effects Become Causes*](/reading/the-toolbox/feedback-loops/).)
 * **Stopping point:** "Five" is a rough guide. Stop when you reach something you can act on.
-* **Guessing:** Each "because" should be checked, not assumed. (See *Correlation Is Not Causation*.)
+* **Guessing:** Each "because" should be checked, not assumed. (See [*Correlation Is Not Causation*](/reading/the-toolbox/correlation-and-causation/).)
 
 **Aristotle's causes:**
-Aristotle distinguished different kinds of "why": what something is made of, its form, what produced it, and what it's for. (See *Aristotle: What Is It For?*)
+Aristotle distinguished different kinds of "why": what something is made of, its form, what produced it, and what it's for. (See [*Aristotle: What Is It For?*](/reading/the-ancients/aristotle-purpose/))
 
 ### Reflection
 *Pick a recurring problem in your life. Ask "why?" five times. Where did you end up?*

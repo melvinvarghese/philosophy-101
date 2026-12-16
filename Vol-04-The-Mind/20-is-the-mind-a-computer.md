@@ -21,7 +21,7 @@ If that's right, then in principle a computer with the right program could have 
 
 **What it might miss:**
 * **Meaning:** Searle's Chinese Room argues that following rules for symbols isn't the same as understanding them. (See *The Chinese Room*.)
-* **Feeling:** Computation describes what a system *does*, not what it *feels like*. (See *What Is It Like to Be a Bat?*)
+* **Feeling:** Computation describes what a system *does*, not what it *feels like*. (See [*What Is It Like to Be a Bat?*](/reading/the-mind/what-is-it-like-to-be-a-bat/))
 * **Bodies:** Some thinkers say minds are deeply tied to living bodies, emotions and acting in the world, not just abstract calculation. (See *The Extended Mind*.)
 * **Brains aren't built like laptops:** No central processor, no separate memory chips; neurons are messy, chemical and constantly changing.
 

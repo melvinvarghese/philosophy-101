@@ -14,23 +14,23 @@ The carved temples of Khajuraho and Madurai. Orthodox icons glowing with gold. T
 Religions have produced some of humanity's greatest art. Why?
 
 **Beauty points beyond itself:**
-Many traditions see beauty as a reflection of the divine. Plato's idea that earthly beauty leads us toward Beauty itself influenced Christian, Jewish and Islamic thought. (See *Plotinus: Returning to the One*.)
+Many traditions see beauty as a reflection of the divine. Plato's idea that earthly beauty leads us toward Beauty itself influenced Christian, Jewish and Islamic thought. (See [*Plotinus: Returning to the One*](/reading/the-ancients/plotinus/).)
 
 **Different approaches:**
-* **Images:** Hindu, Buddhist, Catholic and Orthodox traditions use images of deities, saints and holy figures to focus devotion. (See *Idolatry: Worshipping the Wrong Thing*.)
-* **Abstraction:** Islamic art often avoids depicting God or prophets, developing geometry, arabesques and calligraphy instead. (See *Calligraphy: When Writing Becomes Art*.)
-* **Music:** Chant, hymns and devotional song appear in nearly every tradition. (See *Why Does Music Move Us?*)
-* **Simplicity:** Some traditions, like Quakers or Zen, find the sacred in plainness and silence. (See *Minimalism: Is Less More?*)
+* **Images:** Hindu, Buddhist, Catholic and Orthodox traditions use images of deities, saints and holy figures to focus devotion. (See [*Idolatry: Worshipping the Wrong Thing*](/reading/philosophy-of-religion/idolatry/).)
+* **Abstraction:** Islamic art often avoids depicting God or prophets, developing geometry, arabesques and calligraphy instead. (See [*Calligraphy: When Writing Becomes Art*](/reading/aesthetics/calligraphy/).)
+* **Music:** Chant, hymns and devotional song appear in nearly every tradition. (See [*Why Does Music Move Us?*](/reading/aesthetics/why-music-moves-us/))
+* **Simplicity:** Some traditions, like Quakers or Zen, find the sacred in plainness and silence. (See [*Minimalism: Is Less More?*](/reading/aesthetics/minimalism/))
 
 **Art as prayer:**
 Many sacred artists saw their work as worship, not self-expression. Icon painters traditionally prayed while painting, and many did not sign their work.
 
 **Tensions:**
 * Can beauty distract from the divine, becoming an end in itself?
-* Should sacred art be displayed in museums? (See *What Happens to Art in a Museum?*)
+* Should sacred art be displayed in museums? (See [*What Happens to Art in a Museum?*](/reading/aesthetics/museums/))
 
 **Beyond religion:**
-Even non-believers can be deeply moved by sacred art. Is that a religious experience? (See *The Sublime: Beauty that Terrifies*.)
+Even non-believers can be deeply moved by sacred art. Is that a religious experience? (See [*The Sublime: Beauty that Terrifies*](/reading/aesthetics/the-sublime/).)
 
 ### Reflection
 *Has a piece of religious art or music ever moved you, regardless of your beliefs? What do you think moved you?*

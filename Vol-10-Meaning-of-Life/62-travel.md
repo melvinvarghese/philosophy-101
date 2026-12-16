@@ -14,20 +14,20 @@ People save for years to see faraway places. Social media is full of beaches, mo
 Why do we travel? And does it change us?
 
 **What travel can give:**
-* **Wonder:** New landscapes and cultures can reawaken a sense of awe. (See *Wonder: Philosophy Begins Here*.)
-* **Perspective:** Seeing how others live shows that your way isn't the only way. Montaigne loved travel for this reason, finding variety itself instructive. (See *Montaigne: What Do I Know?*)
-* **Humility:** Being a foreigner who doesn't know the language or customs can be humbling. (See *The Joy of Being a Beginner*.)
+* **Wonder:** New landscapes and cultures can reawaken a sense of awe. (See [*Wonder: Philosophy Begins Here*](/reading/meaning-of-life/wonder/).)
+* **Perspective:** Seeing how others live shows that your way isn't the only way. Montaigne loved travel for this reason, finding variety itself instructive. (See [*Montaigne: What Do I Know?*](/reading/the-moderns/montaigne/))
+* **Humility:** Being a foreigner who doesn't know the language or customs can be humbling. (See [*The Joy of Being a Beginner*](/reading/meaning-of-life/being-a-beginner/).)
 
 **The skeptics:**
-* **Seneca** warned that people who travel to escape their troubles bring themselves along. A change of place doesn't fix a restless mind. (See *Seneca: On the Shortness of Life*.)
-* **Pascal** wrote that all humanity's problems stem from the inability to sit quietly in a room alone. (See *Blaise Pascal: The Thinking Reed and the Wager*.)
-* **Emerson** called travel a "fool's paradise," noting the giant he hoped to escape followed him everywhere. (See *Ralph Waldo Emerson: Trust Thyself*.)
+* **Seneca** warned that people who travel to escape their troubles bring themselves along. A change of place doesn't fix a restless mind. (See [*Seneca: On the Shortness of Life*](/reading/the-ancients/seneca/).)
+* **Pascal** wrote that all humanity's problems stem from the inability to sit quietly in a room alone. (See [*Blaise Pascal: The Thinking Reed and the Wager*](/reading/the-moderns/pascal/).)
+* **Emerson** called travel a "fool's paradise," noting the giant he hoped to escape followed him everywhere. (See [*Ralph Waldo Emerson: Trust Thyself*](/reading/the-moderns/emerson/).)
 
 **Tourist or traveler?**
-Is the goal to collect photos and sights, or to really encounter a place and its people? (See *Attention: Your Most Precious Resource*.)
+Is the goal to collect photos and sights, or to really encounter a place and its people? (See [*Attention: Your Most Precious Resource*](/reading/the-mind/attention/).)
 
 **Travel and ethics:**
-Flights contribute to climate change; mass tourism can harm local communities. (See *Climate Change: Who Should Pay?*)
+Flights contribute to climate change; mass tourism can harm local communities. (See [*Climate Change: Who Should Pay?*](/reading/politics/climate-justice/))
 
 **Travel at home:**
 The writer Alain de Botton, drawing on Xavier de Maistre, who wrote *Journey Around My Room*, suggests that the traveler's mindset, curious and attentive, can be applied to your own neighborhood.

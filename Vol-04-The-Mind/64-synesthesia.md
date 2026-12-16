@@ -26,12 +26,12 @@ It's consistent: if A is red for a synesthete today, it'll be red years later. R
 The novelist Vladimir Nabokov described colored letters. Several composers and painters have reported color-music links.
 
 **Philosophical questions:**
-* **Qualia:** Synesthesia shows that people's inner experiences can differ dramatically, even when they behave similarly. Could your "red" be different from mine? (See *Consciousness and Qualia*.)
-* **Other minds:** How can we know what someone else experiences? Synesthetes often didn't realize others were different until adulthood. (See *The Problem of Other Minds*.)
-* **Perception:** Our senses aren't separate channels; the brain blends them. (See *Is Seeing Believing? Perception and Illusion*.)
+* **Qualia:** Synesthesia shows that people's inner experiences can differ dramatically, even when they behave similarly. Could your "red" be different from mine? (See [*Consciousness and Qualia*](/reading/the-mind/consciousness-and-qualia/).)
+* **Other minds:** How can we know what someone else experiences? Synesthetes often didn't realize others were different until adulthood. (See [*The Problem of Other Minds*](/reading/the-mind/other-minds/).)
+* **Perception:** Our senses aren't separate channels; the brain blends them. (See [*Is Seeing Believing? Perception and Illusion*](/reading/epistemology/is-seeing-believing/).)
 
 **Everyday cross-sensory links:**
-Even non-synesthetes tend to match high-pitched sounds with bright colors and the made-up word "kiki" with spiky shapes. (See *Why Is a Tree Called a 'Tree'?*)
+Even non-synesthetes tend to match high-pitched sounds with bright colors and the made-up word "kiki" with spiky shapes. (See [*Why Is a Tree Called a 'Tree'?*](/reading/philosophy-of-language/signs/))
 
 ### Reflection
 *Does any number, letter or day of the week have a color, personality or feeling for you? Have you ever asked whether others share it?*

@@ -14,7 +14,7 @@ In some countries, not tipping a waiter is seen as rude, even cruel, because ser
 So what's the right thing to do?
 
 **Is a tip a gift or a duty?**
-* **A gift:** Tips reward great service. You choose whether to give one. (See *Is There Such a Thing as a Free Gift?*)
+* **A gift:** Tips reward great service. You choose whether to give one. (See [*Is There Such a Thing as a Free Gift?*](/reading/ethics/gifts/))
 * **A duty:** Where wages assume tips, the tip is really part of the price. Skipping it means the worker pays for your meal.
 
 **Arguments against tipping systems:**
@@ -27,7 +27,7 @@ So what's the right thing to do?
 * Many workers earn more with tips than they would under fixed wages.
 
 **What you owe right now:**
-Even if you think the system is unfair, individual workers live within it. Many people conclude that while the system exists, you should tip according to local norms, and support better pay through other means. (See *Does What You Buy Matter Morally?* and *Fairness*.)
+Even if you think the system is unfair, individual workers live within it. Many people conclude that while the system exists, you should tip according to local norms, and support better pay through other means. (See [*Does What You Buy Matter Morally?*](/reading/ethics/ethics-of-shopping/) and *Fairness*.)
 
 **When you travel:**
 Follow local customs. What's polite in one place can be awkward in another. (See *Moral Relativism*.)

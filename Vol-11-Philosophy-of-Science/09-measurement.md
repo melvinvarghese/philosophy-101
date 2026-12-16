@@ -22,14 +22,14 @@ To check a thermometer, you need to know temperature. To know temperature, you n
 **What gets measured gets attention:**
 Choosing what to measure is a value judgment.
 * Measuring a country's GDP counts market activity, but not unpaid care work or environmental harm.
-* Measuring schools by test scores can push teaching toward the test. (See *Goodhart's Law: When a Measure Becomes a Target*.)
+* Measuring schools by test scores can push teaching toward the test. (See [*Goodhart's Law: When a Measure Becomes a Target*](/reading/the-toolbox/goodharts-law/).)
 
 **Can everything be measured?**
-* Some things, like happiness or intelligence, are measured indirectly through questionnaires or tests. Are we measuring the thing itself, or a proxy? (See *What Is Intelligence?*)
+* Some things, like happiness or intelligence, are measured indirectly through questionnaires or tests. Are we measuring the thing itself, or a proxy? (See [*What Is Intelligence?*](/reading/the-mind/what-is-intelligence/))
 * Lord Kelvin reportedly said that if you can't measure something, your knowledge is meager. Critics reply that some of the most important things resist numbers.
 
 **Precision and error:**
-Every measurement has uncertainty. Good science reports it honestly. (See *Precise but Wrong: Precision vs. Accuracy*.)
+Every measurement has uncertainty. Good science reports it honestly. (See [*Precise but Wrong: Precision vs. Accuracy*](/reading/the-toolbox/precision-vs-accuracy/).)
 
 ### Reflection
 *What's something in your life you measure (steps, grades, money, followers)? Does measuring it change how you value it?*

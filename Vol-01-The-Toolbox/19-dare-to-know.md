@@ -22,7 +22,7 @@ The problem, he said, usually isn't a lack of intelligence. It's a lack of **cou
 * **Habit:** Once you're used to being led, walking alone feels unsteady.
 
 **Thinking for yourself isn't:**
-* Ignoring experts. (See *Testimony: Why Trust Experts?*)
+* Ignoring experts. (See [*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/))
 * Believing the opposite of what everyone says.
 * Never changing your mind.
 

@@ -24,7 +24,7 @@ Every living being, like you, wants to live. Ethics begins with respecting that 
 Schweitzer acknowledged we can't avoid all harm; we must eat, and doctors kill germs. But every harm should be necessary, and we should feel its weight. (Compare *Do Animals Matter Morally?*)
 
 **The criticism:**
-His hospital was admired, but critics later argued that some of his attitudes toward Africans were paternalistic, reflecting the colonial era. Like many exemplars, he was admirable and flawed. (See *Learning Goodness from Good People*.)
+His hospital was admired, but critics later argued that some of his attitudes toward Africans were paternalistic, reflecting the colonial era. Like many exemplars, he was admirable and flawed. (See [*Learning Goodness from Good People*](/reading/ethics/learning-from-good-people/).)
 
 **Why it lasts:**
 "Reverence for Life" inspired later environmental and animal ethics, and many people's sense of the sacredness of living things.

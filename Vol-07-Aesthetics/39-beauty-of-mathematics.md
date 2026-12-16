@@ -27,7 +27,7 @@ Euler's identity, e^(iπ) + 1 = 0, links five of the most important numbers in m
 * **No:** Mathematical beauty is intellectual; you need understanding to see it. A painting's beauty can strike anyone. (Compare *Is Beauty in the Eye of the Beholder?*)
 
 **Beauty as a guide to truth?**
-Physicists like Paul Dirac believed beautiful equations are more likely to be true. Sometimes it worked; sometimes nature turned out messier. (See *Do Numbers Exist?*)
+Physicists like Paul Dirac believed beautiful equations are more likely to be true. Sometimes it worked; sometimes nature turned out messier. (See [*Do Numbers Exist?*](/reading/metaphysics/do-numbers-exist/))
 
 ### Reflection
 *Have you ever had a "click" moment where something you were learning suddenly made beautiful sense? What was it?*

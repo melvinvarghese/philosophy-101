@@ -15,7 +15,7 @@ Research suggests our minds wander a great deal of the time, and that people ten
 
 **Voices across traditions:**
 * **The Stoics:** The past is gone and the future isn't here. Only the present moment is truly ours to act in. (See *Stoicism*.)
-* **Epicurus:** Many fears come from imagining future pain. (See *Death: Should We Fear It?*)
+* **Epicurus:** Many fears come from imagining future pain. (See [*Death: Should We Fear It?*](/reading/meaning-of-life/death/))
 * **Buddhism:** Mindfulness means bringing full, gentle attention to what is happening now.
 * **Montaigne:** "When I dance, I dance; when I sleep, I sleep." (See *Montaigne*.)
 * **Pascal** complained that we never live, but only hope to live, always preparing to be happy someday.

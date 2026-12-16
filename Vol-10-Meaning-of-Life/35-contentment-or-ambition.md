@@ -14,12 +14,12 @@ One voice says: be grateful, slow down, want less, enjoy what you have. Another 
 Which is wiser?
 
 **The case for contentment:**
-* **Epicurus, Laozi, the Stoics, the Buddha:** happiness comes from wanting less, not having more. (See *How Much Is Enough?* and *Laozi*.)
-* Endless striving can mean the finish line keeps moving. (See *Is Life a Journey or a Destination?*)
+* **Epicurus, Laozi, the Stoics, the Buddha:** happiness comes from wanting less, not having more. (See [*How Much Is Enough?*](/reading/meaning-of-life/enough/) and *Laozi*.)
+* Endless striving can mean the finish line keeps moving. (See [*Is Life a Journey or a Destination?*](/reading/meaning-of-life/journey-or-destination/))
 * Contentment frees attention for people and moments that matter. (See *Gratitude*.)
 
 **The case for ambition:**
-* **Aristotle:** flourishing involves developing your abilities to their fullest. (See *What Is Happiness?*)
+* **Aristotle:** flourishing involves developing your abilities to their fullest. (See [*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/))
 * **Nietzsche:** contentment can become comfortable mediocrity. Great lives involve struggle and self-overcoming.
 * Many good things in the world (cures, art, justice) exist because someone refused to settle.
 

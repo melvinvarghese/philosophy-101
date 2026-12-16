@@ -25,7 +25,7 @@ Using an estimate of the distance between the cities, he calculated the Earth's 
 **Why it matters:**
 * He used **simple observations and pure reasoning** to learn something enormous. (Compare *Thinking Like a Detective*.)
 * It shows how knowledge can reach far beyond what we can directly see. (See *Knowing Without Looking*.)
-* It's a beautiful example of philosophy and science working together. (See *The Beauty of Mathematics*.)
+* It's a beautiful example of philosophy and science working together. (See [*The Beauty of Mathematics*](/reading/aesthetics/beauty-of-mathematics/).)
 
 ### Reflection
 *What everyday observation, if you thought about it carefully, might reveal something surprising about the world?*

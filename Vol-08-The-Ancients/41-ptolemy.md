@@ -23,11 +23,11 @@ Copernicus put the Sun at the center. Kepler showed orbits are ellipses. Newton 
 **The philosophical puzzle:**
 How could a wrong theory make such good predictions?
 * **Instrumentalism:** Maybe theories are tools for prediction, not literal pictures of reality. If it works, use it. (See *William James and Pragmatism*.)
-* **Realism:** Science aims at the truth about how things really are, and better theories get closer. (See *What Is Truth?*)
+* **Realism:** Science aims at the truth about how things really are, and better theories get closer. (See [*What Is Truth?*](/reading/epistemology/what-is-truth/))
 * **Lesson in humility:** Our best theories today might be tomorrow's Ptolemy. (See *Intellectual Humility*.)
 
 **Respect for the past:**
-Ptolemy was a careful thinker with the best evidence of his time. Being wrong isn't the same as being foolish. (See *Learning From Mistakes*.)
+Ptolemy was a careful thinker with the best evidence of his time. Being wrong isn't the same as being foolish. (See [*Learning From Mistakes*](/reading/epistemology/learning-from-mistakes/).)
 
 ### Reflection
 *What belief has worked well for you in practice that might still be wrong underneath? Does it matter, if it works?*

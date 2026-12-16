@@ -24,7 +24,7 @@ Psychologist Mihaly Csikszentmihalyi called this state **flow**.
 * Action and awareness merge.
 
 **The philosophical interest:**
-* **Happiness:** Csikszentmihalyi found people often report their best moments not while relaxing, but in flow. This fits Aristotle's idea that flourishing comes from using our abilities well. (See *What Is Happiness?*)
+* **Happiness:** Csikszentmihalyi found people often report their best moments not while relaxing, but in flow. This fits Aristotle's idea that flourishing comes from using our abilities well. (See [*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/))
 * **The self:** In flow, the usual sense of a separate "me" quiets down. Some compare this to meditation or Zen teachings about action without self-consciousness. (See *The Self*.)
 * **Play:** Flow is often found in play, done for its own sake. (See *Play*.)
 

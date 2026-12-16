@@ -16,7 +16,7 @@ A scientist publishes a cautious study. A news site summarizes it with a bold he
 * **Secondary:** someone describing or interpreting the original: articles, textbooks, summaries.
 * **Tertiary:** summaries of summaries: encyclopedias, many social media posts.
 
-Each step can lose detail, add spin, or introduce errors. (See *How Rumors Spread*.)
+Each step can lose detail, add spin, or introduce errors. (See [*How Rumors Spread*](/reading/epistemology/how-rumors-spread/).)
 
 **Why go to the source?**
 * **Misquotes:** Famous quotes are often misattributed or altered. (Several are flagged in this very guide.)
@@ -24,7 +24,7 @@ Each step can lose detail, add spin, or introduce errors. (See *How Rumors Sprea
 * **Exaggeration:** Cautious findings become dramatic headlines. (See *The Replication Crisis*.)
 
 **But secondary sources matter too:**
-Experts can explain primary sources better than most of us could alone. A good secondary source is often better than misreading a primary one. (See *Testimony: Why Trust Experts?*)
+Experts can explain primary sources better than most of us could alone. A good secondary source is often better than misreading a primary one. (See [*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/))
 
 **A practical habit:**
 When something is important, surprising or shareable:

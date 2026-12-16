@@ -19,19 +19,19 @@ The philosopher John Searle distinguished:
 * **Institutional facts:** true because people collectively accept them. This paper is money. That person is president. These two are married.
 
 **How institutional facts work:**
-Searle described a formula: "X counts as Y in context C." This paper counts as money in this country. Saying "I do" in a ceremony counts as marrying. (See *How to Do Things With Words*.)
+Searle described a formula: "X counts as Y in context C." This paper counts as money in this country. Saying "I do" in a ceremony counts as marrying. (See [*How to Do Things With Words*](/reading/philosophy-of-language/speech-acts/).)
 
 **Real, but dependent:**
 Money is real; you really can be rich or poor. But its reality depends on shared belief and practice. If everyone stopped accepting a currency, its value would vanish, as has happened in hyperinflations.
 
 **Other social constructions:**
-* Borders and nations. (See *What Makes a Nation?*)
-* Property. (See *Property: Can Anyone Really Own Land?*)
+* Borders and nations. (See [*What Makes a Nation?*](/reading/politics/what-is-a-nation/))
+* Property. (See [*Property: Can Anyone Really Own Land?*](/reading/politics/can-you-own-land/))
 * Games and their rules.
 * Many argue: categories like race. Scientists have found that traditional racial categories don't line up neatly with human genetic variation, yet race has very real social effects.
 
 **"Just a social construct"?**
-Calling something socially constructed doesn't mean it's fake or unimportant. It means it **could have been otherwise**, and **could be changed** by people. That can be liberating. (See *Is There a World Beyond Our Minds?*)
+Calling something socially constructed doesn't mean it's fake or unimportant. It means it **could have been otherwise**, and **could be changed** by people. That can be liberating. (See [*Is There a World Beyond Our Minds?*](/reading/metaphysics/realism-vs-anti-realism/))
 
 ### Reflection
 *Name three things in your daily life that exist only because people agree they do. Which would you most like to change?*

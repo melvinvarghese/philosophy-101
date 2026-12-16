@@ -13,7 +13,7 @@ The word **integrity** comes from the Latin *integer*: whole, undivided. A perso
 
 **What integrity involves:**
 * **Consistency:** You act on the values you profess. (See *Self-Deception*.)
-* **Honesty:** You don't say one thing and do another. (See *Is Lying Ever Okay?*)
+* **Honesty:** You don't say one thing and do another. (See [*Is Lying Ever Okay?*](/reading/ethics/is-lying-ever-okay/))
 * **Standing firm:** You keep your commitments, even under pressure. (See *Courage*.)
 * **Private and public:** You behave well even when no one is watching. (See *The Ring of Gyges*.)
 
@@ -21,7 +21,7 @@ The word **integrity** comes from the Latin *integer*: whole, undivided. A perso
 Williams argued that some moral theories, especially strict utilitarianism, can demand that people abandon their deepest commitments whenever a calculation says so. That, he thought, attacks a person's integrity: the projects and values that make their life their own. (See *The Heavyweights*.)
 
 **The difficulty:**
-* **Integrity vs. stubbornness:** Sticking to your values is good; refusing to learn isn't. (See *How to Change Your Mind Gracefully*.)
+* **Integrity vs. stubbornness:** Sticking to your values is good; refusing to learn isn't. (See [*How to Change Your Mind Gracefully*](/reading/the-toolbox/changing-your-mind/).)
 * **Integrity in bad causes:** Someone can be consistent and committed to something terrible. Integrity alone isn't enough; values must be good too.
 
 **Small tests:**

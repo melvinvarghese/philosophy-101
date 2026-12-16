@@ -19,11 +19,11 @@ A number is useful because it *indicates* something we care about. Once people a
 **Examples:**
 * **Call centers** judged on call length rush customers off the phone without solving problems.
 * **Hospitals** measured on waiting times may reclassify patients to make numbers look better.
-* **Social media** rewards likes, so content is designed for clicks, not quality. (See *Social Media and Democracy*.)
-* **Students** chasing grades may memorize instead of understanding. (See *What Is School For?*)
+* **Social media** rewards likes, so content is designed for clicks, not quality. (See [*Social Media and Democracy*](/reading/politics/social-media-and-democracy/).)
+* **Students** chasing grades may memorize instead of understanding. (See [*What Is School For?*](/reading/politics/what-is-school-for/))
 
 **The deeper lesson:**
-Measures are maps, not the territory. (See *The Map Is Not the Territory*.) And numbers can be precise without being accurate about what matters. (See *Precise but Wrong*.)
+Measures are maps, not the territory. (See [*The Map Is Not the Territory*](/reading/the-toolbox/map-and-territory/).) And numbers can be precise without being accurate about what matters. (See *Precise but Wrong*.)
 
 **What helps:**
 * Use **several measures**, not one.

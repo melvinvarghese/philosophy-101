@@ -20,16 +20,16 @@ The philosopher David Benatar argued in *Better Never to Have Been* (2006) that 
 So, he argued, not existing has no downside, while existing always involves some suffering.
 
 **Replies:**
-* Most philosophers reject Benatar's asymmetry. Many people say their lives are well worth living. (See *What Is Happiness?*)
-* Life's value may not be a simple balance of pleasure and pain. (See *Would You Plug Into the Experience Machine?*)
+* Most philosophers reject Benatar's asymmetry. Many people say their lives are well worth living. (See [*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/))
+* Life's value may not be a simple balance of pleasure and pain. (See [*Would You Plug Into the Experience Machine?*](/reading/philosophy-of-technology/experience-machine/))
 
 **More common concerns:**
-* **Climate and resources:** Does having children add to environmental harm? (See *Climate Change: Who Should Pay?*)
-* **Readiness:** Do prospective parents have duties to be able to care for a child? (See *What Do We Owe Our Parents?*)
-* **The non-identity problem:** Derek Parfit asked how we can harm future people when their very existence depends on our choices. (See *Derek Parfit: Does Personal Identity Matter?*)
+* **Climate and resources:** Does having children add to environmental harm? (See [*Climate Change: Who Should Pay?*](/reading/politics/climate-justice/))
+* **Readiness:** Do prospective parents have duties to be able to care for a child? (See [*What Do We Owe Our Parents?*](/reading/ethics/what-we-owe-parents/))
+* **The non-identity problem:** Derek Parfit asked how we can harm future people when their very existence depends on our choices. (See [*Derek Parfit: Does Personal Identity Matter?*](/reading/the-moderns/parfit/))
 
 **Respecting choices:**
-Choosing to have children and choosing not to can both be thoughtful, valuable life paths. (See *Does Having Children Make Life Meaningful?*)
+Choosing to have children and choosing not to can both be thoughtful, valuable life paths. (See [*Does Having Children Make Life Meaningful?*](/reading/meaning-of-life/parenthood/))
 
 **A sensitive topic:**
 Questions about children touch on deep personal hopes and losses. Philosophy can clarify, but each person's situation is their own.

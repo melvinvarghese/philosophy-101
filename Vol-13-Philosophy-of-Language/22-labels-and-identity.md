@@ -15,20 +15,20 @@ The same person can be described in very different ways. And the label chosen of
 
 **How labels work:**
 * **They group:** Labels put people into categories, which can help us understand but also flatten differences.
-* **They frame:** Choosing "expat" for some migrants and "immigrant" for others can carry hidden assumptions about class or race. (See *Framing: Same Facts, Different Choice*.)
+* **They frame:** Choosing "expat" for some migrants and "immigrant" for others can carry hidden assumptions about class or race. (See [*Framing: Same Facts, Different Choice*](/reading/the-toolbox/framing/).)
 * **They stick:** A label like "troublemaker" in school can follow a child for years.
 
 **Looping effects:**
-The philosopher Ian Hacking described how categories of people can create **looping effects**: once people are labeled (for example, with a diagnosis), they may change how they see and behave, which in turn changes the category itself. (See *What Is Mental Illness?*)
+The philosopher Ian Hacking described how categories of people can create **looping effects**: once people are labeled (for example, with a diagnosis), they may change how they see and behave, which in turn changes the category itself. (See [*What Is Mental Illness?*](/reading/the-mind/mental-illness/))
 
 **Person-first vs. identity-first:**
 Some communities prefer "person with autism," emphasizing the person. Others prefer "autistic person," seeing it as an identity to be proud of. There's no single right answer; many suggest asking people what they prefer.
 
 **Reclaiming labels:**
-Groups sometimes take back words once used against them, changing their meaning. (See *Why Do Slurs Hurt?*)
+Groups sometimes take back words once used against them, changing their meaning. (See [*Why Do Slurs Hurt?*](/reading/philosophy-of-language/slurs/))
 
 **Labels and self-understanding:**
-A label can bring relief ("So that's why I feel this way!") and community. It can also limit: "I'm just not a math person." (See *Introverts and Extroverts: Are You Born Quiet?*)
+A label can bring relief ("So that's why I feel this way!") and community. It can also limit: "I'm just not a math person." (See [*Introverts and Extroverts: Are You Born Quiet?*](/reading/the-mind/introversion/))
 
 **Using labels well:**
 * Remember labels describe part of a person, not the whole.

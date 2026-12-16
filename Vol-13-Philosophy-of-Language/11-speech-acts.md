@@ -29,10 +29,10 @@ Austin noticed that almost any utterance does several things at once:
 * **Perlocutionary act:** the effect **by** saying it (someone closes the window).
 
 **Why it matters:**
-* **Promises and contracts:** Words create obligations. (See *Promises: Why Keep Them?*)
-* **Apologies:** Saying "I'm sorry" is an act, not just a report of feelings. (See *What Makes a Real Apology?*)
-* **Harmful speech:** Some argue certain speech doesn't just express ideas but **does** harm, like threats or harassment. (See *Free Speech: Where Is the Line?*)
-* **Law:** Courts, contracts and verdicts are built from speech acts. (See *What Is Law?*)
+* **Promises and contracts:** Words create obligations. (See [*Promises: Why Keep Them?*](/reading/ethics/promises/))
+* **Apologies:** Saying "I'm sorry" is an act, not just a report of feelings. (See [*What Makes a Real Apology?*](/reading/ethics/apologies/))
+* **Harmful speech:** Some argue certain speech doesn't just express ideas but **does** harm, like threats or harassment. (See [*Free Speech: Where Is the Line?*](/reading/politics/free-speech/))
+* **Law:** Courts, contracts and verdicts are built from speech acts. (See [*What Is Law?*](/reading/philosophy-of-law/what-is-law/))
 
 ### Reflection
 *What's the most powerful thing you've ever done with words alone: a promise, an apology, a "yes," a "no"?*

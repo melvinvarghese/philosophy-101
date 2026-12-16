@@ -14,8 +14,8 @@ The Roman emperor Marcus Aurelius wrote private notes to himself, reminders to b
 Many thinkers have kept journals: Montaigne's essays grew out of self-examination, and Kierkegaard filled thousands of pages. (See *Montaigne* and *Søren Kierkegaard*.)
 
 **Why write to yourself?**
-* **Clarity:** Thoughts in your head can feel tangled. On paper, you can see them and question them. (See *Thinking About Thinking*.)
-* **Memory:** You'll forget most of what you think and feel. A journal keeps a record of who you were. (See *Memory: Can You Trust Your Own Past?*)
+* **Clarity:** Thoughts in your head can feel tangled. On paper, you can see them and question them. (See [*Thinking About Thinking*](/reading/the-toolbox/thinking-about-thinking/).)
+* **Memory:** You'll forget most of what you think and feel. A journal keeps a record of who you were. (See [*Memory: Can You Trust Your Own Past?*](/reading/epistemology/can-you-trust-memory/))
 * **Self-examination:** Socrates said the unexamined life is not worth living. A journal is a daily way to examine it. (See *The Examined Life*.)
 * **Emotion:** Writing about difficult experiences may help some people process them, though research results vary.
 

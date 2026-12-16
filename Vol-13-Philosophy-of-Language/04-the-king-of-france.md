@@ -23,7 +23,7 @@ Since the first part is false, the whole sentence is simply **false**. No myster
 
 **Why this was a big deal:**
 * It showed that a sentence's **grammar** can mislead us about its **logic**.
-* It helped explain how we can talk meaningfully about things that don't exist. (See *Does Sherlock Holmes Exist?*)
+* It helped explain how we can talk meaningfully about things that don't exist. (See [*Does Sherlock Holmes Exist?*](/reading/metaphysics/does-sherlock-exist/))
 * It inspired the idea that philosophy could solve puzzles by careful analysis of language.
 
 **Strawson's reply:**

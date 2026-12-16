@@ -11,23 +11,23 @@ permalink: "/reading/politics/right-to-housing/"
 
 In many cities, rents and house prices have risen far faster than wages. Some people sleep on streets, while some apartments sit empty as investments.
 
-The Universal Declaration of Human Rights (1948) includes housing as part of an adequate standard of living. Some national constitutions mention it too. But what would a right to housing mean in practice? (See *Human Rights: Where Do They Come From?*)
+The Universal Declaration of Human Rights (1948) includes housing as part of an adequate standard of living. Some national constitutions mention it too. But what would a right to housing mean in practice? (See [*Human Rights: Where Do They Come From?*](/reading/politics/human-rights/))
 
 **Arguments for a right to housing:**
-* **Basic need:** Without a home, it's hard to work, study, stay healthy or be safe. (See *Amartya Sen: Development as Freedom*.)
-* **Dignity:** Homelessness strips people of privacy and security. (See *Belonging: What Makes a Place Home?*)
+* **Basic need:** Without a home, it's hard to work, study, stay healthy or be safe. (See [*Amartya Sen: Development as Freedom*](/reading/the-moderns/amartya-sen/).)
+* **Dignity:** Homelessness strips people of privacy and security. (See [*Belonging: What Makes a Place Home?*](/reading/meaning-of-life/home/))
 * **Evidence:** Some "Housing First" programs, which provide homes without preconditions, have reported good results in keeping people housed.
 
 **Arguments for caution:**
-* **Positive vs. negative rights:** Some argue rights should protect freedoms (like speech), not guarantee goods that others must provide. (See *Two Concepts of Liberty*.)
+* **Positive vs. negative rights:** Some argue rights should protect freedoms (like speech), not guarantee goods that others must provide. (See [*Two Concepts of Liberty*](/reading/politics/liberty-positive-vs-negative/).)
 * **Cost and markets:** Who pays? Could rent controls reduce housing supply? Economists debate this.
 * **Responsibility:** Some emphasize individual effort.
 
 **Housing as investment vs. home:**
-When homes become financial assets, prices may rise beyond what ordinary workers can afford. Should housing policy prioritize homes for living over investment? (See *Property: Can Anyone Really Own Land?*)
+When homes become financial assets, prices may rise beyond what ordinary workers can afford. Should housing policy prioritize homes for living over investment? (See [*Property: Can Anyone Really Own Land?*](/reading/politics/can-you-own-land/))
 
 **Possible responses:**
-Public and social housing, zoning reforms to build more homes, rent regulation, support for homeless people. (See *The Welfare State: Safety Net or Hammock?*)
+Public and social housing, zoning reforms to build more homes, rent regulation, support for homeless people. (See [*The Welfare State: Safety Net or Hammock?*](/reading/politics/welfare-state/))
 
 ### Reflection
 *What does "home" mean to you? Should everyone be guaranteed one? Who should make sure they have it?*

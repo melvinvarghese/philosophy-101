@@ -19,21 +19,21 @@ What makes someone a member of a nation?
 Many countries mix both, and allow **naturalization** for long-term residents.
 
 **What citizenship gives:**
-Rights to live, work and vote, diplomatic protection, and a sense of belonging. Hannah Arendt called citizenship "the right to have rights": stateless people found themselves with no one to protect their rights. (See *Hannah Arendt: The Banality of Evil* and *Human Rights: Where Do They Come From?*)
+Rights to live, work and vote, diplomatic protection, and a sense of belonging. Hannah Arendt called citizenship "the right to have rights": stateless people found themselves with no one to protect their rights. (See [*Hannah Arendt: The Banality of Evil*](/reading/the-moderns/hannah-arendt/) and [*Human Rights: Where Do They Come From?*](/reading/politics/human-rights/))
 
 **The birthright lottery:**
-The legal scholar Ayelet Shachar argued that inherited citizenship is like inherited property: it gives enormous advantages based on luck of birth. (See *Should Wealth Be Inherited?*)
+The legal scholar Ayelet Shachar argued that inherited citizenship is like inherited property: it gives enormous advantages based on luck of birth. (See [*Should Wealth Be Inherited?*](/reading/politics/inheritance/))
 
 **Arguments about who should qualify:**
 * **Residence and contribution:** People who live, work and pay taxes long-term have a claim to membership.
-* **Shared identity:** Some argue citizens should share language, values or history. (See *What Makes a Nation?*)
-* **Self-determination:** Communities have some right to decide their members. (See *Borders: Should People Be Free to Move?*)
+* **Shared identity:** Some argue citizens should share language, values or history. (See [*What Makes a Nation?*](/reading/politics/what-is-a-nation/))
+* **Self-determination:** Communities have some right to decide their members. (See [*Borders: Should People Be Free to Move?*](/reading/politics/borders/))
 
 **Dual citizenship and loss:**
 Can you belong to two nations? Should governments be able to strip citizenship as punishment?
 
 **Statelessness:**
-Millions of people worldwide lack citizenship of any country, leaving them vulnerable. (See *Refugees: What Do Nations Owe People Fleeing Danger?*)
+Millions of people worldwide lack citizenship of any country, leaving them vulnerable. (See [*Refugees: What Do Nations Owe People Fleeing Danger?*](/reading/philosophy-of-law/refugee-law/))
 
 ### Reflection
 *Where do you feel you belong? Is it the same as where your passport says you belong?*

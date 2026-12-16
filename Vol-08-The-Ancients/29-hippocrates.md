@@ -28,7 +28,7 @@ The famous oath bound doctors to:
 "First, do no harm" is a later summary of this spirit. Modern versions of the oath are still taken by many medical graduates.
 
 **Ethics beyond medicine:**
-The idea that people with special knowledge owe special duties to those who depend on them applies to engineers, lawyers, teachers and anyone in a position of trust. (See *Should We Build It Just Because We Can?*)
+The idea that people with special knowledge owe special duties to those who depend on them applies to engineers, lawyers, teachers and anyone in a position of trust. (See [*Should We Build It Just Because We Can?*](/reading/ethics/ethics-of-technology/))
 
 **"Life is short, the art long":**
 A famous Hippocratic saying: learning a craft takes a lifetime, and life is brief.

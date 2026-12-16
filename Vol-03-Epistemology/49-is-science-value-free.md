@@ -15,12 +15,12 @@ But is science really free of values?
 
 **Where values enter:**
 * **Which questions get studied:** Funding, curiosity and social priorities decide what researchers investigate. Diseases of wealthy countries have often received more research than diseases of poor ones.
-* **How much evidence is enough:** Philosopher Richard Rudner argued that deciding when evidence is strong enough to accept a claim depends on how bad it would be to be wrong. A new medicine needs more certainty than a new theory of bird migration. (See *Thinking Clearly About Risk*.)
-* **How results are used:** Knowledge about nuclear physics or genetics can heal or harm. (See *Should We Build It Just Because We Can?*)
+* **How much evidence is enough:** Philosopher Richard Rudner argued that deciding when evidence is strong enough to accept a claim depends on how bad it would be to be wrong. A new medicine needs more certainty than a new theory of bird migration. (See [*Thinking Clearly About Risk*](/reading/the-toolbox/thinking-about-risk/).)
+* **How results are used:** Knowledge about nuclear physics or genetics can heal or harm. (See [*Should We Build It Just Because We Can?*](/reading/ethics/ethics-of-technology/))
 * **Hidden assumptions:** Researchers' backgrounds can shape what seems "obvious." (See *Who Gets Believed?*)
 
 **Does that make science just opinion?**
-No. Values influencing *which* questions are asked doesn't mean the *answers* are made up. Evidence, testing and replication keep science tied to reality. (See *Can Science Prove Anything?*)
+No. Values influencing *which* questions are asked doesn't mean the *answers* are made up. Evidence, testing and replication keep science tied to reality. (See [*Can Science Prove Anything?*](/reading/epistemology/can-science-prove-anything/))
 
 **A healthy view:**
 * Be honest about where values enter.

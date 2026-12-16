@@ -12,7 +12,7 @@ permalink: "/reading/aesthetics/calligraphy/"
 In much of the West, handwriting is just a way to record words. But in several great traditions, **calligraphy** ("beautiful writing") has been considered among the highest arts.
 
 **Chinese calligraphy:**
-For centuries, calligraphy was prized alongside painting and poetry. A single brushstroke was thought to reveal the writer's character and state of mind. Brush, ink, paper and breath combine in one unrepeatable movement. (See *Dance: The Art That Disappears*.)
+For centuries, calligraphy was prized alongside painting and poetry. A single brushstroke was thought to reveal the writer's character and state of mind. Brush, ink, paper and breath combine in one unrepeatable movement. (See [*Dance: The Art That Disappears*](/reading/aesthetics/dance/).)
 
 **Japanese shodō:**
 Influenced by Zen, the "way of writing" values spontaneity and presence. A famous form is the **ensō**, a circle drawn in a single stroke, often left slightly imperfect. (See *Wabi-Sabi* and *Meditation*.)

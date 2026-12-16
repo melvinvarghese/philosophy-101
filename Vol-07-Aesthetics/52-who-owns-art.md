@@ -14,7 +14,7 @@ Walk through a major museum in London, Paris or Berlin, and you'll see sculpture
 Should they be returned?
 
 **Arguments for returning (repatriation):**
-* **Justice:** Objects taken by force or under coercion were never rightfully owned. (See *Property: Can Anyone Really Own Land?*)
+* **Justice:** Objects taken by force or under coercion were never rightfully owned. (See [*Property: Can Anyone Really Own Land?*](/reading/politics/can-you-own-land/))
 * **Cultural meaning:** For origin communities, these objects may be sacred, ancestral or central to identity, not just "art." (See *Rituals*.)
 * **Access:** People in the countries of origin often can't easily visit foreign museums to see their own heritage.
 

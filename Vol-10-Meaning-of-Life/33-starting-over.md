@@ -15,8 +15,8 @@ Can you start over? Is it ever too late?
 
 **Reasons it feels impossible:**
 * **Sunk costs:** "I've already invested so much." (See *Sunk Costs*.)
-* **Identity:** "This is who I am." (See *Can People Really Change?*)
-* **Fear of being a beginner** at an age when you're expected to be an expert. (See *The Joy of Being a Beginner*.)
+* **Identity:** "This is who I am." (See [*Can People Really Change?*](/reading/meaning-of-life/can-people-change/))
+* **Fear of being a beginner** at an age when you're expected to be an expert. (See [*The Joy of Being a Beginner*](/reading/meaning-of-life/being-a-beginner/).)
 
 **What philosophers suggest:**
 * **Existentialists:** You are never finished. As long as you're alive, you're choosing who to become. (See *Existentialism*.)

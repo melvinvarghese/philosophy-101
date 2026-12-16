@@ -14,27 +14,27 @@ In ancient Athens, citizens debated in the **agora**, the public square. Today, 
 That raises a new question: who should decide what can be said?
 
 **The platforms' dilemma:**
-Platforms remove some content: threats, harassment, illegal material, sometimes misinformation. Critics on one side say they censor too much; critics on the other say they allow too much harm. (See *Free Speech: Where Is the Line?*)
+Platforms remove some content: threats, harassment, illegal material, sometimes misinformation. Critics on one side say they censor too much; critics on the other say they allow too much harm. (See [*Free Speech: Where Is the Line?*](/reading/politics/free-speech/))
 
 **Arguments that platforms are private:**
 * Companies can set their own rules, like a newspaper choosing which letters to print.
-* Users agree to terms of service. (See *Contracts: Why Must Agreements Be Kept?*)
+* Users agree to terms of service. (See [*Contracts: Why Must Agreements Be Kept?*](/reading/philosophy-of-law/contracts/))
 
 **Arguments that they're public squares:**
 * A few platforms dominate public conversation. Being banned can mean losing a major voice in public life.
-* Their decisions affect elections and public health. (See *Social Media and Democracy*.)
+* Their decisions affect elections and public health. (See [*Social Media and Democracy*](/reading/politics/social-media-and-democracy/).)
 * Some argue they should be regulated like public utilities.
 
 **Who decides?**
-* **Companies:** fast, but unaccountable and profit-driven. (See *The Attention Economy: You Are the Product*.)
-* **Governments:** accountable to voters, but risk censoring critics. (See *Should Hate Speech Be Illegal?*)
+* **Companies:** fast, but unaccountable and profit-driven. (See [*The Attention Economy: You Are the Product*](/reading/philosophy-of-technology/the-attention-economy/).)
+* **Governments:** accountable to voters, but risk censoring critics. (See [*Should Hate Speech Be Illegal?*](/reading/philosophy-of-law/hate-speech-laws/))
 * **Independent bodies:** Some platforms have created oversight boards. Do they have real independence?
 
 **Algorithms as editors:**
-Platforms don't just host speech; their algorithms decide what millions see. That's a kind of editorial power. (See *Echo Chambers and Bubbles: Who Do You Hear?*)
+Platforms don't just host speech; their algorithms decide what millions see. That's a kind of editorial power. (See [*Echo Chambers and Bubbles: Who Do You Hear?*](/reading/epistemology/echo-chambers/))
 
 **Mill's marketplace:**
-John Stuart Mill hoped open debate would lead to truth. Does that still work when algorithms reward outrage? (See *John Stuart Mill: Freedom and Happiness*.)
+John Stuart Mill hoped open debate would lead to truth. Does that still work when algorithms reward outrage? (See [*John Stuart Mill: Freedom and Happiness*](/reading/the-moderns/john-stuart-mill/).)
 
 ### Reflection
 *Should a private company be allowed to remove a president's account? A journalist's? Yours? Who should decide?*

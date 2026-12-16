@@ -22,11 +22,11 @@ Gödel found a way for mathematical statements to talk about themselves, and bui
 
 **What it means (and doesn't):**
 * Mathematics can't be captured completely by any single set of rules.
-* Truth and provability are not the same thing. (See *What Is Truth?*)
+* Truth and provability are not the same thing. (See [*What Is Truth?*](/reading/epistemology/what-is-truth/))
 * It does **not** mean "everything is uncertain" or that mathematics is unreliable. Popular claims often overstretch it.
 
 **Philosophical debates:**
-Some, like Roger Penrose, have argued Gödel shows human minds can't be mere machines. Most logicians are unconvinced. (See *Is Your Mind a Computer?* and *Alan Turing*.)
+Some, like Roger Penrose, have argued Gödel shows human minds can't be mere machines. Most logicians are unconvinced. (See [*Is Your Mind a Computer?*](/reading/the-mind/is-the-mind-a-computer/) and *Alan Turing*.)
 
 ### Reflection
 *Is there something you're sure is true but could never prove to someone else? What makes you sure?*

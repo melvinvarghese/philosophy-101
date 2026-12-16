@@ -28,7 +28,7 @@ So what makes something a religion?
 * Experiences of awe or transcendence. (See *Awe*.)
 
 **What the philosophy of religion does:**
-It doesn't tell you what to believe. It examines arguments for and against religious claims, asks what religious language means, and explores how faith relates to reason. (See *The Problem of God*.)
+It doesn't tell you what to believe. It examines arguments for and against religious claims, asks what religious language means, and explores how faith relates to reason. (See [*The Problem of God*](/reading/metaphysics/the-problem-of-god/).)
 
 ### Reflection
 *How would you define religion in one sentence? Does your definition include or exclude something you didn't expect?*

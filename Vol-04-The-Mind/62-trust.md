@@ -20,18 +20,18 @@ Philosophers distinguish:
 The philosopher Annette Baier drew this distinction: you can rely on a clock, but you trust a person.
 
 **Trust makes us vulnerable:**
-To trust is to accept that someone could hurt you. That's why betrayal stings so much. (See *Loyalty: How Far Should It Go?*)
+To trust is to accept that someone could hurt you. That's why betrayal stings so much. (See [*Loyalty: How Far Should It Go?*](/reading/ethics/loyalty/))
 
 **Trusting wisely:**
 The philosopher Onora O'Neill argues we shouldn't aim simply for **more** trust, but for **well-placed** trust: trusting the trustworthy and not the untrustworthy. Trustworthiness means being competent, honest and reliable.
 
 **Where trust comes from:**
-* **Experience:** Track records. (See *Trust by Default? Hume, Reid and the Word of Others*.)
-* **Institutions:** Laws, licenses, inspections and reputations make it easier to trust strangers. (See *The Rule of Law: Why No One Is Above It*.)
+* **Experience:** Track records. (See [*Trust by Default? Hume, Reid and the Word of Others*](/reading/epistemology/testimony/).)
+* **Institutions:** Laws, licenses, inspections and reputations make it easier to trust strangers. (See [*The Rule of Law: Why No One Is Above It*](/reading/politics/rule-of-law/).)
 * **Early life:** Some psychologists think early relationships shape how easily we trust.
 
 **Trust in decline?**
-Surveys in many countries show falling trust in governments, media and experts. This can make cooperation harder. (See *Polarization: Why Are We So Divided?*)
+Surveys in many countries show falling trust in governments, media and experts. This can make cooperation harder. (See [*Polarization: Why Are We So Divided?*](/reading/politics/polarization/))
 
 **Trust as a gift:**
 Sometimes trusting someone helps them become trustworthy. Giving responsibility can build responsibility.

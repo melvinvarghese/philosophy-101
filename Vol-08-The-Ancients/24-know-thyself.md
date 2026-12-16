@@ -21,8 +21,8 @@ Socrates made it the heart of philosophy. To know yourself means examining your 
 
 **Why it's so hard:**
 * We see ourselves through flattering stories. (See *Self-Deception*.)
-* We often don't know why we do things. (See *Do You Know Your Own Mind?*)
-* We change over time. (See *Can People Really Change?*)
+* We often don't know why we do things. (See [*Do You Know Your Own Mind?*](/reading/the-mind/do-you-know-your-own-mind/))
+* We change over time. (See [*Can People Really Change?*](/reading/meaning-of-life/can-people-change/))
 
 **Ways philosophers suggested:**
 * **Questioning** (Socrates).

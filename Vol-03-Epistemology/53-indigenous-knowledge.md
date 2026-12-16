@@ -13,7 +13,7 @@ Communities around the world have built up detailed knowledge over many generati
 
 **What it can offer:**
 * **Long observation:** Knowledge tested over centuries in one place can notice patterns short studies miss. (See *Base Rates*.)
-* **Practical skill:** Much of it is knowing *how*, passed on by doing. (See *Knowing How vs. Knowing That*.)
+* **Practical skill:** Much of it is knowing *how*, passed on by doing. (See [*Knowing How vs. Knowing That*](/reading/epistemology/knowing-how/).)
 * **Relationships:** It often connects knowledge with values, community and responsibility to land. (See *Rachel Carson*.)
 
 **Examples often discussed:**
@@ -21,9 +21,9 @@ Communities around the world have built up detailed knowledge over many generati
 * Traditional knowledge has contributed to discoveries in medicine and ecology.
 
 **Questions philosophers ask:**
-* **Is it "science"?** Some say it's a different but valid way of knowing; others say it should be tested by scientific methods like any claim. (See *Can Science Prove Anything?*)
+* **Is it "science"?** Some say it's a different but valid way of knowing; others say it should be tested by scientific methods like any claim. (See [*Can Science Prove Anything?*](/reading/epistemology/can-science-prove-anything/))
 * **Who gets believed?** Traditional knowledge has often been dismissed because of prejudice against its holders. (See *Who Gets Believed?*)
-* **Respect and ownership:** When companies profit from traditional knowledge, should communities share in the benefits? (See *Who Owns Art From Other Cultures?*)
+* **Respect and ownership:** When companies profit from traditional knowledge, should communities share in the benefits? (See [*Who Owns Art From Other Cultures?*](/reading/aesthetics/who-owns-art/))
 
 **A balanced approach:**
 Neither romanticize traditional knowledge nor dismiss it. Bring different sources into honest dialogue, each tested and respected. (See *Johann Gottfried Herder*.)

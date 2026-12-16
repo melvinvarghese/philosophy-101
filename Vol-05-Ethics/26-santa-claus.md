@@ -19,7 +19,7 @@ Is this a harmless tradition, or a real lie?
 * **Little harm:** Most people say they weren't upset to find out, and some remember the discovery fondly.
 
 **The case against:**
-* **It's still a lie:** Kant would say deliberately making someone believe something false disrespects them, whatever the motive. (See *Is Lying Ever Okay?*)
+* **It's still a lie:** Kant would say deliberately making someone believe something false disrespects them, whatever the motive. (See [*Is Lying Ever Okay?*](/reading/ethics/is-lying-ever-okay/))
 * **Trust:** If parents lie about this, what else might they lie about? Some children report feeling betrayed.
 * **Behavior control:** "Be good or no presents" uses the story to manipulate. (See *Kant's Ethics*.)
 

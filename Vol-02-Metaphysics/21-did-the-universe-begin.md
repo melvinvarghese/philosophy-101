@@ -28,7 +28,7 @@ In the 20th century, scientists found that the universe is expanding. Run the fi
 * Others propose earlier phases: a previous universe, or a larger "multiverse" our universe is part of.
 
 **The open question:**
-Science describes the early universe in remarkable detail. Whether it explains why there was a beginning, if there was one, is still debated. (See *Why Is There Something Rather Than Nothing?*)
+Science describes the early universe in remarkable detail. Whether it explains why there was a beginning, if there was one, is still debated. (See [*Why Is There Something Rather Than Nothing?*](/reading/metaphysics/something-rather-than-nothing/))
 
 ### Reflection
 *Which feels stranger to you: a universe that began from nothing, or one that has always existed? Why?*

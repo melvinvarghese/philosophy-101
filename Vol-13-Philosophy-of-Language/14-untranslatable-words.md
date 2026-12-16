@@ -13,17 +13,17 @@ Lists of "untranslatable words" are popular online. A few examples often mention
 * **Saudade** (Portuguese): a longing for something or someone absent, perhaps lost forever.
 * **Hygge** (Danish): a cozy, warm feeling of contentment with others.
 * **Ubuntu** (from Nguni Bantu languages): roughly, "a person is a person through other persons," a philosophy of shared humanity.
-* **Wabi-sabi** (Japanese): beauty in imperfection and impermanence. (See *Wabi-Sabi: Beauty in Imperfection*.)
+* **Wabi-sabi** (Japanese): beauty in imperfection and impermanence. (See [*Wabi-Sabi: Beauty in Imperfection*](/reading/aesthetics/wabi-sabi/).)
 
 **Are they really untranslatable?**
 In a strict sense, no: we just explained them in English. But they **compress** something into a single word that other languages need a sentence for. And that compression matters.
 
 **Does having a word change experience?**
-* **Strong view:** Language determines what we can think. This idea, linked to Benjamin Lee Whorf, is now widely doubted in its strong form. (See *Does Language Shape Thought?*)
+* **Strong view:** Language determines what we can think. This idea, linked to Benjamin Lee Whorf, is now widely doubted in its strong form. (See [*Does Language Shape Thought?*](/reading/philosophy-of-language/language-and-thought/))
 * **Weak view:** Language makes certain distinctions easier to notice, remember and talk about. Having a word for saudade may make the feeling easier to recognize and share.
 
 **Concepts as cultural treasures:**
-Some philosophers, like Barbara Cassin, edited a dictionary of untranslatable philosophical terms, showing how ideas like the Greek *logos* or the German *Geist* carry layers no single translation captures. (See *Is Perfect Translation Possible?*)
+Some philosophers, like Barbara Cassin, edited a dictionary of untranslatable philosophical terms, showing how ideas like the Greek *logos* or the German *Geist* carry layers no single translation captures. (See [*Is Perfect Translation Possible?*](/reading/philosophy-of-language/translation/))
 
 **Borrowing words:**
 English is full of borrowed words: "karma," "angst," "schadenfreude," "zen." When a concept proves useful, languages often just adopt it.

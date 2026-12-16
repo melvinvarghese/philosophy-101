@@ -22,10 +22,10 @@ He described a pattern, roughly over three or four generations:
 4. **Decline:** The weakened dynasty is overthrown by a new group with fresh solidarity, and the cycle begins again.
 
 **Taxes:**
-He observed that at the start of a dynasty, low taxes bring in large revenues, while late dynasties raise taxes and get less. (See *Is Taxation Theft?*)
+He observed that at the start of a dynasty, low taxes bring in large revenues, while late dynasties raise taxes and get less. (See [*Is Taxation Theft?*](/reading/politics/is-taxation-theft/))
 
 **A scientific approach to history:**
-He criticized historians who repeated impossible stories without checking them against what's likely. (See *History: Can We Really Know the Past?*)
+He criticized historians who repeated impossible stories without checking them against what's likely. (See [*History: Can We Really Know the Past?*](/reading/epistemology/knowing-the-past/))
 
 ### Reflection
 *Have you seen a group, team or organization lose its early spirit as it grew comfortable? What might keep solidarity alive?*

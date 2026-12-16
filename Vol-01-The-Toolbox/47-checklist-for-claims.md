@@ -12,13 +12,13 @@ permalink: "/reading/the-toolbox/checklist-for-claims/"
 This volume has covered dozens of tools. Here they are, boiled down into ten questions you can carry in your head.
 
 1. **What exactly is being claimed?** Strip away loaded and vague words. (See *Loaded Language* and *Weasel Words*.)
-2. **Who says so, and why?** What do they gain if I believe it? (See *Testimony: Why Trust Experts?*)
+2. **Who says so, and why?** What do they gain if I believe it? (See [*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/))
 3. **What's the evidence?** One story, or many careful cases? (See *Anecdotes vs. Evidence*.)
 4. **Compared to what?** What's the base rate, the baseline, the alternative? (See *"Compared to What?"* and *Base Rates*.)
-5. **Could something else explain it?** Correlation, chance, hidden causes? (See *Correlation Is Not Causation*.)
+5. **Could something else explain it?** Correlation, chance, hidden causes? (See [*Correlation Is Not Causation*](/reading/the-toolbox/correlation-and-causation/).)
 6. **Who's missing from the picture?** (See *Survivorship Bias*.)
-7. **Does the logic hold?** Watch for fallacies. (See *Logical Fallacies*.)
-8. **What would change my mind?** If nothing, beware. (See *How to Change Your Mind Gracefully*.)
+7. **Does the logic hold?** Watch for fallacies. (See [*Logical Fallacies*](/reading/the-toolbox/logical-fallacies/).)
+8. **What would change my mind?** If nothing, beware. (See [*How to Change Your Mind Gracefully*](/reading/the-toolbox/changing-your-mind/).)
 9. **Do I want this to be true?** If so, check twice. (See *Confirmation Bias*.)
 10. **What's the strongest version of the other side?** (See *Steel-Manning*.)
 

@@ -17,19 +17,19 @@ Science faces the same choice whenever an observation doesn't fit a theory. That
 
 **Two famous anomalies, two endings:**
 * **Uranus:** In the 1840s, Uranus wasn't moving quite as Newton's laws predicted. Astronomers didn't drop Newton. They guessed an unseen planet was pulling on it, calculated where it should be, and found Neptune.
-* **Mercury:** Mercury's orbit also drifted slightly. Astronomers tried the same trick and looked for a planet they called Vulcan. It was never found. Einstein's theory of gravity finally explained the drift. (See *Einstein: Space and Time Are Not What They Seem*.)
+* **Mercury:** Mercury's orbit also drifted slightly. Astronomers tried the same trick and looked for a planet they called Vulcan. It was never found. Einstein's theory of gravity finally explained the drift. (See [*Einstein: Space and Time Are Not What They Seem*](/reading/philosophy-of-science/relativity/).)
 
 Same kind of puzzle. One saved the old theory, the other helped replace it.
 
 **Why scientists don't drop a theory at the first misfit:**
-* **Errors happen:** Instruments fail and measurements slip. (See *Trust Your Eyes or the Instrument?*)
+* **Errors happen:** Instruments fail and measurements slip. (See [*Trust Your Eyes or the Instrument?*](/reading/epistemology/eyes-or-instruments/))
 * **Hidden causes:** Something unseen may explain it, as with Neptune.
-* **Theories come in bundles:** A test checks the theory plus many background assumptions. You can't always tell which part failed. (See *When the Evidence Fits Two Theories*.)
+* **Theories come in bundles:** A test checks the theory plus many background assumptions. You can't always tell which part failed. (See [*When the Evidence Fits Two Theories*](/reading/philosophy-of-science/underdetermination/).)
 
 **Why anomalies still matter:**
-* **They pile up:** Thomas Kuhn argued that when anomalies keep piling up, a scientific field can reach a crisis and then a revolution. (See *Paradigm Shifts: How Science Changes Its Mind*.)
-* **Honest testing:** Karl Popper warned that explaining away every misfit makes a theory impossible to test. (See *Science and Falsifiability*.)
-* **The good kind of explaining away:** Imre Lakatos said an excuse is fine if it predicts something new, like Neptune. (See *Lakatos: Progressive and Degenerating Science*.)
+* **They pile up:** Thomas Kuhn argued that when anomalies keep piling up, a scientific field can reach a crisis and then a revolution. (See [*Paradigm Shifts: How Science Changes Its Mind*](/reading/epistemology/paradigm-shifts/).)
+* **Honest testing:** Karl Popper warned that explaining away every misfit makes a theory impossible to test. (See [*Science and Falsifiability*](/reading/epistemology/falsifiability/).)
+* **The good kind of explaining away:** Imre Lakatos said an excuse is fine if it predicts something new, like Neptune. (See [*Lakatos: Progressive and Degenerating Science*](/reading/philosophy-of-science/lakatos/).)
 
 **A rule of thumb:** Take one odd result seriously but calmly. Take a pattern of odd results very seriously.
 

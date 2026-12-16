@@ -13,7 +13,7 @@ In 1802, William Paley asked his readers to imagine walking across a heath and f
 
 Now look at an eye, Paley said: lens, retina, muscles, all working together to see. Far more intricate than any watch. Doesn't that point to a designer?
 
-This is the **argument from design** (or teleological argument). (See *The Problem of God*.)
+This is the **argument from design** (or teleological argument). (See [*The Problem of God*](/reading/metaphysics/the-problem-of-god/).)
 
 **Hume's earlier objections:**
 Even before Paley, David Hume raised doubts:
@@ -22,10 +22,10 @@ Even before Paley, David Hume raised doubts:
 * **Imperfections:** Nature has flaws and suffering. What kind of designer does that suggest? (See *Leibniz*.)
 
 **Darwin's challenge:**
-Natural selection explained how complex, functional structures like eyes could develop gradually without a designer. Richard Dawkins called evolution "the blind watchmaker." (See *Darwin's Dangerous Idea*.)
+Natural selection explained how complex, functional structures like eyes could develop gradually without a designer. Richard Dawkins called evolution "the blind watchmaker." (See [*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/).)
 
 **Modern versions:**
-Some argue the laws and constants of physics seem finely tuned for life, pointing to design. Others reply with the multiverse or anthropic reasoning. (See *The Multiverse* and *Why Can We Understand the Universe at All?*)
+Some argue the laws and constants of physics seem finely tuned for life, pointing to design. Others reply with the multiverse or anthropic reasoning. (See *The Multiverse* and [*Why Can We Understand the Universe at All?*](/reading/metaphysics/why-is-the-universe-comprehensible/))
 
 **The debate continues,** and much depends on what counts as the best explanation. (See *Thinking Like a Detective*.)
 

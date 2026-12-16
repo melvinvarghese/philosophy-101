@@ -23,11 +23,11 @@ Scientists don't fully agree, but proposed explanations include:
 * **Memory checking:** Some suggest it's the brain noticing a false familiarity signal and correcting it.
 
 **Not precognition:**
-Some people interpret déjà vu as a sign of past lives or predicting the future. There's no good evidence for this. (See *Seeing Patterns That Aren't There*.)
+Some people interpret déjà vu as a sign of past lives or predicting the future. There's no good evidence for this. (See [*Seeing Patterns That Aren't There*](/reading/epistemology/false-patterns/).)
 
 **What it reveals:**
-* **Memory is reconstructive,** not a recording. (See *Memory: Can You Trust Your Own Past?*)
-* **Feelings of knowing** can come apart from actual knowledge. (See *Is Certainty Just a Feeling?*)
+* **Memory is reconstructive,** not a recording. (See [*Memory: Can You Trust Your Own Past?*](/reading/epistemology/can-you-trust-memory/))
+* **Feelings of knowing** can come apart from actual knowledge. (See [*Is Certainty Just a Feeling?*](/reading/epistemology/feeling-certain/))
 * **The mind monitors itself,** noticing when signals don't fit.
 
 **Jamais vu:**

@@ -24,7 +24,7 @@ But the most dangerous category is the one you can't see: things you don't even 
 You can't look up what you don't know to ask about. Often, the less someone knows about a subject, the less they realize how much they're missing. (See *Intellectual Humility*.)
 
 **Ways to shrink them:**
-* **Talk to people who see differently:** other fields, other cultures, other ages. (See *Can Crowds Be Wise?*)
+* **Talk to people who see differently:** other fields, other cultures, other ages. (See [*Can Crowds Be Wise?*](/reading/epistemology/wisdom-of-crowds/))
 * **Ask experts, "What do beginners usually get wrong?"**
 * **Look for surprises:** when something unexpected happens, ask what assumption it broke.
 * **Read outside your interests.**

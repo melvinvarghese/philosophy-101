@@ -14,14 +14,14 @@ Many teachers, parents and governments believe art makes people better: more sen
 But the historical record is troubling. Some people who committed terrible cruelties were also lovers of fine music and painting.
 
 **The case that art improves us:**
-* **Empathy:** Novels and films put us in other people's shoes. (See *Can Fiction Teach You Truth?*)
+* **Empathy:** Novels and films put us in other people's shoes. (See [*Can Fiction Teach You Truth?*](/reading/epistemology/can-fiction-teach-truth/))
 * **Attention:** Iris Murdoch thought beauty helps us "unself," seeing beyond our own concerns. (See *Iris Murdoch*.)
 * **Moral imagination:** Martha Nussbaum argues literature trains us to perceive moral situations more richly.
 * **Schiller:** He argued aesthetic education could harmonize reason and feeling and prepare people for freedom. (See *Play*.)
 
 **The case for doubt:**
-* **Counterexamples:** Loving art doesn't guarantee kindness. Taste and goodness seem to be separate. (See *Can You Separate the Art from the Artist?*)
-* **Plato's worry:** Art can also stir up bad passions and glamorize cruelty. (See *Why Does Poetry Exist?*)
+* **Counterexamples:** Loving art doesn't guarantee kindness. Taste and goodness seem to be separate. (See [*Can You Separate the Art from the Artist?*](/reading/aesthetics/art-and-the-artist/))
+* **Plato's worry:** Art can also stir up bad passions and glamorize cruelty. (See [*Why Does Poetry Exist?*](/reading/aesthetics/why-poetry/))
 * **Kitsch:** Art can offer cheap emotion that makes us feel good about ourselves without changing anything. (See *Kitsch*.)
 
 **A middle view:**

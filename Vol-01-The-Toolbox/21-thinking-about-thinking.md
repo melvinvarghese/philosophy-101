@@ -15,10 +15,10 @@ Psychologists call this **metacognition**. It might be the most powerful tool in
 
 **Questions to ask yourself mid-thought:**
 * **What am I assuming?** Every argument starts somewhere. Is the starting point solid?
-* **How do I feel right now?** Angry, anxious or excited minds reason badly. (See *Are Emotions Smart or Stupid?*)
+* **How do I feel right now?** Angry, anxious or excited minds reason badly. (See [*Are Emotions Smart or Stupid?*](/reading/the-mind/are-emotions-rational/))
 * **Am I looking for truth or for a win?** (See *Confirmation Bias*.)
 * **How sure am I, really?** (See *Thinking in Probabilities*.)
-* **What would change my mind?** (See *How to Change Your Mind Gracefully*.)
+* **What would change my mind?** (See [*How to Change Your Mind Gracefully*](/reading/the-toolbox/changing-your-mind/).)
 
 **Fast and slow:**
 Much of our thinking is fast and automatic, which is fine for everyday life. Metacognition is the habit of noticing when a situation needs slower, careful thought instead.

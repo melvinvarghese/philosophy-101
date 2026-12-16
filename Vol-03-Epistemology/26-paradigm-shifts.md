@@ -22,7 +22,7 @@ Over time, results appear that don't fit. At first they're ignored or explained 
 **Revolution:**
 Eventually, someone proposes a new framework that makes sense of the anomalies. Examples:
 * The Sun, not the Earth, at the center (Copernicus).
-* Evolution by natural selection (Darwin). (See *Darwin's Dangerous Idea*.)
+* Evolution by natural selection (Darwin). (See [*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/).)
 * Relativity replacing Newton's absolute space and time.
 
 This is a **paradigm shift**. Kuhn compared it to a gestalt switch: like a drawing that suddenly looks like a rabbit instead of a duck.

@@ -12,28 +12,28 @@ permalink: "/reading/meaning-of-life/joy/"
 You might be going through a hard year, and still feel a burst of joy when a child laughs, or when you hear a favorite song.
 
 **Joy vs. happiness:**
-* **Happiness** often refers to a general sense that life is going well: satisfaction over time. (See *What Is Happiness?*)
+* **Happiness** often refers to a general sense that life is going well: satisfaction over time. (See [*What Is Happiness?*](/reading/meaning-of-life/what-is-happiness/))
 * **Joy** is often a more intense, momentary feeling of delight or uplift, which can arrive even in the middle of sorrow.
 
 **Spinoza on joy:**
-Spinoza described joy (laetitia) as the feeling of passing to a greater perfection, an increase in our power to act and flourish. Sadness is the opposite. He thought understanding the world brings a deep, lasting joy. (See *Spinoza: God or Nature*.)
+Spinoza described joy (laetitia) as the feeling of passing to a greater perfection, an increase in our power to act and flourish. Sadness is the opposite. He thought understanding the world brings a deep, lasting joy. (See [*Spinoza: God or Nature*](/reading/the-moderns/spinoza/).)
 
 **C.S. Lewis on joy:**
 In his memoir *Surprised by Joy*, Lewis described joy as a stab of longing for something beyond, more like a pointer than a possession.
 
 **The Book of Joy:**
-The Dalai Lama and Archbishop Desmond Tutu, both of whom faced great suffering, wrote together about joy. They argued joy is compatible with sorrow and is deepened by compassion and gratitude. (See *Gratitude: Noticing What Is Already Here*.)
+The Dalai Lama and Archbishop Desmond Tutu, both of whom faced great suffering, wrote together about joy. They argued joy is compatible with sorrow and is deepened by compassion and gratitude. (See [*Gratitude: Noticing What Is Already Here*](/reading/meaning-of-life/gratitude/).)
 
 **Where joy comes from:**
-* **Connection:** with people, nature, music. (See *Community: Why We Need Each Other*.)
-* **Wonder and play.** (See *Play: Childish, or the Point of Life?*)
-* **Presence:** joy is hard to feel when distracted. (See *Living in the Present*.)
+* **Connection:** with people, nature, music. (See [*Community: Why We Need Each Other*](/reading/meaning-of-life/community/).)
+* **Wonder and play.** (See [*Play: Childish, or the Point of Life?*](/reading/meaning-of-life/play/))
+* **Presence:** joy is hard to feel when distracted. (See [*Living in the Present*](/reading/meaning-of-life/living-in-the-present/).)
 
 **Joy and grief:**
-Some say joy and sorrow are closely linked: the capacity to love deeply opens us to both. (See *Grief: The Price of Love*.)
+Some say joy and sorrow are closely linked: the capacity to love deeply opens us to both. (See [*Grief: The Price of Love*](/reading/meaning-of-life/grief/).)
 
 **Making room:**
-You can't force joy, but you can notice it and leave space for it. (See *Meaning in Small Things*.)
+You can't force joy, but you can notice it and leave space for it. (See [*Meaning in Small Things*](/reading/meaning-of-life/small-things/).)
 
 ### Reflection
 *When did you last feel real joy? What were you doing, and who were you with?*

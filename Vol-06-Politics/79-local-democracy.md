@@ -17,18 +17,18 @@ National elections get the headlines. But many decisions that shape daily life, 
 * **Participatory budgeting**, begun in Porto Alegre, Brazil, in 1989, where citizens help decide how part of a city's budget is spent.
 
 **Why local democracy matters:**
-* **Schools of democracy:** Tocqueville argued that local institutions teach citizens how to govern themselves. (See *Tocqueville: The Promise and Peril of Democracy*.)
-* **Knowledge:** Local people often know local problems best. (See *Federalism: Who Should Decide, and Where?*)
-* **Participation:** It's easier to have a real voice in a small community. (See *What Makes a Good Citizen?*)
-* **Gandhi's vision:** Gandhi imagined self-governing villages as the foundation of a free India. (See *Mahatma Gandhi: The Force of Truth*.)
+* **Schools of democracy:** Tocqueville argued that local institutions teach citizens how to govern themselves. (See [*Tocqueville: The Promise and Peril of Democracy*](/reading/politics/tocqueville/).)
+* **Knowledge:** Local people often know local problems best. (See [*Federalism: Who Should Decide, and Where?*](/reading/politics/federalism/))
+* **Participation:** It's easier to have a real voice in a small community. (See [*What Makes a Good Citizen?*](/reading/politics/civic-virtue/))
+* **Gandhi's vision:** Gandhi imagined self-governing villages as the foundation of a free India. (See [*Mahatma Gandhi: The Force of Truth*](/reading/the-moderns/gandhi/).)
 
 **Risks:**
-* **Local elites:** Powerful families or groups can dominate. (See *Power: Who Really Has It?*)
-* **Exclusion:** Local majorities can oppress minorities. Ambedkar was skeptical of village rule for this reason, seeing villages as strongholds of caste. (See *B.R. Ambedkar: Dignity and the Annihilation of Caste*.)
+* **Local elites:** Powerful families or groups can dominate. (See [*Power: Who Really Has It?*](/reading/politics/power/))
+* **Exclusion:** Local majorities can oppress minorities. Ambedkar was skeptical of village rule for this reason, seeing villages as strongholds of caste. (See [*B.R. Ambedkar: Dignity and the Annihilation of Caste*](/reading/the-moderns/ambedkar/).)
 * **Capacity:** Small bodies may lack money and expertise.
 
 **Balance:**
-Local democracy works best combined with protections for rights from higher levels. (See *Human Rights: Where Do They Come From?*)
+Local democracy works best combined with protections for rights from higher levels. (See [*Human Rights: Where Do They Come From?*](/reading/politics/human-rights/))
 
 ### Reflection
 *What decision in your neighborhood would you like to have a say in? How could you get involved?*

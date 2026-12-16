@@ -24,7 +24,7 @@ Does the tree in the quad vanish when no one looks at it? Berkeley's answer: no,
 Told that Berkeley's argument couldn't be refuted, Johnson kicked a large stone and said, "I refute it *thus*." But Berkeley never denied that stones feel solid. He denied they exist apart from experience.
 
 **Idealism today:**
-Some modern philosophers are reconsidering forms of idealism, partly because materialism struggles to explain consciousness. (See *Consciousness and Qualia* and *Panpsychism*.)
+Some modern philosophers are reconsidering forms of idealism, partly because materialism struggles to explain consciousness. (See [*Consciousness and Qualia*](/reading/the-mind/consciousness-and-qualia/) and *Panpsychism*.)
 
 ### Reflection
 *Can you describe anything about the world without mentioning how it looks, sounds, feels, smells or tastes? What would be left?*

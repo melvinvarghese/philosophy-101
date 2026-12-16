@@ -14,13 +14,13 @@ You wave back at someone, then realize they were waving at the person behind you
 Nothing bad has really happened. So why does it feel so big?
 
 **The only animal that blushes:**
-Charles Darwin was fascinated by blushing. He called it the most peculiar and most human of expressions, because it's triggered not by anything physical but by thinking about what others think of us. (See *Darwin's Dangerous Idea*.)
+Charles Darwin was fascinated by blushing. He called it the most peculiar and most human of expressions, because it's triggered not by anything physical but by thinking about what others think of us. (See [*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/).)
 
 **Saving face:**
 The sociologist Erving Goffman described social life as a kind of performance. We each present a "face," an image of ourselves, and others help us keep it. Embarrassment is what happens when the performance slips: a trip, a wrong name, a joke that falls flat.
 
 **Not the same as shame:**
-Embarrassment is usually about small, accidental slips in public, not about serious wrongs or who we are deep down. It tends to pass quickly. (See *Shame and Guilt: What's the Difference?*)
+Embarrassment is usually about small, accidental slips in public, not about serious wrongs or who we are deep down. It tends to pass quickly. (See [*Shame and Guilt: What's the Difference?*](/reading/the-mind/shame-and-guilt/))
 
 **Is it useful?**
 * **An apology without words:** Blushing shows others you know you've broken a social rule and care about it. Some studies suggest people trust and like those who show embarrassment.

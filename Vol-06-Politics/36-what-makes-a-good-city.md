@@ -9,7 +9,7 @@ permalink: "/reading/politics/what-makes-a-good-city/"
 
 # What Makes a Good City?
 
-For the ancient Greeks, the **polis** (city-state) wasn't just a place. It was the community where humans could live well together. Aristotle said people are "political animals": we flourish in shared civic life. (See *Aristotle: What Is It For?*)
+For the ancient Greeks, the **polis** (city-state) wasn't just a place. It was the community where humans could live well together. Aristotle said people are "political animals": we flourish in shared civic life. (See [*Aristotle: What Is It For?*](/reading/the-ancients/aristotle-purpose/))
 
 Today, more than half the world lives in cities. What makes a city good?
 

@@ -20,10 +20,10 @@ Is comics a serious art form?
 * **Style as meaning:** A simple, cartoony face can make it easier for readers to identify with a character, while detailed backgrounds make the world feel real.
 
 **Serious subjects:**
-Graphic memoirs and histories have dealt with wars, revolutions, illness and family secrets, showing that the form can carry great emotional weight. (See *Can Fiction Teach You Truth?*)
+Graphic memoirs and histories have dealt with wars, revolutions, illness and family secrets, showing that the form can carry great emotional weight. (See [*Can Fiction Teach You Truth?*](/reading/epistemology/can-fiction-teach-truth/))
 
 **The old prejudice:**
-Dismissing comics resembles earlier dismissals of novels, films and video games. (See *Can a Video Game Be Art?* and *Kitsch*.)
+Dismissing comics resembles earlier dismissals of novels, films and video games. (See [*Can a Video Game Be Art?*](/reading/aesthetics/can-games-be-art/) and *Kitsch*.)
 
 **Global forms:**
 Japanese manga, French-Belgian *bandes dessinées* and many other traditions each have rich histories and styles.

@@ -19,16 +19,16 @@ Was he right?
 * Power machine learning systems that translate, recognize faces and recommend films.
 
 **Why theory still matters:**
-* **Correlation isn't causation:** Patterns can be coincidences or caused by hidden factors. (See *Correlation Is Not Causation*.)
-* **Spurious patterns:** In huge datasets, some patterns will appear by pure chance. Search enough and you'll find "significant" links between unrelated things. (See *Seeing Patterns That Aren't There*.)
+* **Correlation isn't causation:** Patterns can be coincidences or caused by hidden factors. (See [*Correlation Is Not Causation*](/reading/the-toolbox/correlation-and-causation/).)
+* **Spurious patterns:** In huge datasets, some patterns will appear by pure chance. Search enough and you'll find "significant" links between unrelated things. (See [*Seeing Patterns That Aren't There*](/reading/epistemology/false-patterns/).)
 * **Changing worlds:** Patterns from the past may break when conditions change. Google Flu Trends, which tried to predict flu from search terms, was hailed and then badly overestimated flu levels in some seasons.
-* **Biased data:** Data reflects how it was collected. If some groups are missing or misrepresented, predictions will be skewed. (See *Survivorship Bias: The Planes That Didn't Come Back*.)
+* **Biased data:** Data reflects how it was collected. If some groups are missing or misrepresented, predictions will be skewed. (See [*Survivorship Bias: The Planes That Didn't Come Back*](/reading/the-toolbox/survivorship-bias/).)
 
 **Understanding vs. prediction:**
-A system that predicts well without explaining anything may still be useful. But scientists usually want to know **why**, partly so they can predict what happens when things change. (See *What Makes Something an Explanation?*)
+A system that predicts well without explaining anything may still be useful. But scientists usually want to know **why**, partly so they can predict what happens when things change. (See [*What Makes Something an Explanation?*](/reading/philosophy-of-science/what-is-an-explanation/))
 
 **Theory-laden data:**
-Even choosing what to measure and how to sort it requires ideas about what matters. (See *Do We See What We Expect to See?*)
+Even choosing what to measure and how to sort it requires ideas about what matters. (See [*Do We See What We Expect to See?*](/reading/philosophy-of-science/observation-and-theory/))
 
 ### Reflection
 *Think of an app that predicts what you'll like. Does it understand you, or just notice patterns? Does the difference matter to you?*

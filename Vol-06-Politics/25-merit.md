@@ -19,7 +19,7 @@ Sounds fair. So what's the problem?
 * **Opportunity:** Good schools, safe homes and helpful connections are unequally spread. (See *Equality*.)
 * **Market luck:** Society happens to pay a lot for some skills (football, coding) and little for others (caring for the elderly).
 
-**John Rawls** argued nobody *deserves* their natural talents; they're like winning a lottery. Rewards can be justified if they benefit everyone, but not because the winners "earned" their gifts. (See *Rawls and the Veil of Ignorance*.)
+**John Rawls** argued nobody *deserves* their natural talents; they're like winning a lottery. Rewards can be justified if they benefit everyone, but not because the winners "earned" their gifts. (See [*Rawls and the Veil of Ignorance*](/reading/politics/veil-of-ignorance/).)
 
 **Michael Sandel's worry:**
 In *The Tyranny of Merit*, Sandel argues that meritocracy can make winners arrogant ("I earned all this") and losers humiliated ("I must deserve to fail"). That breeds resentment and divides societies.

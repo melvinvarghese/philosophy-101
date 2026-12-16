@@ -17,7 +17,7 @@ The answer economists eventually reached: value depends on the **next unit**, no
 * **Studying:** The first hour of revision helps a lot. The sixth hour at 2am may help very little.
 * **Eating:** The first slice of pizza is wonderful. The fifth, less so.
 * **Work and rest:** An extra hour of work might be worth less than an extra hour of sleep. (See *Opportunity Cost*.)
-* **Money:** An extra $100 matters much more to someone with little than to someone with a lot. (See *Why Should Society Help the Poor?*)
+* **Money:** An extra $100 matters much more to someone with little than to someone with a lot. (See [*Why Should Society Help the Poor?*](/reading/politics/why-help-the-poor/))
 
 **The key question:**
 Not "Is this valuable?" but **"Is one more of this worth what it costs?"**

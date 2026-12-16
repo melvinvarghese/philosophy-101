@@ -14,20 +14,20 @@ Nature can be beautiful. It can also be brutal. Predators kill prey. Parasites e
 None of this is caused by human choices. So how should we think about it?
 
 **Darwin's unease:**
-Charles Darwin wrote to a friend that he couldn't persuade himself that a benevolent and all-powerful God would have designedly created parasitic wasps that feed inside living caterpillars. (See *Darwin's Dangerous Idea*.)
+Charles Darwin wrote to a friend that he couldn't persuade himself that a benevolent and all-powerful God would have designedly created parasitic wasps that feed inside living caterpillars. (See [*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/).)
 
 **For religious believers: natural evil**
 The "problem of evil" usually focuses on human wrongdoing, explained as the cost of free will. But natural suffering is harder. Responses include:
 * Natural laws must be regular for life and choice to be possible. (See *Laws of Nature*.)
-* Suffering may lead to growth or greater goods. (See *Can Suffering Have Meaning?*)
+* Suffering may lead to growth or greater goods. (See [*Can Suffering Have Meaning?*](/reading/meaning-of-life/can-suffering-have-meaning/))
 * Our understanding is limited.
-(See *The Problem of God*.)
+(See [*The Problem of God*](/reading/metaphysics/the-problem-of-god/).)
 
 **For non-believers:**
 Without a designer, suffering isn't a puzzle about God's goodness, but nature may still look indifferent to welfare. (See *The End of the Universe*.)
 
 **Wild animal suffering:**
-Some ethicists ask whether humans should try to reduce suffering in the wild, if we ever could do so safely. Others warn that interfering with ecosystems could cause more harm. (See *Do Animals Matter Morally?*)
+Some ethicists ask whether humans should try to reduce suffering in the wild, if we ever could do so safely. Others warn that interfering with ecosystems could cause more harm. (See [*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/))
 
 **Living with it:**
 Many find meaning not in explaining suffering away, but in responding with compassion where they can. (See *Albert Schweitzer*.)

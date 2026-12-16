@@ -27,7 +27,7 @@ But what if that's backwards? What if the world is really made of **processes**,
 At the deepest level, particles look less like tiny billiard balls and more like vibrations or events in fields.
 
 **Why it matters:**
-If you're a process rather than a fixed thing, change isn't something that happens to you. It's what you are. (See *Can People Really Change?*)
+If you're a process rather than a fixed thing, change isn't something that happens to you. It's what you are. (See [*Can People Really Change?*](/reading/meaning-of-life/can-people-change/))
 
 ### Reflection
 *Think of yourself as a "happening" rather than a "thing." What changes about how you see your problems, or your future?*

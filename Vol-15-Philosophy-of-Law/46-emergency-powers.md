@@ -15,20 +15,20 @@ Can that be justified?
 
 **The case for emergency powers:**
 * **Survival:** The state must be able to act quickly to protect lives. Normal procedures may be too slow.
-* **Ancient precedent:** The Roman Republic could appoint a **dictator** for a limited term in emergencies. Cincinnatus famously gave up the power after the crisis. (See *Term Limits: How Long Should Leaders Rule?*)
+* **Ancient precedent:** The Roman Republic could appoint a **dictator** for a limited term in emergencies. Cincinnatus famously gave up the power after the crisis. (See [*Term Limits: How Long Should Leaders Rule?*](/reading/politics/term-limits/))
 
 **The dangers:**
-* **Abuse:** Leaders may declare emergencies to silence critics and stay in power. In India, the 1975–77 Emergency suspended civil liberties and jailed opposition leaders; it's often cited as a warning. (See *Power: Who Really Has It?*)
+* **Abuse:** Leaders may declare emergencies to silence critics and stay in power. In India, the 1975–77 Emergency suspended civil liberties and jailed opposition leaders; it's often cited as a warning. (See [*Power: Who Really Has It?*](/reading/politics/power/))
 * **Permanence:** "Temporary" measures can become permanent.
-* **Carl Schmitt** argued that "sovereign is he who decides on the exception," suggesting real power lies in deciding when normal law stops applying. His ideas were used to justify authoritarian rule. (See *What Is Law?*)
+* **Carl Schmitt** argued that "sovereign is he who decides on the exception," suggesting real power lies in deciding when normal law stops applying. His ideas were used to justify authoritarian rule. (See [*What Is Law?*](/reading/philosophy-of-law/what-is-law/))
 
 **Safeguards:**
 * **Time limits** and required renewal by legislatures.
 * **Judicial review:** courts can check whether measures are necessary and proportionate.
-* **Non-derogable rights:** International human rights law says some rights, like freedom from torture, can never be suspended, even in emergencies. (See *Human Rights: Where Do They Come From?*)
+* **Non-derogable rights:** International human rights law says some rights, like freedom from torture, can never be suspended, even in emergencies. (See [*Human Rights: Where Do They Come From?*](/reading/politics/human-rights/))
 
 **Lessons:**
-Constitutions are partly written for emergencies, when temptation to abandon rights is greatest. (See *What Is a Constitution For?*)
+Constitutions are partly written for emergencies, when temptation to abandon rights is greatest. (See [*What Is a Constitution For?*](/reading/philosophy-of-law/constitutions/))
 
 ### Reflection
 *In an emergency, which of your freedoms would you accept giving up temporarily? Which would you never give up?*

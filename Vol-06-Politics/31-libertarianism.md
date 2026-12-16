@@ -14,7 +14,7 @@ permalink: "/reading/politics/libertarianism/"
 **The core ideas:**
 * **Self-ownership:** You own your body, your labor, and what you make with it. (Compare *Property*.)
 * **Voluntary exchange:** Trades people freely agree to make both sides better off.
-* **Limited government:** Robert Nozick argued only a "minimal state" (police, courts, defense) can be justified. More than that violates people's rights. (See *Is Taxation Theft?*)
+* **Limited government:** Robert Nozick argued only a "minimal state" (police, courts, defense) can be justified. More than that violates people's rights. (See [*Is Taxation Theft?*](/reading/politics/is-taxation-theft/))
 * **Personal freedom:** What you do with your own life is your business, as long as you don't harm others. (See *John Stuart Mill*.)
 
 **The appeal:**
@@ -22,8 +22,8 @@ It respects people as capable adults, distrusts concentrated power, and has a st
 
 **The objections:**
 * **Unequal starting points:** Without public schools or healthcare, children born poor may never get a fair chance. (See *Equality* and *Merit*.)
-* **Market failures:** Pollution and public goods may need collective action. (See *Climate Change: Who Should Pay?*)
-* **Freedom from what?** Being free from government doesn't help much if you're dominated by an employer or landlord. (See *Freedom as Not Having a Master*.)
+* **Market failures:** Pollution and public goods may need collective action. (See [*Climate Change: Who Should Pay?*](/reading/politics/climate-justice/))
+* **Freedom from what?** Being free from government doesn't help much if you're dominated by an employer or landlord. (See [*Freedom as Not Having a Master*](/reading/politics/freedom-as-non-domination/).)
 
 **On the spectrum:**
 Many people hold partly libertarian views on some issues (speech, personal choices) and different views on others (healthcare, environment).

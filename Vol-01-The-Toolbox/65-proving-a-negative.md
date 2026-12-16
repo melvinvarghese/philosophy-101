@@ -23,16 +23,16 @@ Negatives about **specific, limited** situations are often easy to establish.
 Negatives become hard to prove when the claim is about something:
 * **Unlimited:** "There are no unicorns **anywhere** in the universe."
 * **Undetectable by definition:** "There's an invisible, silent, scentless dragon in my garage," as Carl Sagan imagined.
-(See *Is It Meaningless If You Can't Test It?*)
+(See [*Is It Meaningless If You Can't Test It?*](/reading/philosophy-of-language/verificationism/))
 
 **Absence of evidence:**
-"Absence of evidence is not evidence of absence," people say. But often it **is** evidence, if you looked carefully where the thing should show up. If an elephant were in your room, you'd notice. (See *Thinking in Probabilities: How Sure Should You Be?*)
+"Absence of evidence is not evidence of absence," people say. But often it **is** evidence, if you looked carefully where the thing should show up. If an elephant were in your room, you'd notice. (See [*Thinking in Probabilities: How Sure Should You Be?*](/reading/epistemology/thinking-in-probabilities/))
 
 **The burden of proof:**
-Usually, the person making an extraordinary positive claim must provide evidence. "You can't disprove it" isn't a reason to believe it. (See *Burden of Proof: Who Has to Prove It?*)
+Usually, the person making an extraordinary positive claim must provide evidence. "You can't disprove it" isn't a reason to believe it. (See [*Burden of Proof: Who Has to Prove It?*](/reading/the-toolbox/burden-of-proof/))
 
 **Russell's teapot:**
-Bertrand Russell imagined a tiny teapot orbiting the Sun, too small to detect. No one could disprove it, but that's no reason to believe it. (See *Bertrand Russell: The Value of Philosophy*.)
+Bertrand Russell imagined a tiny teapot orbiting the Sun, too small to detect. No one could disprove it, but that's no reason to believe it. (See [*Bertrand Russell: The Value of Philosophy*](/reading/the-moderns/bertrand-russell/).)
 
 ### Reflection
 *Has anyone asked you to disprove something before they'd give it up? Whose job was it to provide evidence?*

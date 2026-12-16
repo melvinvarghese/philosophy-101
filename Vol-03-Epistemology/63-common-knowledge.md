@@ -20,14 +20,14 @@ Philosophers and game theorists distinguish:
 * **Shared knowledge:** Everyone knows something.
 * **Common knowledge:** Everyone knows it, everyone knows that everyone knows it, everyone knows that everyone knows that everyone knows it, and so on.
 
-The child turned shared knowledge into common knowledge. Now everyone knows that everyone else sees it too. (See *Conformity: Would You Deny What You See?*)
+The child turned shared knowledge into common knowledge. Now everyone knows that everyone else sees it too. (See [*Conformity: Would You Deny What You See?*](/reading/epistemology/conformity/))
 
 **Why it matters:**
-* **Coordination:** People act together only when they're confident others will too. Protests, revolutions and bank runs depend on common knowledge. (See *Revolution: When Is It Right to Overthrow a Government?*)
-* **Public announcements:** Saying something publicly creates common knowledge, even if everyone privately knew. That's why rulers sometimes fear public speech more than private belief. (See *Free Speech: Where Is the Line?*)
-* **Social rules:** Manners, money and laws work because they're common knowledge. (See *Is Money Real?*)
+* **Coordination:** People act together only when they're confident others will too. Protests, revolutions and bank runs depend on common knowledge. (See [*Revolution: When Is It Right to Overthrow a Government?*](/reading/politics/revolution/))
+* **Public announcements:** Saying something publicly creates common knowledge, even if everyone privately knew. That's why rulers sometimes fear public speech more than private belief. (See [*Free Speech: Where Is the Line?*](/reading/politics/free-speech/))
+* **Social rules:** Manners, money and laws work because they're common knowledge. (See [*Is Money Real?*](/reading/metaphysics/social-construction/))
 
-**The philosopher David Lewis** used common knowledge to explain how **conventions**, like driving on one side of the road, arise and hold. (See *Why Is a Tree Called a 'Tree'?*)
+**The philosopher David Lewis** used common knowledge to explain how **conventions**, like driving on one side of the road, arise and hold. (See [*Why Is a Tree Called a 'Tree'?*](/reading/philosophy-of-language/signs/))
 
 **Pluralistic ignorance:**
 Sometimes everyone privately doubts a norm but thinks everyone else supports it. No one speaks up, and the norm survives. One honest voice can break the spell.

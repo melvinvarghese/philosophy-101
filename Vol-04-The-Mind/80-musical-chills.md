@@ -14,24 +14,24 @@ A choir reaches a high note. A melody suddenly changes key. A favorite song hits
 Many people experience these **musical chills** (scientists sometimes call them **frisson**). Not everyone does.
 
 **What happens in the brain:**
-A 2011 brain-imaging study by Valorie Salimpoor and colleagues found that intense musical pleasure was associated with dopamine release in reward-related brain areas, both during the peak moment and in anticipation of it. (See *Pleasure: Are All Pleasures Equal?*)
+A 2011 brain-imaging study by Valorie Salimpoor and colleagues found that intense musical pleasure was associated with dopamine release in reward-related brain areas, both during the peak moment and in anticipation of it. (See [*Pleasure: Are All Pleasures Equal?*](/reading/the-mind/pleasure/))
 
 **What triggers chills:**
 * **Surprise:** an unexpected harmony, a sudden loud entry, a new voice.
 * **Build-up and release:** tension resolving.
-* **Meaning:** songs tied to memories or deep feelings. (See *Smell and Memory: The Taste of the Past*.)
-Theorists like David Huron link this to expectation and surprise. (See *Why Do Songs Get Stuck in Your Head?*)
+* **Meaning:** songs tied to memories or deep feelings. (See [*Smell and Memory: The Taste of the Past*](/reading/the-mind/smell-and-memory/).)
+Theorists like David Huron link this to expectation and surprise. (See [*Why Do Songs Get Stuck in Your Head?*](/reading/aesthetics/earworms/))
 
 **Why might music move us physically?**
-Some researchers suggest chills echo ancient alarm or social bonding responses, triggered harmlessly by music. (See *Why Does Music Move Us?*)
+Some researchers suggest chills echo ancient alarm or social bonding responses, triggered harmlessly by music. (See [*Why Does Music Move Us?*](/reading/aesthetics/why-music-moves-us/))
 
 **Personality:**
-Some research suggests people high in "openness to experience" are more likely to experience musical chills. (See *Personality: What Makes You 'You'?*)
+Some research suggests people high in "openness to experience" are more likely to experience musical chills. (See [*Personality: What Makes You 'You'?*](/reading/the-mind/personality/))
 
 **Philosophical questions:**
-* How can mere sounds, with no words or story, create such emotion? (See *Abstract Art: A Painting of Nothing?*)
-* Are these emotions **about** something, or moods triggered by sound? (See *Moods: Feelings About Nothing in Particular*.)
-* Is the body part of how we understand art? (See *The Embodied Mind: Thinking With Your Body*.)
+* How can mere sounds, with no words or story, create such emotion? (See [*Abstract Art: A Painting of Nothing?*](/reading/aesthetics/abstract-art/))
+* Are these emotions **about** something, or moods triggered by sound? (See [*Moods: Feelings About Nothing in Particular*](/reading/the-mind/moods/).)
+* Is the body part of how we understand art? (See [*The Embodied Mind: Thinking With Your Body*](/reading/the-mind/the-embodied-mind/).)
 
 ### Reflection
 *What piece of music gives you chills? Can you pinpoint the exact moment, and why it moves you?*

@@ -27,7 +27,7 @@ Red is a relation between objects, light and viewers, like "being tasty." It's r
 **Strange facts:**
 * Some people have four types of color receptor instead of three and may see subtle differences others can't.
 * Magenta isn't in the rainbow; your brain creates it when it gets signals from both ends of the spectrum.
-* Languages divide colors differently; some have no separate word for blue and green. (See *Can You Think Without Words?*)
+* Languages divide colors differently; some have no separate word for blue and green. (See [*Can You Think Without Words?*](/reading/the-mind/thinking-without-words/))
 
 ### Reflection
 *How would you describe the color red to someone who has never seen any color? What does that tell you about where color lives?*

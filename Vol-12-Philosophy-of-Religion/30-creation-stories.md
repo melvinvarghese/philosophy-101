@@ -19,18 +19,18 @@ Every culture tells stories about how the world began.
 * **Babylonian Enuma Elish:** the world is formed from the body of a defeated sea goddess.
 
 **More than early science:**
-Creation stories answer questions science doesn't: Why does the world exist? Is it good? What is our place in it? What do we owe it? (See *Why Is There Something Rather Than Nothing?*)
+Creation stories answer questions science doesn't: Why does the world exist? Is it good? What is our place in it? What do we owe it? (See [*Why Is There Something Rather Than Nothing?*](/reading/metaphysics/something-rather-than-nothing/))
 
 **What they reveal:**
 * **Values:** Is the world made through love, struggle or play?
-* **Humans' place:** Rulers of nature, caretakers, or one creature among many? (See *Nature as a Teacher*.)
-* **Order and chaos:** Many stories describe order emerging from chaos. (See *What Is Change?*)
+* **Humans' place:** Rulers of nature, caretakers, or one creature among many? (See [*Nature as a Teacher*](/reading/meaning-of-life/nature-as-teacher/).)
+* **Order and chaos:** Many stories describe order emerging from chaos. (See [*What Is Change?*](/reading/metaphysics/what-is-change/))
 
 **How to read them:**
-Literal history, symbolic truth, or both? Traditions have debated this for centuries. (See *How Should Sacred Texts Be Read?*)
+Literal history, symbolic truth, or both? Traditions have debated this for centuries. (See [*How Should Sacred Texts Be Read?*](/reading/philosophy-of-religion/reading-sacred-texts/))
 
 **Science's creation story:**
-The Big Bang and evolution tell a scientific story of origins. Some find it as awe-inspiring as any myth. (See *Did the Universe Have a Beginning?*)
+The Big Bang and evolution tell a scientific story of origins. Some find it as awe-inspiring as any myth. (See [*Did the Universe Have a Beginning?*](/reading/metaphysics/did-the-universe-begin/))
 
 ### Reflection
 *If you had to tell a child how the world began, what story would you tell, and what values would it pass on?*

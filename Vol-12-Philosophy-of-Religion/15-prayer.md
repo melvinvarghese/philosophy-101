@@ -19,15 +19,15 @@ But a philosophical puzzle arises for many traditions: if God already knows what
 
 **Some answers:**
 * **Relationship:** Some philosophers, such as Eleonore Stump, argue God may wait to be asked in order to build a real relationship, as a parent might want a child to ask for help rather than simply giving everything unasked.
-* **Changing us:** Aquinas and others said prayer doesn't change God; it changes **us**, opening us to receive. (See *Thomas Aquinas: Faith and Reason Together*.)
+* **Changing us:** Aquinas and others said prayer doesn't change God; it changes **us**, opening us to receive. (See [*Thomas Aquinas: Faith and Reason Together*](/reading/the-ancients/thomas-aquinas/).)
 * **Participation:** Prayer might be one way God allows people to take part in shaping events.
 
 **Kinds of prayer:**
 Not all prayer is asking. Traditions include:
-* **Praise and gratitude.** (See *Gratitude: Noticing What Is Already Here*.)
+* **Praise and gratitude.** (See [*Gratitude: Noticing What Is Already Here*](/reading/meaning-of-life/gratitude/).)
 * **Confession.**
-* **Contemplation:** resting in silent awareness. (See *Meditation: What Happens When You Watch Your Mind?*)
-* **Lament:** honest complaint, as in many Psalms. (See *Grief: The Price of Love*.)
+* **Contemplation:** resting in silent awareness. (See [*Meditation: What Happens When You Watch Your Mind?*](/reading/the-mind/meditation/))
+* **Lament:** honest complaint, as in many Psalms. (See [*Grief: The Price of Love*](/reading/meaning-of-life/grief/).)
 
 **Does prayer "work"?**
 Some studies tested whether patients who were prayed for recovered faster. Large studies, such as one published in 2006, did not find benefits from intercessory prayer by strangers. Many believers reply that prayer isn't a medical treatment to be tested this way.

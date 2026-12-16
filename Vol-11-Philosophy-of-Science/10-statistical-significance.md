@@ -20,18 +20,18 @@ That probability is the **p-value**. Traditionally, if it's below 0.05 (5%), the
 
 **What it does NOT mean:**
 * **Not "important":** A tiny, meaningless effect can be "significant" in a huge study.
-* **Not "95% sure it's true":** A p-value isn't the probability the hypothesis is correct. That's a very common mistake. (See *Thinking in Probabilities: How Sure Should You Be?*)
-* **Not "proven":** One significant result can be a fluke. (See *The Replication Crisis: When Famous Findings Fail*.)
+* **Not "95% sure it's true":** A p-value isn't the probability the hypothesis is correct. That's a very common mistake. (See [*Thinking in Probabilities: How Sure Should You Be?*](/reading/epistemology/thinking-in-probabilities/))
+* **Not "proven":** One significant result can be a fluke. (See [*The Replication Crisis: When Famous Findings Fail*](/reading/epistemology/the-replication-crisis/).)
 
 **Problems with the 0.05 rule:**
 * **P-hacking:** Researchers can, often unintentionally, try many analyses until one crosses the line.
-* **The file drawer:** Studies with no significant result often go unpublished, so the published record is skewed. (See *Survivorship Bias: The Planes That Didn't Come Back*.)
+* **The file drawer:** Studies with no significant result often go unpublished, so the published record is skewed. (See [*Survivorship Bias: The Planes That Didn't Come Back*](/reading/the-toolbox/survivorship-bias/).)
 * **Black and white thinking:** A p-value of 0.049 and 0.051 are almost the same, yet one gets published.
 
 **Better questions to ask:**
 * **How big is the effect?** Not just whether it exists.
 * **Has it been replicated?**
-* **What's the base rate?** How plausible was the idea before the study? (See *Base Rates: The Number Everyone Forgets*.)
+* **What's the base rate?** How plausible was the idea before the study? (See [*Base Rates: The Number Everyone Forgets*](/reading/the-toolbox/base-rates/).)
 
 In 2016, the American Statistical Association issued a statement warning against misuse of p-values.
 

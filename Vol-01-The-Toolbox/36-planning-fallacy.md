@@ -18,7 +18,7 @@ Psychologists Daniel Kahneman and Amos Tversky called this the **planning fallac
 **Why it happens:**
 * **Best-case thinking:** We imagine the plan going smoothly and forget interruptions, mistakes and surprises. (See *Optimism Bias*.)
 * **Inside view:** We focus on the details of *this* task instead of asking how long similar tasks usually take.
-* **Unknown unknowns:** Problems we can't foresee always show up. (See *What You Don't Know You Don't Know*.)
+* **Unknown unknowns:** Problems we can't foresee always show up. (See [*What You Don't Know You Don't Know*](/reading/epistemology/unknown-unknowns/).)
 
 **How to plan better:**
 1. **Take the outside view:** How long did similar tasks take, for you or others? Start there.

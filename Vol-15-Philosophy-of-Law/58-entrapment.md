@@ -23,19 +23,19 @@ Many legal systems allow the first and treat the second as unfair.
 
 **Why it's troubling:**
 * **The state's role:** Police are supposed to prevent crime, not create it.
-* **Everyone has a breaking point:** With enough pressure, many people might give in. Is that guilt, or just being human? (See *Weakness of Will: Why Do We Do What We Know Is Wrong?*)
-* **Targeting:** Stings can fall unfairly on the poor or minorities. (See *What Makes Discrimination Wrong?*)
+* **Everyone has a breaking point:** With enough pressure, many people might give in. Is that guilt, or just being human? (See [*Weakness of Will: Why Do We Do What We Know Is Wrong?*](/reading/the-mind/weakness-of-will/))
+* **Targeting:** Stings can fall unfairly on the poor or minorities. (See [*What Makes Discrimination Wrong?*](/reading/philosophy-of-law/discrimination-law/))
 
 **The other side:**
 * **Hidden crimes:** Bribery, trafficking and drug deals rarely have complaining victims. Stings may be the only way to catch them.
-* **Choice still matters:** The person did choose. Temptation doesn't erase responsibility. (See *Blame: When Is Someone Really Responsible?*)
+* **Choice still matters:** The person did choose. Temptation doesn't erase responsibility. (See [*Blame: When Is Someone Really Responsible?*](/reading/ethics/blame/))
 
 **How courts decide:**
 * Some focus on the **person:** Were they already inclined to commit the crime?
 * Others focus on the **police:** Would their conduct have tempted an ordinary law-abiding person?
 
 **Sting journalism:**
-Reporters sometimes use hidden cameras and offers of bribes to expose corruption. The same question applies: are they revealing wrongdoing, or provoking it? (See *Ends and Means: Can a Good Goal Justify Anything?*)
+Reporters sometimes use hidden cameras and offers of bribes to expose corruption. The same question applies: are they revealing wrongdoing, or provoking it? (See [*Ends and Means: Can a Good Goal Justify Anything?*](/reading/ethics/ends-and-means/))
 
 ### Reflection
 *If someone offered you a large bribe again and again, kindly and persistently, would refusing get easier or harder? What does that say about guilt?*

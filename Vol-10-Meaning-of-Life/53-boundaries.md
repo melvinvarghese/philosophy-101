@@ -25,12 +25,12 @@ Time and energy are limited. Agreeing to one thing means giving up something els
 Boundaries are limits you set on what you'll do, accept or give. They're not walls to keep people out, but lines that make healthy relationships possible.
 
 **Philosophical angles:**
-* **Duties to yourself:** Kant thought we have duties to respect ourselves, not just others. (See *Do You Have Duties to Yourself?*)
-* **Care that lasts:** Care ethicists note that caregivers who never set limits can burn out, helping no one. (See *The Ethics of Care*.)
+* **Duties to yourself:** Kant thought we have duties to respect ourselves, not just others. (See [*Do You Have Duties to Yourself?*](/reading/ethics/duties-to-yourself/))
+* **Care that lasts:** Care ethicists note that caregivers who never set limits can burn out, helping no one. (See [*The Ethics of Care*](/reading/ethics/ethics-of-care/).)
 * **The Stoics:** Focus on what's yours to control: your own choices, not others' reactions. (See *Stoicism*.)
 
 **Saying no kindly:**
-"Thank you for asking. I can't take this on right now." Honesty with warmth. (See *Brutal Honesty or Kind Tact?*)
+"Thank you for asking. I can't take this on right now." Honesty with warmth. (See [*Brutal Honesty or Kind Tact?*](/reading/ethics/honesty-and-tact/))
 
 **Saying yes wholeheartedly:**
 When you're free to say no, your yes means more.

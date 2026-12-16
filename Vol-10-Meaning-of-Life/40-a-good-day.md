@@ -16,10 +16,10 @@ A life is made of days. As the writer Annie Dillard put it, how we spend our day
 **Ingredients people often mention:**
 * **Connection:** time with someone you care about. (See *Community* and *Aristotle on Friendship*.)
 * **Absorption:** doing something challenging enough to lose yourself in. (See *Flow*.)
-* **Usefulness:** helping someone or making something. (See *Is Meaning Found in Helping Others?*)
-* **Movement and nature:** a walk, sunlight, fresh air. (See *Is Nature Beautiful Without Us?*)
-* **Presence:** actually being there for the moments. (See *Living in the Present*.)
-* **A small pleasure, noticed:** good food, music, a joke. (See *Meaning in Small Things*.)
+* **Usefulness:** helping someone or making something. (See [*Is Meaning Found in Helping Others?*](/reading/meaning-of-life/helping-others/))
+* **Movement and nature:** a walk, sunlight, fresh air. (See [*Is Nature Beautiful Without Us?*](/reading/aesthetics/beauty-of-nature/))
+* **Presence:** actually being there for the moments. (See [*Living in the Present*](/reading/meaning-of-life/living-in-the-present/).)
+* **A small pleasure, noticed:** good food, music, a joke. (See [*Meaning in Small Things*](/reading/meaning-of-life/small-things/).)
 * **Rest:** ending the day not completely depleted.
 
 **What philosophers would add:**

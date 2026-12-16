@@ -26,7 +26,7 @@ The **rule of law** is the idea that everyone, including those in power, must fo
 * Modern constitutions and international human rights law build on these ideas. (See *Human Rights*.)
 
 **Why it matters:**
-Without the rule of law, freedom depends on the goodwill of whoever holds power. (See *Freedom as Not Having a Master*.)
+Without the rule of law, freedom depends on the goodwill of whoever holds power. (See [*Freedom as Not Having a Master*](/reading/politics/freedom-as-non-domination/).)
 
 **Limits:**
 The rule of law can enforce unjust laws too. That's why it's usually paired with ideas of rights and justice. (See *Civil Disobedience* and *Antigone*.)

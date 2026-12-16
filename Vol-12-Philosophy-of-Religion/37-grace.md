@@ -14,7 +14,7 @@ School, work and sport teach that you get what you earn. Effort leads to reward.
 **Grace** describes something different: a gift freely given, not deserved or earned.
 
 **In Christianity:**
-Many Christian traditions teach that salvation comes by God's grace, not human merit. Paul wrote of being saved by grace through faith, "not by works." Augustine emphasized human dependence on grace; Martin Luther made it central to the Reformation. (See *Augustine: Confessions of a Restless Heart*.)
+Many Christian traditions teach that salvation comes by God's grace, not human merit. Paul wrote of being saved by grace through faith, "not by works." Augustine emphasized human dependence on grace; Martin Luther made it central to the Reformation. (See [*Augustine: Confessions of a Restless Heart*](/reading/the-ancients/augustine/).)
 
 **In other traditions:**
 * **Hindu devotional (bhakti)** traditions speak of divine grace (prasada or kripa) reaching devotees.
@@ -22,15 +22,15 @@ Many Christian traditions teach that salvation comes by God's grace, not human m
 * **Islam** speaks of God's mercy as greater than anything humans can earn.
 
 **Philosophical puzzles:**
-* **Fairness:** If grace isn't earned, why do some receive it and not others? (See *Fairness: I Cut, You Choose*.)
-* **Freedom:** If grace transforms us, are we still free? Theologians have debated this for centuries. (See *Free Will: Do You Have a Choice?*)
+* **Fairness:** If grace isn't earned, why do some receive it and not others? (See [*Fairness: I Cut, You Choose*](/reading/ethics/fairness/).)
+* **Freedom:** If grace transforms us, are we still free? Theologians have debated this for centuries. (See [*Free Will: Do You Have a Choice?*](/reading/metaphysics/determinism-vs-free-will/))
 * **Motivation:** If you can't earn grace, why try to be good? Many answer: goodness becomes a response of gratitude, not a payment.
 
 **Everyday grace:**
-Even outside religion, many people recognize grace: being forgiven when you didn't deserve it, receiving love you didn't earn, a lucky break you did nothing to cause. (See *Mercy: Can Justice Ever Be Too Strict?* and *Is There Such a Thing as a Free Gift?*)
+Even outside religion, many people recognize grace: being forgiven when you didn't deserve it, receiving love you didn't earn, a lucky break you did nothing to cause. (See [*Mercy: Can Justice Ever Be Too Strict?*](/reading/philosophy-of-law/mercy-and-pardons/) and [*Is There Such a Thing as a Free Gift?*](/reading/ethics/gifts/))
 
 **Humility and gratitude:**
-Recognizing grace can soften pride. Much of what we have, including our talents and opportunities, we didn't earn. (See *Merit: Do People Deserve What They Earn?*)
+Recognizing grace can soften pride. Much of what we have, including our talents and opportunities, we didn't earn. (See [*Merit: Do People Deserve What They Earn?*](/reading/politics/merit/))
 
 ### Reflection
 *What's something good in your life that you didn't earn? How does recognizing it change how you see yourself and others?*

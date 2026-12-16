@@ -25,7 +25,7 @@ In early industrial factories, Marx saw people doing repetitive tasks for long h
 Hegel saw history driven by ideas. Marx turned this around: history is driven by how people produce and organize material life. (See *Hegel*.)
 
 **Why read Marx today?**
-Whatever you think of his political predictions or the regimes that later claimed his name, his description of alienation still resonates with many people who feel their work has no meaning. (See *Does Your Work Need to Mean Something?*)
+Whatever you think of his political predictions or the regimes that later claimed his name, his description of alienation still resonates with many people who feel their work has no meaning. (See [*Does Your Work Need to Mean Something?*](/reading/meaning-of-life/meaningful-work/))
 
 ### Reflection
 *When does your work, schoolwork or daily routine feel like an expression of you? When does it feel like someone else's?*

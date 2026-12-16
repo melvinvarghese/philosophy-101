@@ -14,10 +14,10 @@ Move into an empty room, and within days you'll start adding things: a picture, 
 Humans have decorated their spaces since cave paintings. Why?
 
 **Decoration as identity:**
-What you put on your walls says something about who you are, or who you want to be. A home can be a self-portrait. (See *Are You the Same Person Everywhere?*)
+What you put on your walls says something about who you are, or who you want to be. A home can be a self-portrait. (See [*Are You the Same Person Everywhere?*](/reading/the-mind/many-selves/))
 
 **Decoration as memory:**
-Souvenirs, gifts and photos keep important people and moments present. (See *Nostalgia* and *Why Do We Collect Things?*)
+Souvenirs, gifts and photos keep important people and moments present. (See *Nostalgia* and [*Why Do We Collect Things?*](/reading/aesthetics/why-we-collect/))
 
 **Decoration as comfort:**
 Familiar, chosen objects make a space feel safe and yours. (See *Belonging*.)
@@ -25,10 +25,10 @@ Familiar, chosen objects make a space feel safe and yours. (See *Belonging*.)
 **The debate about ornament:**
 * In 1908, architect Adolf Loos wrote an essay attacking ornament as wasteful and backward. Modernist design followed: clean lines, bare walls. (See *Architecture*.)
 * Others argued that ornament is a deep human need, and that bare, minimalist spaces can feel cold and alienating.
-* Today, minimalism and "more is more" maximalism both have passionate fans. (See *How Much Is Enough?*)
+* Today, minimalism and "more is more" maximalism both have passionate fans. (See [*How Much Is Enough?*](/reading/meaning-of-life/enough/))
 
 **Everyday aesthetics:**
-Philosopher Yuriko Saito and others argue aesthetics isn't only about museums and concerts. Arranging a room, setting a table or choosing clothes are aesthetic acts, and they shape daily life more than any gallery visit. (See *Is Fashion Art?*)
+Philosopher Yuriko Saito and others argue aesthetics isn't only about museums and concerts. Arranging a room, setting a table or choosing clothes are aesthetic acts, and they shape daily life more than any gallery visit. (See [*Is Fashion Art?*](/reading/aesthetics/is-fashion-art/))
 
 ### Reflection
 *What is one object in your home that you'd save in a fire (after people and pets)? What does it say about you?*

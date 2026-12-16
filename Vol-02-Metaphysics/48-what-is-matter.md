@@ -29,11 +29,11 @@ Matter is made of tiny indivisible particles. (See *Democritus*.)
 Electromagnetic forces between particles push back against your hand. "Solidity" is a result of forces, not little hard balls.
 
 **Eddington's two tables:**
-Physicist Arthur Eddington wrote about having "two tables": the familiar solid one, and the scientific one, mostly empty space. Which is the real table? Perhaps both are true descriptions at different levels. (See *Emergence* and *The Map Is Not the Territory*.)
+Physicist Arthur Eddington wrote about having "two tables": the familiar solid one, and the scientific one, mostly empty space. Which is the real table? Perhaps both are true descriptions at different levels. (See *Emergence* and [*The Map Is Not the Territory*](/reading/the-toolbox/map-and-territory/).)
 
 **Philosophical questions:**
 * If matter is mostly fields and forces, is "materialism" still the right word? (See *Materialism vs. Dualism*.)
-* Do we know matter's inner nature, or only how it behaves? Russell thought physics tells us only structure, not what matter is in itself. (See *Is Everything Made of Information?*)
+* Do we know matter's inner nature, or only how it behaves? Russell thought physics tells us only structure, not what matter is in itself. (See [*Is Everything Made of Information?*](/reading/metaphysics/is-everything-information/))
 
 ### Reflection
 *Look at your hand. Knowing it's made of mostly empty space and fields, does it feel any less real? Why or why not?*

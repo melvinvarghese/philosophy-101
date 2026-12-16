@@ -15,8 +15,8 @@ In 1859, Charles Darwin published *On the Origin of Species*. It was a work of b
 Living things vary. Some variations help survival and reproduction. Those get passed on more often. Over vast stretches of time, this **natural selection** can produce eyes, wings and brains, with no designer planning them.
 
 **What it shook:**
-* **Design:** For centuries, the complexity of living things was a leading argument for a designer. Darwin showed how design-like order could arise without one. (See *Aristotle: What Is It For?*)
-* **Human specialness:** Humans became part of the animal family, not set apart from it. This raised new questions about animal minds and moral status. (See *Do Animals Matter Morally?*)
+* **Design:** For centuries, the complexity of living things was a leading argument for a designer. Darwin showed how design-like order could arise without one. (See [*Aristotle: What Is It For?*](/reading/the-ancients/aristotle-purpose/))
+* **Human specialness:** Humans became part of the animal family, not set apart from it. This raised new questions about animal minds and moral status. (See [*Do Animals Matter Morally?*](/reading/ethics/do-animals-matter/))
 * **Fixed essences:** Species aren't eternal types; they change.
 
 **New questions it raised:**

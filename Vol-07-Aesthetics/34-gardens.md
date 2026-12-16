@@ -19,7 +19,7 @@ A painting is made by a person. A mountain is made by nature. A **garden** is so
 * **Chinese scholar gardens:** winding paths, rocks and pavilions creating miniature landscapes.
 
 **What makes gardens special as art:**
-* **They're never finished.** Seasons change, plants grow and die. The gardener collaborates with time. (See *Dance: The Art That Disappears*.)
+* **They're never finished.** Seasons change, plants grow and die. The gardener collaborates with time. (See [*Dance: The Art That Disappears*](/reading/aesthetics/dance/).)
 * **All the senses:** smell, sound, touch, even taste.
 * **Living inside them:** You don't just look at a garden; you walk through it. (Compare *Architecture*.)
 

@@ -33,7 +33,7 @@ For big, hard-to-reverse decisions (a medical treatment, a home, a life partner)
 Decide your standards first. Take the first option that meets them. Then stop looking.
 
 **Philosophy connection:**
-The Stoics and Epicureans would recognize this: wanting "the best" of everything is a recipe for restlessness. (See *How Much Is Enough?*)
+The Stoics and Epicureans would recognize this: wanting "the best" of everything is a recipe for restlessness. (See [*How Much Is Enough?*](/reading/meaning-of-life/enough/))
 
 ### Reflection
 *What is one choice you've been agonizing over? What would "good enough" look like, and could you choose it today?*

@@ -26,8 +26,8 @@ Our sense of danger is not a good guide to actual danger.
 * **Consider the risk of doing nothing:** Avoiding one risk often means accepting another.
 
 **Philosophy and risk:**
-* Is it fair to impose risks on others without their consent? (See *What Do We Owe Future Generations?*)
-* When harms could be irreversible, should we be extra cautious? (See *Should We Build It Just Because We Can?*)
+* Is it fair to impose risks on others without their consent? (See [*What Do We Owe Future Generations?*](/reading/ethics/future-generations/))
+* When harms could be irreversible, should we be extra cautious? (See [*Should We Build It Just Because We Can?*](/reading/ethics/ethics-of-technology/))
 
 ### Reflection
 *What risk do you worry about most? What risk do you take every day without thinking? Which is actually more dangerous?*

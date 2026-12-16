@@ -26,7 +26,7 @@ Most people are pulled too far one way or the other. (Compare *Are Emotions Smar
 Beauty, Schiller argued, brings the two together. When we experience beauty or create art, feeling and reason work in harmony. He called this the **play drive**: "Man is only fully a human being when he plays." (See *Play*.)
 
 **Aesthetic education:**
-In *On the Aesthetic Education of Man* (1795), he argued that art and beauty should educate people's whole character, preparing them for real freedom. (See *Does Art Make Us Better People?*)
+In *On the Aesthetic Education of Man* (1795), he argued that art and beauty should educate people's whole character, preparing them for real freedom. (See [*Does Art Make Us Better People?*](/reading/aesthetics/does-art-make-us-better/))
 
 **Kant and beyond:**
 Schiller built on Kant's aesthetics but wanted beauty to have practical, political importance. (See *Kant's Ethics*.)

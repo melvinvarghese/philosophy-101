@@ -22,7 +22,7 @@ When a result is partly due to luck, an extreme result is often followed by a mo
 Daniel Kahneman described flight instructors who believed praise made pilots worse and criticism made them better. After a great landing, praised pilots usually did worse next time; after a terrible one, criticized pilots usually improved. But the change was mostly regression to the mean, not the instructors' words.
 
 **Where it fools us:**
-* **Treatments:** People often try remedies when they feel worst; they'd likely improve anyway. (See *Correlation Is Not Causation*.)
+* **Treatments:** People often try remedies when they feel worst; they'd likely improve anyway. (See [*Correlation Is Not Causation*](/reading/the-toolbox/correlation-and-causation/).)
 * **Sports and business:** "Hot streaks" and "slumps" often fade naturally.
 * **Rewards and punishments:** We may wrongly conclude that harshness works and praise backfires.
 

@@ -14,12 +14,12 @@ In 1849, the young writer Fyodor Dostoevsky (1821–1881) was arrested for belon
 He became one of the greatest novelists, and his novels are full of philosophy.
 
 **Philosophy through characters:**
-Rather than writing treatises, Dostoevsky let characters argue with full force, sometimes making the views he opposed sound most convincing. (See *Can Fiction Teach You Truth?*)
+Rather than writing treatises, Dostoevsky let characters argue with full force, sometimes making the views he opposed sound most convincing. (See [*Can Fiction Teach You Truth?*](/reading/epistemology/can-fiction-teach-truth/))
 
 **Big themes:**
-* **Freedom:** In *Notes from Underground*, the narrator insists humans will act against their own interest just to prove they're free, not piano keys played by laws of nature. (See *Free Will: Do You Have a Choice?*)
+* **Freedom:** In *Notes from Underground*, the narrator insists humans will act against their own interest just to prove they're free, not piano keys played by laws of nature. (See [*Free Will: Do You Have a Choice?*](/reading/metaphysics/determinism-vs-free-will/))
 * **Crime and conscience:** In *Crime and Punishment*, Raskolnikov murders, believing extraordinary people may break moral rules. Guilt tears him apart. (See *Ends and Means*.)
-* **Suffering and God:** In *The Brothers Karamazov*, Ivan argues that no future harmony could justify the suffering of innocent children. He doesn't deny God; he "returns the ticket." (See *The Problem of Evil*.)
+* **Suffering and God:** In *The Brothers Karamazov*, Ivan argues that no future harmony could justify the suffering of innocent children. He doesn't deny God; he "returns the ticket." (See [*The Problem of Evil*](/reading/philosophy-of-religion/the-problem-of-evil/).)
 
 **The Grand Inquisitor:**
 Ivan tells a story: Christ returns during the Spanish Inquisition and is arrested. The Inquisitor argues that people don't want freedom; they want bread, miracles and authority. Christ answers only with a kiss. The story is still debated as a meditation on freedom and power.

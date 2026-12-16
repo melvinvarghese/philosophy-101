@@ -22,7 +22,7 @@ Psychologist Tali Sharot estimates that a large majority of people show some opt
 * **Evolution:** Taking a chance on hunting, exploring or building may have paid off more often for the hopeful.
 
 **The costs:**
-* Underestimating risks: not saving, not wearing a seatbelt. (See *Thinking Clearly About Risk*.)
+* Underestimating risks: not saving, not wearing a seatbelt. (See [*Thinking Clearly About Risk*](/reading/the-toolbox/thinking-about-risk/).)
 * Planning fallacy: projects almost always take longer than we expect.
 * Surprise and despair when bad things do happen.
 

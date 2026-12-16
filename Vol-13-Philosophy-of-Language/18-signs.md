@@ -32,10 +32,10 @@ The philosopher Charles Sanders Peirce distinguished:
 * **Icons:** resemble what they represent (a portrait).
 * **Indexes:** are caused by or connected to it (smoke means fire).
 * **Symbols:** linked by convention (most words, a red traffic light).
-(See *Charles Sanders Peirce: How to Make Our Ideas Clear*.)
+(See [*Charles Sanders Peirce: How to Make Our Ideas Clear*](/reading/the-moderns/charles-sanders-peirce/).)
 
 **Why it matters:**
-If meaning is conventional, it can change, and differs between communities. (See *Does Language Shape Thought?*)
+If meaning is conventional, it can change, and differs between communities. (See [*Does Language Shape Thought?*](/reading/philosophy-of-language/language-and-thought/))
 
 ### Reflection
 *Try inventing a new word for something you use every day. Why does it feel strange, even though "real" words are just as arbitrary?*

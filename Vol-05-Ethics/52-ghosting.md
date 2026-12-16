@@ -29,7 +29,7 @@ It's common. Is it wrong?
 * **Very brief contact:** A couple of messages may not create much obligation.
 
 **A better way:**
-A short, honest, kind message is often enough: "I've enjoyed talking, but I don't think this is right for me. I wish you well." It takes a little courage, and spares someone a lot of wondering. (See *Brutal Honesty or Kind Tact?*)
+A short, honest, kind message is often enough: "I've enjoyed talking, but I don't think this is right for me. I wish you well." It takes a little courage, and spares someone a lot of wondering. (See [*Brutal Honesty or Kind Tact?*](/reading/ethics/honesty-and-tact/))
 
 **The golden rule test:**
 How would you want to be treated if you were on the other side? (See *Confucius*.)

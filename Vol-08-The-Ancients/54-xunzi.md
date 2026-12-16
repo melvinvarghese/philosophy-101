@@ -19,12 +19,12 @@ Xunzi (around 310–235 BCE) was a Confucian philosopher in ancient China. He's 
 For Xunzi, goodness is the result of **deliberate effort**, like a craft. He compared people to warped wood that must be straightened with steam and a press, or metal that must be sharpened on a whetstone.
 
 **The tools of transformation:**
-* **Learning:** His essay "Encouraging Learning" opens with the idea that learning must never stop. (See *The Joy of Being a Beginner*.)
+* **Learning:** His essay "Encouraging Learning" opens with the idea that learning must never stop. (See [*The Joy of Being a Beginner*](/reading/meaning-of-life/being-a-beginner/).)
 * **Ritual (li):** Shared customs and ceremonies shape our desires and help people live together without conflict. (See *Rituals*.)
 * **Teachers:** We need good models to imitate. (See *Mentors*.)
 
 **Not so pessimistic:**
-Xunzi believed **anyone** could become a sage through effort. His view is actually hopeful: we're not stuck with our starting point. (See *Can People Really Change?*)
+Xunzi believed **anyone** could become a sage through effort. His view is actually hopeful: we're not stuck with our starting point. (See [*Can People Really Change?*](/reading/meaning-of-life/can-people-change/))
 
 **Nature, not heaven:**
 He also argued that heaven (tian) is simply the natural order, not a god that rewards or punishes. Good or bad fortune comes from how we act. (Compare *Confucius*.)

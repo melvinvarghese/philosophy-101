@@ -18,21 +18,21 @@ What might we be losing?
 * The writer Richard Louv coined the phrase **nature-deficit disorder**, not a medical diagnosis but a description of what he saw as costs of children's disconnection from nature.
 
 **Attention restoration:**
-Psychologists Rachel and Stephen Kaplan proposed that natural settings restore our capacity for focused attention, which screens and busy streets drain. (See *Attention: Your Most Precious Resource*.)
+Psychologists Rachel and Stephen Kaplan proposed that natural settings restore our capacity for focused attention, which screens and busy streets drain. (See [*Attention: Your Most Precious Resource*](/reading/the-mind/attention/).)
 
 **Philosophical voices:**
-* **Thoreau** went to the woods to live deliberately. (See *Henry David Thoreau: Living Deliberately*.)
-* **Rachel Carson** urged children's sense of wonder be nurtured through nature. (See *Rachel Carson: The Web of Life*.)
-* **Heidegger** worried technology turns nature into a resource rather than something to dwell with. (See *Heidegger: When Everything Becomes a Resource*.)
+* **Thoreau** went to the woods to live deliberately. (See [*Henry David Thoreau: Living Deliberately*](/reading/the-moderns/thoreau/).)
+* **Rachel Carson** urged children's sense of wonder be nurtured through nature. (See [*Rachel Carson: The Web of Life*](/reading/the-moderns/rachel-carson/).)
+* **Heidegger** worried technology turns nature into a resource rather than something to dwell with. (See [*Heidegger: When Everything Becomes a Resource*](/reading/philosophy-of-technology/heidegger-on-technology/).)
 
 **Technology isn't only the problem:**
-Apps help people identify birds and plants, documentaries inspire love of wildlife, and online communities organize conservation. (See *Are Tools Neutral?*)
+Apps help people identify birds and plants, documentaries inspire love of wildlife, and online communities organize conservation. (See [*Are Tools Neutral?*](/reading/philosophy-of-technology/are-tools-neutral/))
 
 **Justice:**
-Access to parks and green space is unequal; poorer neighborhoods often have less. (See *What Makes a Good City?*)
+Access to parks and green space is unequal; poorer neighborhoods often have less. (See [*What Makes a Good City?*](/reading/politics/what-makes-a-good-city/))
 
 **A practice:**
-Spend ten minutes outside without your phone. Notice what you see, hear and smell. (See *Nature as a Teacher*.)
+Spend ten minutes outside without your phone. Notice what you see, hear and smell. (See [*Nature as a Teacher*](/reading/meaning-of-life/nature-as-teacher/).)
 
 ### Reflection
 *When did you last spend time in nature without a screen? How did you feel afterwards?*

@@ -26,13 +26,13 @@ In 2018, a scientist in China announced he had edited the genes of twin girls to
 
 **Concerns:**
 * **Safety:** Edits might have unintended effects, passed down generations.
-* **Consent:** Future people can't agree to changes made to them. (See *What Do We Owe Future Generations?*)
-* **Designer babies:** Editing for height, intelligence or looks could deepen inequality. (See *Transhumanism: Should We Upgrade Humans?*)
+* **Consent:** Future people can't agree to changes made to them. (See [*What Do We Owe Future Generations?*](/reading/ethics/future-generations/))
+* **Designer babies:** Editing for height, intelligence or looks could deepen inequality. (See [*Transhumanism: Should We Upgrade Humans?*](/reading/philosophy-of-technology/transhumanism/))
 * **Disability:** Some disability advocates worry editing implies certain lives aren't worth living.
 * **Treatment vs. enhancement:** Where does curing end and improving begin?
 
 **The bigger question:**
-Should humans take control of their own evolution? Or is there wisdom in accepting what we're given? (See *Should We Build It Just Because We Can?*)
+Should humans take control of their own evolution? Or is there wisdom in accepting what we're given? (See [*Should We Build It Just Because We Can?*](/reading/ethics/ethics-of-technology/))
 
 ### Reflection
 *If you could prevent your future child from inheriting a serious disease, would you? Where would you draw the line?*

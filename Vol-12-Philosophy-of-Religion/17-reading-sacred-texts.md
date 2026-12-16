@@ -20,7 +20,7 @@ But texts must be **interpreted**. And interpretation is never simple.
 * **Tradition-guided:** Many communities read texts through centuries of commentary and teaching. In Judaism, the Talmud records generations of debate about the Torah.
 
 **Augustine's advice:**
-Augustine warned against interpreting scripture in ways that contradict what's clearly known about the natural world, as this would make the faith look foolish to outsiders. (See *Augustine: Confessions of a Restless Heart*.)
+Augustine warned against interpreting scripture in ways that contradict what's clearly known about the natural world, as this would make the faith look foolish to outsiders. (See [*Augustine: Confessions of a Restless Heart*](/reading/the-ancients/augustine/).)
 
 **Hermeneutics:**
 The study of interpretation is called **hermeneutics**, after Hermes, the messenger god. Philosophers like Hans-Georg Gadamer argued that every reader brings their own "horizon" of assumptions; understanding happens when horizons meet.
@@ -28,10 +28,10 @@ The study of interpretation is called **hermeneutics**, after Hermes, the messen
 **Hard questions:**
 * What should readers do with passages that seem to approve violence or inequality?
 * Who has authority to interpret: scholars, religious leaders, every individual?
-* Can a text mean something its authors never intended? (See *Can You Separate the Art from the Artist?*)
+* Can a text mean something its authors never intended? (See [*Can You Separate the Art from the Artist?*](/reading/aesthetics/art-and-the-artist/))
 
 **Beyond religion:**
-The same questions apply to constitutions, poems and laws. (See *How Should Judges Read the Law?*)
+The same questions apply to constitutions, poems and laws. (See [*How Should Judges Read the Law?*](/reading/philosophy-of-law/how-judges-read-the-law/))
 
 ### Reflection
 *Is there a text, religious or not, that you've read differently at different stages of life? What changed: the text or you?*

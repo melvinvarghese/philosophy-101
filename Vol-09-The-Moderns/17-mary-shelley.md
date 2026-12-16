@@ -20,8 +20,8 @@ The creature is not born evil. It is gentle and eager to learn. It teaches itsel
 
 **The big questions:**
 * **Responsibility:** What does a creator owe to what it creates? Victor's real failure isn't making life; it's abandoning it.
-* **Nature or nurture:** The creature says, "I was benevolent and good; misery made me a fiend." (See *Can People Really Change?*)
-* **Science and ambition:** Should we pursue knowledge without thinking about consequences? (See *Should We Build It Just Because We Can?*)
+* **Nature or nurture:** The creature says, "I was benevolent and good; misery made me a fiend." (See [*Can People Really Change?*](/reading/meaning-of-life/can-people-change/))
+* **Science and ambition:** Should we pursue knowledge without thinking about consequences? (See [*Should We Build It Just Because We Can?*](/reading/ethics/ethics-of-technology/))
 * **Who is the real monster?**
 
 **Why it matters now:**

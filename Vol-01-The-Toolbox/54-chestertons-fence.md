@@ -31,7 +31,7 @@ It's not "never change anything." Many fences really are useless, or were built 
 3. If you still find no good reason, remove it, carefully, and watch what happens. (See *And Then What?*)
 
 **The opposite mistake:**
-Keeping every fence forever, just because it's old. (See the appeal to tradition in *Logical Fallacies*.)
+Keeping every fence forever, just because it's old. (See the appeal to tradition in [*Logical Fallacies*](/reading/the-toolbox/logical-fallacies/).)
 
 ### Reflection
 *What rule or habit in your life have you wanted to get rid of? Do you know why it started?*

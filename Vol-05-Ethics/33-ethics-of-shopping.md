@@ -25,7 +25,7 @@ When you buy it, are you responsible?
 * **Fairness:** Ethical products often cost more; not everyone can afford them.
 
 **A middle path:**
-* Buy less, and keep things longer. (See *How Much Is Enough?*)
+* Buy less, and keep things longer. (See [*How Much Is Enough?*](/reading/meaning-of-life/enough/))
 * Where you can, choose better options for things you buy often.
 * Support policies and organizations that change systems, not just your own basket.
 * Don't let perfection stop you from doing something.

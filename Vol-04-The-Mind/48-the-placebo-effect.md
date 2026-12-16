@@ -12,7 +12,7 @@ permalink: "/reading/the-mind/the-placebo-effect/"
 In medical trials, some patients get a real drug and others a **placebo**: a pill with no active ingredient. Surprisingly, people taking the placebo often report feeling better too.
 
 **What placebos can (and can't) do:**
-* Placebo effects seem strongest for symptoms like **pain**, nausea and fatigue, which are shaped by how the brain processes signals. (See *Pain: Is It All in Your Head?*)
+* Placebo effects seem strongest for symptoms like **pain**, nausea and fatigue, which are shaped by how the brain processes signals. (See [*Pain: Is It All in Your Head?*](/reading/the-mind/pain/))
 * They generally don't shrink tumors or cure infections.
 * Some of the "placebo effect" may also be natural recovery or regression to the mean. (See *Regression to the Mean*.)
 
@@ -24,11 +24,11 @@ In medical trials, some patients get a real drug and others a **placebo**: a pil
 The reverse happens too: expecting side effects can make people experience them.
 
 **What it reveals:**
-* **Mind and body are intertwined:** Expectations, meaning and trust affect physical experience. (See *Can Thoughts Move Matter?*)
-* **The power of care:** The ritual of treatment, a caring doctor, and hope may matter more than we assumed. (See *The Ethics of Care*.)
+* **Mind and body are intertwined:** Expectations, meaning and trust affect physical experience. (See [*Can Thoughts Move Matter?*](/reading/metaphysics/mental-causation/))
+* **The power of care:** The ritual of treatment, a caring doctor, and hope may matter more than we assumed. (See [*The Ethics of Care*](/reading/ethics/ethics-of-care/).)
 
 **The ethical puzzle:**
-Is it okay for a doctor to give a placebo without telling the patient? That would be deception, which conflicts with consent. (See *Consent* and *Is Lying Ever Okay?*)
+Is it okay for a doctor to give a placebo without telling the patient? That would be deception, which conflicts with consent. (See *Consent* and [*Is Lying Ever Okay?*](/reading/ethics/is-lying-ever-okay/))
 
 ### Reflection
 *Have you ever felt better just because you expected to? What does that suggest about the power of your own beliefs?*

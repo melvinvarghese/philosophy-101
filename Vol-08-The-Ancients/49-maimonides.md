@@ -18,13 +18,13 @@ He wrote this famous book for a student who was confused: he had studied philoso
 When scripture describes God with a hand, a face or emotions, Maimonides argued, it speaks in human terms to be understood. These words shouldn't be taken literally. (Compare *Averroes*.)
 
 **Speaking about God:**
-He argued we can't truly say what God *is*, only what God *is not*. (See *Can We Describe the Indescribable?*)
+He argued we can't truly say what God *is*, only what God *is not*. (See [*Can We Describe the Indescribable?*](/reading/metaphysics/negative-theology/))
 
 **Ethics and the middle path:**
 Like Aristotle, he taught that good character usually lies in a balanced middle between extremes. (See *Virtue Ethics*.)
 
 **Eight levels of charity:**
-In his law code, he ranked forms of giving. The highest is helping someone become self-sufficient, for example with a loan, a partnership or a job, so they no longer need charity. (See *Why Should Society Help the Poor?*)
+In his law code, he ranked forms of giving. The highest is helping someone become self-sufficient, for example with a loan, a partnership or a job, so they no longer need charity. (See [*Why Should Society Help the Poor?*](/reading/politics/why-help-the-poor/))
 
 **His legacy:**
 He influenced Aquinas and many Christian and Muslim thinkers, as well as Jewish thought ever since. (See *Thomas Aquinas*.)

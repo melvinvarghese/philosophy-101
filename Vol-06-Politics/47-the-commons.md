@@ -28,7 +28,7 @@ In 2009, she became the first woman to win the Nobel Prize in Economics.
 
 **Why it matters:**
 * It shows that people are not only selfish competitors; they can cooperate and build trust. (See *Anarchism* and *Community*.)
-* Today's biggest commons, like the atmosphere and oceans, face the same challenge on a global scale. (See *Climate Change: Who Should Pay?*)
+* Today's biggest commons, like the atmosphere and oceans, face the same challenge on a global scale. (See [*Climate Change: Who Should Pay?*](/reading/politics/climate-justice/))
 
 ### Reflection
 *What shared resource do you use, like a kitchen, a park or a group chat? What unwritten rules keep it working, or failing?*

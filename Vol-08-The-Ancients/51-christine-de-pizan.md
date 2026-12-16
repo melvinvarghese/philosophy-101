@@ -23,7 +23,7 @@ Christine described sitting in her study, depressed after reading yet another bo
 She publicly challenged a popular poem's portrayal of women, one of the first known literary debates about women's dignity.
 
 **Her legacy:**
-She's often seen as a forerunner of feminist thought, centuries before the word existed. (See *Feminism: What Does It Actually Argue?*)
+She's often seen as a forerunner of feminist thought, centuries before the word existed. (See [*Feminism: What Does It Actually Argue?*](/reading/politics/feminism/))
 
 ### Reflection
 *What story about a person or group were you taught that later turned out to be prejudice? Who helped you see it differently?*

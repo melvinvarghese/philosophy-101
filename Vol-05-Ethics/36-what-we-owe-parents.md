@@ -22,10 +22,10 @@ But philosophers have asked: why exactly?
 
 **Hard cases:**
 * What if parents were neglectful or abusive? Many philosophers think duties are much weaker, or gone.
-* How do you balance caring for parents with duties to your own children or yourself? (See *Do You Have Duties to Yourself?*)
+* How do you balance caring for parents with duties to your own children or yourself? (See [*Do You Have Duties to Yourself?*](/reading/ethics/duties-to-yourself/))
 
 **Beyond duty:**
-Often, what we do for parents isn't about owing at all, but about love. (See *The Ethics of Care*.)
+Often, what we do for parents isn't about owing at all, but about love. (See [*The Ethics of Care*](/reading/ethics/ethics-of-care/).)
 
 ### Reflection
 *What do you think you owe the people who raised you? Is it a debt, gratitude, love, or something else?*

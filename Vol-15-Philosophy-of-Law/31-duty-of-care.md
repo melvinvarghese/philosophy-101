@@ -16,16 +16,16 @@ But she hadn't bought the drink, so she had no contract with anyone. Could she s
 **Donoghue v Stevenson (1932):**
 The case went to the House of Lords, then Britain's highest court. Lord Atkin gave a famous judgment. Drawing on the Christian teaching to love your neighbor, he asked: who, in law, is my neighbor?
 
-His answer: people so closely and directly affected by my actions that I ought reasonably to have them in mind. You must take reasonable care to avoid acts or omissions you can reasonably foresee would injure them. (See *Who Is My Neighbor? The Good Samaritan and the Bystander*.)
+His answer: people so closely and directly affected by my actions that I ought reasonably to have them in mind. You must take reasonable care to avoid acts or omissions you can reasonably foresee would injure them. (See [*Who Is My Neighbor? The Good Samaritan and the Bystander*](/reading/ethics/who-is-my-neighbor/).)
 
 **Negligence:**
 This case shaped the modern law of **negligence**: if you owe someone a duty of care, fail to take reasonable care, and cause foreseeable harm, you may have to compensate them.
 
 **Philosophical questions:**
-* **How far does duty extend?** To strangers? To future generations? (See *What Do We Owe Future Generations?*)
-* **What is "reasonable"?** Courts often imagine a "reasonable person." Who is that? (See *Equal Before the Law: Promise and Reality*.)
-* **Compensation vs. punishment:** Negligence law aims to repair harm, not punish wickedness. (See *Restorative Justice: Repairing Harm*.)
-* **Luck:** Two equally careless drivers; only one hits a child. (See *Should Failed Crimes Be Punished Less?*)
+* **How far does duty extend?** To strangers? To future generations? (See [*What Do We Owe Future Generations?*](/reading/ethics/future-generations/))
+* **What is "reasonable"?** Courts often imagine a "reasonable person." Who is that? (See [*Equal Before the Law: Promise and Reality*](/reading/philosophy-of-law/equality-before-the-law/).)
+* **Compensation vs. punishment:** Negligence law aims to repair harm, not punish wickedness. (See [*Restorative Justice: Repairing Harm*](/reading/philosophy-of-law/restorative-justice/).)
+* **Luck:** Two equally careless drivers; only one hits a child. (See [*Should Failed Crimes Be Punished Less?*](/reading/philosophy-of-law/attempts/))
 
 **Legacy:**
 The case is studied by law students across the common law world.

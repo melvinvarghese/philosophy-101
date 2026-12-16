@@ -22,12 +22,12 @@ Each person sits somewhere on each spectrum.
 
 **Fixed or changeable?**
 * Traits are partly influenced by genes and fairly stable over time.
-* But they shift with age, and research suggests deliberate effort can change some traits modestly. (See *Can People Really Change?*)
+* But they shift with age, and research suggests deliberate effort can change some traits modestly. (See [*Can People Really Change?*](/reading/meaning-of-life/can-people-change/))
 
 **Philosophical questions:**
 * **Situation vs. character:** Some experiments suggest situations shape behavior more than we think. Are "character traits" as solid as virtue ethics assumes? (See *Virtue Ethics*.)
 * **Responsibility:** If you're naturally anxious or impulsive, how responsible are you for actions that flow from it? (See *Moral Luck*.)
-* **Authenticity:** Should you accept your personality, or work to change it? (See *Are You the Same Person Everywhere?*)
+* **Authenticity:** Should you accept your personality, or work to change it? (See [*Are You the Same Person Everywhere?*](/reading/the-mind/many-selves/))
 
 **A caution about labels:**
 Personality tests can be useful for self-reflection, but labels can also box us in. Many popular tests have weak scientific support. You're more than a type.

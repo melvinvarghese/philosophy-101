@@ -20,7 +20,7 @@ Most basic laws of physics work the same forwards and backwards. A film of two b
 The leading answer involves **entropy**, roughly a measure of disorder. There are vastly more disordered arrangements than ordered ones, so systems tend to move from order to disorder. An egg has far more ways to be smashed than whole.
 
 **But why was the past more ordered?**
-That pushes the puzzle back: the universe must have started in an extremely ordered, low-entropy state (around the Big Bang). Why it did is still a deep question. (See *Did the Universe Have a Beginning?*)
+That pushes the puzzle back: the universe must have started in an extremely ordered, low-entropy state (around the Big Bang). Why it did is still a deep question. (See [*Did the Universe Have a Beginning?*](/reading/metaphysics/did-the-universe-begin/))
 
 **Memory and the arrow:**
 Memories, records and footprints are traces left by the past, created as things move toward disorder. That may be why we can know the past but not the future.

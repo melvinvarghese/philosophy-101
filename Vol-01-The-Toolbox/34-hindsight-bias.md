@@ -19,7 +19,7 @@ Could they, really?
 In classic experiments by Baruch Fischhoff in the 1970s, people predicted the outcomes of events. Later, after learning what happened, many "remembered" their predictions as more accurate than they really were.
 
 **Why it happens:**
-* Once we know the ending, our memory rewrites the story to fit. (See *Memory: Can You Trust Your Own Past?*)
+* Once we know the ending, our memory rewrites the story to fit. (See [*Memory: Can You Trust Your Own Past?*](/reading/epistemology/can-you-trust-memory/))
 * We highlight clues that pointed to the outcome and forget clues that pointed elsewhere.
 * A neat story feels better than "it could have gone either way."
 

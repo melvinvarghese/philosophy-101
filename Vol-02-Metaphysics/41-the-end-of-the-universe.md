@@ -18,8 +18,8 @@ Bertrand Russell wrote that all the labors of the ages, all the devotion and gen
 
 **Responses:**
 * **Time doesn't cancel value:** A wonderful day isn't worthless because it ends. Why would a wonderful life, or civilization? (See *Endings*.)
-* **Thomas Nagel:** From the cosmic viewpoint, nothing we do matters. But we can't live from that viewpoint. The mismatch is what makes life feel absurd, and that can be met with irony rather than despair. (See *One Must Imagine Sisyphus Happy*.)
-* **Mattering to us:** Things can matter *to* someone without mattering to the universe. (See *Meaning in Small Things*.)
+* **Thomas Nagel:** From the cosmic viewpoint, nothing we do matters. But we can't live from that viewpoint. The mismatch is what makes life feel absurd, and that can be met with irony rather than despair. (See [*One Must Imagine Sisyphus Happy*](/reading/meaning-of-life/sisyphus/).)
+* **Mattering to us:** Things can matter *to* someone without mattering to the universe. (See [*Meaning in Small Things*](/reading/meaning-of-life/small-things/).)
 * **Religious views:** Many traditions hold that meaning rests in something beyond the physical universe.
 
 **A strange comfort:**

@@ -15,7 +15,7 @@ In everyday English, "karma" often means "what goes around comes around." In the
 **Karma** (Sanskrit for "action") is the principle that intentional actions have consequences that shape a person's future, including future lives. Good actions lead to better outcomes; harmful actions lead to suffering.
 
 **Rebirth (samsara):**
-Hindu, Buddhist, Jain and Sikh traditions teach that beings pass through many lives. The cycle of birth, death and rebirth is called **samsara**. The ultimate goal in many of these traditions is **liberation** from the cycle: moksha in Hinduism and Jainism, nirvana in Buddhism. (See *Eastern Wisdom: Letting Go*.)
+Hindu, Buddhist, Jain and Sikh traditions teach that beings pass through many lives. The cycle of birth, death and rebirth is called **samsara**. The ultimate goal in many of these traditions is **liberation** from the cycle: moksha in Hinduism and Jainism, nirvana in Buddhism. (See [*Eastern Wisdom: Letting Go*](/reading/meaning-of-life/eastern-buddhism-taoism/).)
 
 **Differences between traditions:**
 * **Hinduism:** Many schools describe a lasting self (atman) that is reborn. (See *The Upanishads*.)
@@ -23,7 +23,7 @@ Hindu, Buddhist, Jain and Sikh traditions teach that beings pass through many li
 * **Jainism:** Describes karma almost physically, as fine matter that sticks to the soul and must be shed through ethical living.
 
 **Philosophical attractions:**
-* **Justice:** It explains why good and bad fortune seem unequal: they reflect past actions. (See *The Problem of Evil*.)
+* **Justice:** It explains why good and bad fortune seem unequal: they reflect past actions. (See [*The Problem of Evil*](/reading/philosophy-of-religion/the-problem-of-evil/).)
 * **Responsibility:** Your choices matter, far beyond this life.
 
 **Philosophical puzzles:**

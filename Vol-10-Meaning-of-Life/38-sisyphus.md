@@ -28,7 +28,7 @@ Camus was most interested in the walk back down, when Sisyphus is aware of his f
 "The struggle itself toward the heights is enough to fill a man's heart. One must imagine Sisyphus happy."
 
 **Everyday Sisyphus:**
-Many lives involve repetitive tasks: commuting, cleaning, the same work each day. Camus suggests meaning isn't found by escaping repetition, but by how we live within it. (See *Does Your Work Need to Mean Something?*)
+Many lives involve repetitive tasks: commuting, cleaning, the same work each day. Camus suggests meaning isn't found by escaping repetition, but by how we live within it. (See [*Does Your Work Need to Mean Something?*](/reading/meaning-of-life/meaningful-work/))
 
 ### Reflection
 *What is your "boulder," the task you push again and again? Could you find a way to push it with defiance, or even joy?*

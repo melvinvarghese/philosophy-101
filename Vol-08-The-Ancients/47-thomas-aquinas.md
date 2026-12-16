@@ -19,7 +19,7 @@ Thanks partly to Islamic scholars like Averroes, Aristotle's works were re-enter
 **The Five Ways:**
 In his huge *Summa Theologiae*, Aquinas offered five arguments for God's existence, including:
 * **First mover:** Everything that changes is changed by something else; the chain must start somewhere.
-* **First cause:** A chain of causes needs a first cause. (See *Why Is There Something Rather Than Nothing?*)
+* **First cause:** A chain of causes needs a first cause. (See [*Why Is There Something Rather Than Nothing?*](/reading/metaphysics/something-rather-than-nothing/))
 * **Design:** Things in nature act toward goals, suggesting an intelligence directing them. (See *The Watchmaker*.)
 
 **Natural law:**

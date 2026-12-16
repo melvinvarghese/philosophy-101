@@ -21,10 +21,10 @@ In 1958, philosopher J.O. Urmson pointed out that many moral theories have no ro
 * Keeping a category for "beyond duty" leaves room for ordinary decent people, and for saints and heroes.
 
 **The challenge:**
-Some utilitarians reject the idea. If giving away most of your money would save more lives, then it isn't optional; it's required. (See *Peter Singer and the Drowning Child*.)
+Some utilitarians reject the idea. If giving away most of your money would save more lives, then it isn't optional; it's required. (See [*Peter Singer and the Drowning Child*](/reading/ethics/the-drowning-child/).)
 
 **Everyday supererogation:**
-You don't have to run into fires. Small acts count too: helping a stranger carry groceries, staying late to help a colleague, forgiving someone who doesn't deserve it. (See *Is Kindness a Weakness?*)
+You don't have to run into fires. Small acts count too: helping a stranger carry groceries, staying late to help a colleague, forgiving someone who doesn't deserve it. (See [*Is Kindness a Weakness?*](/reading/ethics/is-kindness-weakness/))
 
 ### Reflection
 *What is something you've done that went beyond what anyone could expect? Or something someone did for you? How did it feel?*

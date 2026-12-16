@@ -24,19 +24,19 @@ Philosophers call this the difference between **using** a word and **mentioning*
 **Why it matters:**
 
 **1. Jokes and puzzles**
-"What's the longest word in English? 'Smiles', because there's a mile between the first and last letter." The joke works by mixing up use and mention. (See *Puns and Wordplay: Language Having Fun*.)
+"What's the longest word in English? 'Smiles', because there's a mile between the first and last letter." The joke works by mixing up use and mention. (See [*Puns and Wordplay: Language Having Fun*](/reading/philosophy-of-language/puns/).)
 
 **2. Clear thinking**
-Arguments often slide between the word and the thing. "Freedom" may be a popular word, but that doesn't tell you what freedom requires. (See *Definitions: Are You Just Arguing About Words?*)
+Arguments often slide between the word and the thing. "Freedom" may be a popular word, but that doesn't tell you what freedom requires. (See [*Definitions: Are You Just Arguing About Words?*](/reading/the-toolbox/arguing-about-words/))
 
 **3. Logic**
-Logicians like Frege and Tarski treated this carefully, because self-referring sentences like "This sentence is false" cause paradoxes. (See *The Morning Star and the Evening Star*.)
+Logicians like Frege and Tarski treated this carefully, because self-referring sentences like "This sentence is false" cause paradoxes. (See [*The Morning Star and the Evening Star*](/reading/philosophy-of-language/sense-and-reference/).)
 
 **4. Offensive words**
-A teacher explaining the history of a slur mentions it; a bully shouting it uses it. Many argue mentioning is different. Others say the word still hurts whatever the intent, so most people now say "the n-word" instead. (See *Why Do Slurs Hurt?* and *Why Do Swear Words Have Power?*)
+A teacher explaining the history of a slur mentions it; a bully shouting it uses it. Many argue mentioning is different. Others say the word still hurts whatever the intent, so most people now say "the n-word" instead. (See [*Why Do Slurs Hurt?*](/reading/philosophy-of-language/slurs/) and [*Why Do Swear Words Have Power?*](/reading/philosophy-of-language/swearing/))
 
 **5. Computers**
-Programmers live by this: `name` (a variable) is different from `"name"` (a piece of text). (See *Is Code a Language?*)
+Programmers live by this: `name` (a variable) is different from `"name"` (a piece of text). (See [*Is Code a Language?*](/reading/philosophy-of-language/programming-languages/))
 
 **A small habit:**
 When an argument feels stuck, ask: "Are we arguing about the thing, or about the word?"

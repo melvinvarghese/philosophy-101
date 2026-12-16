@@ -12,7 +12,7 @@ permalink: "/reading/the-toolbox/reading-the-news/"
 Every day, you see hundreds of claims: headlines, posts, videos, screenshots. You can't check them all. But a few quick questions catch most problems.
 
 **1. Who is telling me this, and why?**
-Is the source known for accuracy? Do they gain money, clicks or power if I believe it? (See *Testimony: Why Trust Experts?*)
+Is the source known for accuracy? Do they gain money, clicks or power if I believe it? (See [*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/))
 
 **2. How does it make me feel?**
 Strong anger or delight is a warning sign. Outrage spreads fastest, and that's exactly why it's used. Slow down.

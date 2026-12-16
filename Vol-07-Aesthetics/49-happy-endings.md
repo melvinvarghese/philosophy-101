@@ -16,12 +16,12 @@ Many critics have looked down on happy endings as sentimental or unrealistic, pr
 **Reasons we love them:**
 * **Justice:** We want good to be rewarded and evil punished, even if life doesn't always work that way. (See *What Is Justice?*)
 * **Hope:** Stories can show that things *can* turn out well, giving courage for real life. (See *Hope*.)
-* **Relief:** After tension, resolution feels satisfying. (See *What Makes a Good Story?*)
+* **Relief:** After tension, resolution feels satisfying. (See [*What Makes a Good Story?*](/reading/aesthetics/what-makes-a-good-story/))
 * **Comfort:** In hard times, familiar happy stories can be a refuge.
 
 **The case against:**
 * **Escapism:** Endless happy endings may make reality seem disappointing.
-* **Truth:** Tragedy can show hard truths about suffering and limits. (See *Why Do Sad Stories Feel Good?*)
+* **Truth:** Tragedy can show hard truths about suffering and limits. (See [*Why Do Sad Stories Feel Good?*](/reading/aesthetics/why-sad-stories-feel-good/))
 * **Kitsch:** Easy happiness can feel cheap. (See *Kitsch*.)
 
 **Tolkien's "eucatastrophe":**

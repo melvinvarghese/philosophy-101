@@ -21,14 +21,14 @@ A flood of information doesn't turn into knowledge without time, attention and j
 
 **Why overload hurts:**
 * **Attention is limited:** Herbert Simon observed that a wealth of information creates a poverty of attention. (See *Attention*.)
-* **Shallow processing:** Skimming everything means understanding little deeply. (See *The Myth of Multitasking*.)
-* **Noise drowns signal:** It becomes harder to tell what's reliable. (See *How Rumors Spread*.)
+* **Shallow processing:** Skimming everything means understanding little deeply. (See [*The Myth of Multitasking*](/reading/the-mind/multitasking/).)
+* **Noise drowns signal:** It becomes harder to tell what's reliable. (See [*How Rumors Spread*](/reading/epistemology/how-rumors-spread/).)
 * **Choice paralysis:** More options can make decisions harder. (See *Good Enough*.)
 
 **How to know more by taking in less:**
-* **Curate:** Choose a few trusted sources. (See *Testimony: Why Trust Experts?*)
+* **Curate:** Choose a few trusted sources. (See [*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/))
 * **Go deep:** Read one good book rather than a hundred headlines.
-* **Pause:** Give yourself time to digest and reflect. (See *Thinking About Thinking*.)
+* **Pause:** Give yourself time to digest and reflect. (See [*Thinking About Thinking*](/reading/the-toolbox/thinking-about-thinking/).)
 * **Accept rational ignorance:** You don't need to know everything. (See *Rational Ignorance*.)
 
 ### Reflection

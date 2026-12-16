@@ -12,7 +12,7 @@ permalink: "/reading/aesthetics/hildegard/"
 Hildegard of Bingen (1098–1179) was a German Benedictine abbess, and a remarkable polymath at a time when few women could write publicly at all.
 
 **Many talents:**
-* **Composer:** She wrote dozens of songs and a musical drama. Her soaring melodies are still performed and recorded today. (See *Why Does Music Move Us?*)
+* **Composer:** She wrote dozens of songs and a musical drama. Her soaring melodies are still performed and recorded today. (See [*Why Does Music Move Us?*](/reading/aesthetics/why-music-moves-us/))
 * **Writer on nature and medicine:** She described plants, animals and healing practices.
 * **Visionary:** From childhood she reported vivid visions of light, which she described in detailed books accompanied by striking illustrations.
 * **Leader:** She founded convents, corresponded with popes and emperors, and went on preaching tours.

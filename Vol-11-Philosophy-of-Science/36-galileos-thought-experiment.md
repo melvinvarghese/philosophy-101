@@ -17,21 +17,21 @@ Galileo Galilei refuted it, in part, without dropping anything.
 In his *Two New Sciences* (1638), Galileo asked readers to imagine a heavy stone and a light stone tied together.
 * The light stone falls slower, so it should **drag back** the heavy one. The pair should fall **slower** than the heavy stone alone.
 * But together they're **heavier** than the heavy stone alone, so they should fall **faster**.
-The theory predicts both slower and faster. It contradicts itself. So heavier things can't simply fall faster because of weight. (See *Can Something Be True and False at Once?*)
+The theory predicts both slower and faster. It contradicts itself. So heavier things can't simply fall faster because of weight. (See [*Can Something Be True and False at Once?*](/reading/metaphysics/non-contradiction/))
 
 **The Leaning Tower story:**
 A famous story says Galileo dropped balls from the Leaning Tower of Pisa. Historians doubt it happened as told, though he did experiment with balls rolling down inclined planes.
 
 **What thought experiments do:**
 * They reveal contradictions hidden in a theory.
-* They let us test ideas when real experiments are impossible. (See *Thought Experiments: The Philosopher's Lab*.)
-* They shape scientific revolutions: Einstein imagined riding a light beam. (See *Einstein: Space and Time Are Not What They Seem*.)
+* They let us test ideas when real experiments are impossible. (See [*Thought Experiments: The Philosopher's Lab*](/reading/the-toolbox/thought-experiments/).)
+* They shape scientific revolutions: Einstein imagined riding a light beam. (See [*Einstein: Space and Time Are Not What They Seem*](/reading/philosophy-of-science/relativity/).)
 
 **How can thinking teach about the world?**
-Philosophers debate this. Some, like James Robert Brown, think thought experiments give a kind of direct insight into laws of nature. Others, like John Norton, say they're just arguments dressed up as stories, drawing on what we already know. (See *Knowing Without Looking: A Priori Knowledge*.)
+Philosophers debate this. Some, like James Robert Brown, think thought experiments give a kind of direct insight into laws of nature. Others, like John Norton, say they're just arguments dressed up as stories, drawing on what we already know. (See [*Knowing Without Looking: A Priori Knowledge*](/reading/epistemology/a-priori/).)
 
 **The lesson:**
-Sometimes careful reasoning, not just new data, overturns long-held beliefs. (See *Logic 101: Validity vs. Truth*.)
+Sometimes careful reasoning, not just new data, overturns long-held beliefs. (See [*Logic 101: Validity vs. Truth*](/reading/the-toolbox/logic-101-validity/).)
 
 ### Reflection
 *Is there a belief you could test just by thinking carefully about what it implies? Try it now.*

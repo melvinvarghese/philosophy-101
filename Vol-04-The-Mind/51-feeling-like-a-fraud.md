@@ -20,12 +20,12 @@ In 1978, psychologists Pauline Clance and Suzanne Imes described this as the **"
 * **Being different:** People who are new to a field, or from groups underrepresented in it, may feel it more.
 
 **Philosophical angle:**
-* **Knowing yourself is hard:** Self-assessment is unreliable in both directions. Some overrate themselves; others underrate. (See *Knowing How Much You Know*.)
+* **Knowing yourself is hard:** Self-assessment is unreliable in both directions. Some overrate themselves; others underrate. (See [*Knowing How Much You Know*](/reading/epistemology/dunning-kruger/).)
 * **Socratic humility vs. self-doubt:** Knowing your limits is wise; believing you're worthless isn't. (See *Intellectual Humility*.)
 
 **What helps:**
 * Talk about it: many others feel the same.
-* Look at evidence, not feelings. (See *A Ten-Question Checklist for Any Claim*.)
+* Look at evidence, not feelings. (See [*A Ten-Question Checklist for Any Claim*](/reading/the-toolbox/checklist-for-claims/).)
 * Separate feeling from fact: "I feel like a fraud" isn't "I am a fraud."
 * Treat yourself as you'd treat a friend. (See *Self-Compassion*.)
 

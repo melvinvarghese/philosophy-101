@@ -14,7 +14,7 @@ Sima Qian (around 145–86 BCE) served as Grand Historian at the court of Empero
 **The crisis:**
 Sima Qian defended a general who had surrendered after a hopeless battle. The emperor was furious and sentenced Sima Qian to punishment. He could have chosen death, which was considered more honorable. Instead, he accepted the humiliating punishment of castration, so he could live to finish his history.
 
-In a famous letter, he explained that everyone must die, but death can be weightier than Mount Tai or lighter than a feather; it depends on what it's for. (See *Death: Should We Fear It?*)
+In a famous letter, he explained that everyone must die, but death can be weightier than Mount Tai or lighter than a feather; it depends on what it's for. (See [*Death: Should We Fear It?*](/reading/meaning-of-life/death/))
 
 **The Records of the Grand Historian:**
 His *Shiji* covers some two thousand years of Chinese history, from legendary rulers to his own time. It includes:
@@ -23,14 +23,14 @@ His *Shiji* covers some two thousand years of Chinese history, from legendary ru
 * **Treatises** on music, rituals, astronomy and economics.
 
 **Honest history:**
-Sima Qian didn't simply flatter rulers. He recorded their failures and cruelty, and praised people of humble status who showed loyalty and courage. (See *History: Can We Really Know the Past?*)
+Sima Qian didn't simply flatter rulers. He recorded their failures and cruelty, and praised people of humble status who showed loyalty and courage. (See [*History: Can We Really Know the Past?*](/reading/epistemology/knowing-the-past/))
 
 **Influence:**
 His structure became the model for official Chinese histories for two thousand years.
 
 **Philosophical questions:**
-* What makes a life, or a death, meaningful? (See *Legacy: Do You Need to Be Remembered?*)
-* Should historians judge the past, or only record it? (See *Should Statues Come Down?*)
+* What makes a life, or a death, meaningful? (See [*Legacy: Do You Need to Be Remembered?*](/reading/meaning-of-life/legacy/))
+* Should historians judge the past, or only record it? (See [*Should Statues Come Down?*](/reading/aesthetics/statues/))
 
 ### Reflection
 *Is there work you care about so much you'd endure hardship to finish it? What makes it worth that?*

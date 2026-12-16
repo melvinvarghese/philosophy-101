@@ -9,7 +9,7 @@ permalink: "/reading/philosophy-of-language/writing-versus-speaking/"
 
 # Writing Versus Speaking
 
-Socrates never wrote a book. We know his ideas mainly through Plato's dialogues, which is ironic, because in one of them Socrates criticizes writing itself. (See *The Big Three: Socrates, Plato, Aristotle*.)
+Socrates never wrote a book. We know his ideas mainly through Plato's dialogues, which is ironic, because in one of them Socrates criticizes writing itself. (See [*The Big Three: Socrates, Plato, Aristotle*](/reading/the-ancients/socrates-plato-aristotle/).)
 
 **The myth in the Phaedrus:**
 In Plato's *Phaedrus*, Socrates tells a story about the Egyptian god Theuth, who invented writing and offered it to King Thamus as a gift that would improve memory. The king disagreed. Writing, he said, would make people **forget**, because they'd rely on marks outside themselves. It would give the appearance of wisdom, not the real thing.
@@ -25,7 +25,7 @@ In Plato's *Phaedrus*, Socrates tells a story about the Egyptian god Theuth, who
 * **Reaching strangers:** A book can speak to someone a thousand years later.
 
 **Ong on orality:**
-The scholar Walter Ong argued that writing restructures consciousness. Oral cultures rely on memorable stories, rhythm and repetition; literate cultures develop lists, categories and abstract analysis. (See *Why Does Poetry Exist?*)
+The scholar Walter Ong argued that writing restructures consciousness. Oral cultures rely on memorable stories, rhythm and repetition; literate cultures develop lists, categories and abstract analysis. (See [*Why Does Poetry Exist?*](/reading/aesthetics/why-poetry/))
 
 **The same debate today:**
 Socrates' worry sounds familiar. People now ask whether search engines and AI make us forget, or seem knowledgeable without understanding. (See *The Extended Mind*.)

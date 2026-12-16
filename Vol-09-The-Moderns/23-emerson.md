@@ -14,7 +14,7 @@ Ralph Waldo Emerson (1803–1882) left his job as a minister, traveled, and came
 **Self-Reliance (1841):**
 "Trust thyself: every heart vibrates to that iron string."
 * Society pressures everyone to conform. Emerson urged people to trust their own thoughts and instincts instead of copying others.
-* "A foolish consistency is the hobgoblin of little minds." Don't stay stuck with what you said yesterday just to look consistent. (See *How to Change Your Mind Gracefully*.)
+* "A foolish consistency is the hobgoblin of little minds." Don't stay stuck with what you said yesterday just to look consistent. (See [*How to Change Your Mind Gracefully*](/reading/the-toolbox/changing-your-mind/).)
 * "To be great is to be misunderstood."
 
 **Nature:**

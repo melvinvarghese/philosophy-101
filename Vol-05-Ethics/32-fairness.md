@@ -14,7 +14,7 @@ Two children have to share one cake. They argue about who gets the bigger piece.
 Suddenly, the cutter has every reason to cut as evenly as possible.
 
 **Why the trick works:**
-The person making the rule doesn't know which piece they'll get. So they make the rule fair for everyone. This is the same idea behind Rawls's veil of ignorance. (See *Rawls and the Veil of Ignorance*.)
+The person making the rule doesn't know which piece they'll get. So they make the rule fair for everyone. This is the same idea behind Rawls's veil of ignorance. (See [*Rawls and the Veil of Ignorance*](/reading/politics/veil-of-ignorance/).)
 
 **What is fairness?**
 "Fair" can mean different things:

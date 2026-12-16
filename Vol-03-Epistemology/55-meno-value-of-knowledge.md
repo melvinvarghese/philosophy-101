@@ -17,7 +17,7 @@ Both get you to Larissa. So why should knowledge be worth more than a true belie
 This example comes from Plato's dialogue *Meno*. Socrates admits that for getting to Larissa, a correct guess works just as well as knowledge.
 
 **His answer: tethered beliefs**
-Socrates compares true beliefs to the statues of Daedalus, which in legend would run away unless tied down. True beliefs are valuable but don't stay put; they can be talked out of us. Knowledge is true belief **tied down** by understanding the reasons why. (See *Socrates' Inner Voice*.)
+Socrates compares true beliefs to the statues of Daedalus, which in legend would run away unless tied down. True beliefs are valuable but don't stay put; they can be talked out of us. Knowledge is true belief **tied down** by understanding the reasons why. (See [*Socrates' Inner Voice*](/reading/the-ancients/socrates-daimon/).)
 
 **Modern versions:**
 * **Stability:** If you know why the road goes left, you won't be fooled by a misleading signpost. Knowledge holds steady under pressure.
@@ -25,7 +25,7 @@ Socrates compares true beliefs to the statues of Daedalus, which in legend would
 * **Credit:** Some philosophers argue knowledge is an **achievement**, like an archer's hit through skill rather than a lucky wind. We admire it as we admire skill. (See *The Gettier Problem*.)
 
 **Why it matters for learning:**
-Memorizing answers can get you through a test. Understanding them lets you think for yourself. (See *Curiosity: Why Want to Know?*)
+Memorizing answers can get you through a test. Understanding them lets you think for yourself. (See [*Curiosity: Why Want to Know?*](/reading/epistemology/the-value-of-curiosity/))
 
 **The twist:**
 Sometimes we just need the right answer fast, and a reliable guess is fine. The value of knowledge shows up over time, and when things change.

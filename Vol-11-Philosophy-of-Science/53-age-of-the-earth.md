@@ -13,22 +13,22 @@ The Earth is about **4.5 billion years old**. That's a confident scientific clai
 
 **Early estimates:**
 * In the 1600s, Archbishop James Ussher used biblical genealogies to calculate a creation date in 4004 BCE.
-* In the 1800s, geologists studying rock layers and erosion argued the Earth must be vastly older. Charles Darwin needed long ages for evolution. (See *Darwin's Dangerous Idea*.)
+* In the 1800s, geologists studying rock layers and erosion argued the Earth must be vastly older. Charles Darwin needed long ages for evolution. (See [*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/).)
 * The physicist Lord Kelvin calculated from cooling rates that the Earth was perhaps tens of millions of years old, much too young, because he didn't know about radioactivity, which heats the Earth's interior.
 
 **Radiometric dating:**
 In the twentieth century, scientists discovered that some radioactive elements decay at steady rates. By measuring ratios of elements in rocks and meteorites, they can calculate ages. In 1956, Clair Patterson used lead isotopes in meteorites to estimate the Earth's age at about 4.55 billion years, an estimate that has held up.
 
 **Why scientists are confident:**
-* **Multiple methods agree:** Different radioactive systems give consistent results. (See *How Can We Trust Climate Science?*)
+* **Multiple methods agree:** Different radioactive systems give consistent results. (See [*How Can We Trust Climate Science?*](/reading/philosophy-of-science/climate-models/))
 * **Independent checks:** Meteorites, Moon rocks and Earth's oldest minerals fit together.
-* **Known physics:** Decay rates are well understood. (See *Laws of Nature: Why Does the Universe Follow Rules?*)
+* **Known physics:** Decay rates are well understood. (See [*Laws of Nature: Why Does the Universe Follow Rules?*](/reading/metaphysics/laws-of-nature/))
 
 **Knowing the unobserved past:**
-This is a model of how science knows things no one witnessed: by clues, consistent methods and convergence. (See *History: Can We Really Know the Past?*)
+This is a model of how science knows things no one witnessed: by clues, consistent methods and convergence. (See [*History: Can We Really Know the Past?*](/reading/epistemology/knowing-the-past/))
 
 **Kelvin's lesson:**
-Even brilliant calculations can be wrong if they miss a factor. (See *What You Don't Know You Don't Know*.)
+Even brilliant calculations can be wrong if they miss a factor. (See [*What You Don't Know You Don't Know*](/reading/epistemology/unknown-unknowns/).)
 
 ### Reflection
 *How do you know things that happened before you were born? Which of those beliefs feel most solid, and why?*

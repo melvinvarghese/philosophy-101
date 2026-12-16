@@ -14,24 +14,24 @@ AI systems are being trained to detect diseases in X-rays, eye scans and skin im
 Should machines take over parts of medicine?
 
 **Potential benefits:**
-* **Access:** In places with few doctors, AI could help screen and diagnose. (See *The Digital Divide: Who Gets Left Behind?*)
+* **Access:** In places with few doctors, AI could help screen and diagnose. (See [*The Digital Divide: Who Gets Left Behind?*](/reading/philosophy-of-technology/digital-divide/))
 * **Consistency:** Machines don't get tired at the end of a long shift.
 * **Speed:** Faster analysis of scans and records.
 
 **Concerns:**
-* **Bias:** AI trained mostly on data from some populations may perform worse for others. (See *When AI Gets It Wrong, Who Is Responsible?*)
-* **Errors:** Systems can fail in unexpected ways and confidently give wrong answers. (See *Can a Machine Know Something?*)
-* **Responsibility:** If an AI misses a cancer, who is accountable? (See *A Guilty Mind: Why Intentions Matter in Law*.)
-* **Privacy:** Health data is deeply personal. (See *Surveillance Capitalism: Who Owns Your Data?*)
+* **Bias:** AI trained mostly on data from some populations may perform worse for others. (See [*When AI Gets It Wrong, Who Is Responsible?*](/reading/philosophy-of-technology/ai-responsibility/))
+* **Errors:** Systems can fail in unexpected ways and confidently give wrong answers. (See [*Can a Machine Know Something?*](/reading/epistemology/can-machines-know/))
+* **Responsibility:** If an AI misses a cancer, who is accountable? (See [*A Guilty Mind: Why Intentions Matter in Law*](/reading/philosophy-of-law/mens-rea/).)
+* **Privacy:** Health data is deeply personal. (See [*Surveillance Capitalism: Who Owns Your Data?*](/reading/philosophy-of-technology/surveillance-capitalism/))
 
 **What medicine is:**
-Medicine isn't only diagnosis. It involves listening, explaining, weighing values and comforting. (See *Is Medicine a Science or an Art?*)
+Medicine isn't only diagnosis. It involves listening, explaining, weighing values and comforting. (See [*Is Medicine a Science or an Art?*](/reading/philosophy-of-science/medicine-art-or-science/))
 
 **Augmentation, not replacement:**
-Many experts argue the best results come from humans and AI working together: the machine flags, the doctor judges and cares. (See *Can a Robot Care for You?*)
+Many experts argue the best results come from humans and AI working together: the machine flags, the doctor judges and cares. (See [*Can a Robot Care for You?*](/reading/philosophy-of-technology/robots-and-care/))
 
 **Trust:**
-Patients need to understand and trust their care. (See *Should You Trust an Algorithm Over a Human Expert?*)
+Patients need to understand and trust their care. (See [*Should You Trust an Algorithm Over a Human Expert?*](/reading/epistemology/algorithms-vs-judgment/))
 
 ### Reflection
 *Would you trust an AI to diagnose you? What would you still want a human doctor for?*

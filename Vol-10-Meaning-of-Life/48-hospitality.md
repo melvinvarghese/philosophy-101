@@ -13,7 +13,7 @@ In ancient Greece, the god Zeus was said to protect travelers and guests. Treati
 
 **Why hospitality mattered:**
 * **Survival:** Travelers depended on the kindness of strangers. Anyone could become a traveler.
-* **Reciprocity:** Today's host might be tomorrow's guest. (See *Is There Such a Thing as a Free Gift?*)
+* **Reciprocity:** Today's host might be tomorrow's guest. (See [*Is There Such a Thing as a Free Gift?*](/reading/ethics/gifts/))
 * **Sacred duty:** Many religions teach that welcoming strangers is welcoming the divine.
 
 **The philosophy of hospitality:**
@@ -22,7 +22,7 @@ In ancient Greece, the god Zeus was said to protect travelers and guests. Treati
 * **Levinas** argued that the face of another person makes a direct ethical demand on us. (Compare *Martin Buber*.)
 
 **Hospitality and meaning:**
-Opening your home, sharing a meal, making a newcomer feel welcome: these can be some of life's most meaningful acts. They create community out of strangers. (See *Community* and *Is Meaning Found in Helping Others?*)
+Opening your home, sharing a meal, making a newcomer feel welcome: these can be some of life's most meaningful acts. They create community out of strangers. (See *Community* and [*Is Meaning Found in Helping Others?*](/reading/meaning-of-life/helping-others/))
 
 **In modern life:**
 Busy lives, smaller homes and fear of strangers can make hospitality rarer. Yet a simple invitation can change someone's week.

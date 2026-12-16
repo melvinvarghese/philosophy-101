@@ -18,16 +18,16 @@ The philosopher C. Thi Nguyen distinguishes:
 
 **Why the difference matters:**
 * **Bubbles are easier to pop.** Show someone the missing evidence and they may change their mind.
-* **Echo chambers resist evidence.** Contrary information can even strengthen belief, because members were told to expect attacks. (See *Why Are Conspiracy Theories So Convincing?*)
+* **Echo chambers resist evidence.** Contrary information can even strengthen belief, because members were told to expect attacks. (See [*Why Are Conspiracy Theories So Convincing?*](/reading/epistemology/conspiracy-theories/))
 
 **How echo chambers form:**
-They work by manipulating **trust**: who counts as a reliable source. That's why they're hard to escape by argument alone. (See *Who Gets Believed? Epistemic Injustice*.)
+They work by manipulating **trust**: who counts as a reliable source. That's why they're hard to escape by argument alone. (See [*Who Gets Believed? Epistemic Injustice*](/reading/epistemology/who-gets-believed/).)
 
 **Getting out:**
-Nguyen suggests a kind of **social-epistemic reboot**: temporarily suspending trust in all sources and rebuilding it carefully, based on evidence, not loyalty. Like Descartes starting over, but socially. (See *I Think, Therefore I Am: The Search for Certainty*.)
+Nguyen suggests a kind of **social-epistemic reboot**: temporarily suspending trust in all sources and rebuilding it carefully, based on evidence, not loyalty. Like Descartes starting over, but socially. (See [*I Think, Therefore I Am: The Search for Certainty*](/reading/epistemology/cogito/).)
 
 **Check yourself:**
-* Do you regularly hear the strongest version of views you reject? (See *Steel-Manning: The Ultimate Power Move*.)
+* Do you regularly hear the strongest version of views you reject? (See [*Steel-Manning: The Ultimate Power Move*](/reading/the-toolbox/steel-manning/).)
 * Do you trust sources because they're reliable, or because they agree with you?
 
 ### Reflection

@@ -18,8 +18,8 @@ This is **polarization**, and it worries many democracies.
 * **Affective polarization:** People *dislike* the other side more, even when their actual views aren't so different.
 
 **Possible causes:**
-* **Sorting:** Politics lines up with other identities: religion, region, lifestyle. The other side starts to feel like a different tribe. (See *Are You the Same Person Everywhere?*)
-* **Media and algorithms:** Outrage spreads fastest; bubbles reinforce views. (See *Social Media and Democracy*.)
+* **Sorting:** Politics lines up with other identities: religion, region, lifestyle. The other side starts to feel like a different tribe. (See [*Are You the Same Person Everywhere?*](/reading/the-mind/many-selves/))
+* **Media and algorithms:** Outrage spreads fastest; bubbles reinforce views. (See [*Social Media and Democracy*](/reading/politics/social-media-and-democracy/).)
 * **Group polarization:** When like-minded people discuss together, they often move to more extreme positions.
 * **Distorted pictures:** Studies suggest people often overestimate how extreme the other side's views are.
 
@@ -28,7 +28,7 @@ Democracy needs citizens who can lose an election and accept it, and who can com
 
 **What helps:**
 * Talking to real people on the other side, not their loudest representatives.
-* Applying charity and steel-manning. (See *How to Disagree Well*.)
+* Applying charity and steel-manning. (See [*How to Disagree Well*](/reading/the-toolbox/how-to-disagree-well/).)
 * Finding shared goals and identities beyond politics.
 
 ### Reflection

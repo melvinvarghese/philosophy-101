@@ -17,7 +17,7 @@ The CEO? The engineers? The sales team? The shareholders? Or "the company" itsel
 In big organizations, each person does a small part. Nobody does the whole harmful thing. Each can say, "I was just doing my job." Responsibility seems to dissolve. (See *Hannah Arendt*.)
 
 **Is a company a moral agent?**
-* **Yes (some philosophers):** Companies have decision structures, policies and goals that are more than any individual's. Peter French argued corporations can be moral persons with their own responsibility. (See *What Is a Person?*)
+* **Yes (some philosophers):** Companies have decision structures, policies and goals that are more than any individual's. Peter French argued corporations can be moral persons with their own responsibility. (See [*What Is a Person?*](/reading/metaphysics/what-is-a-person/))
 * **No:** Only individuals have minds and intentions. "The company decided" is shorthand for people deciding.
 
 **Why it matters:**

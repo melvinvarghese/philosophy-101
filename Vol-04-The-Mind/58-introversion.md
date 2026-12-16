@@ -24,9 +24,9 @@ Twin studies suggest genes contribute significantly, but environment and choices
 In *Quiet* (2012), Susan Cain argued that many modern cultures, especially in schools and workplaces, favor outgoing personalities and overlook the strengths of introverts: deep focus, careful listening, reflection.
 
 **Philosophical questions:**
-* **Labels:** Do personality labels help us understand ourselves, or become excuses ("I'm an introvert, so I can't")? (See *Can People Really Change?*)
-* **Authenticity:** If an introvert learns to give great speeches, are they being fake, or growing? (See *Are You the Same Person Everywhere?*)
-* **The value of solitude:** Many philosophers did their best thinking alone. (See *Solitude: The Art of Being Alone*.)
+* **Labels:** Do personality labels help us understand ourselves, or become excuses ("I'm an introvert, so I can't")? (See [*Can People Really Change?*](/reading/meaning-of-life/can-people-change/))
+* **Authenticity:** If an introvert learns to give great speeches, are they being fake, or growing? (See [*Are You the Same Person Everywhere?*](/reading/the-mind/many-selves/))
+* **The value of solitude:** Many philosophers did their best thinking alone. (See [*Solitude: The Art of Being Alone*](/reading/meaning-of-life/solitude/).)
 
 **A middle path:**
 The psychologist Brian Little suggests people can act "out of character" for things they care about, then retreat to restore themselves.

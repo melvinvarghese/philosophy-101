@@ -22,12 +22,12 @@ The philosopher Peter van Inwagen asked: when do several things come together to
 * **Sometimes:** Things compose a whole only in special cases. Van Inwagen suggested: only when they make up a **living thing**. So you exist, but tables don't!
 
 **Why not just say "sometimes, when it's obvious"?**
-Because "obvious" is vague. When do grains of sand become a heap? When does a pile of bricks become a house? (See *The Paradox of the Heap: When Do Grains Become a Pile?*)
+Because "obvious" is vague. When do grains of sand become a heap? When does a pile of bricks become a house? (See [*The Paradox of the Heap: When Do Grains Become a Pile?*](/reading/the-toolbox/the-paradox-of-the-heap/))
 
 **Does it matter?**
 * **Ordinary speech is fine:** Even nihilists say "pass the table." They mean something like "there are particles arranged table-wise."
-* **Persons:** The question becomes urgent when asked about **you**. Are you one thing, or many? (See *What Is a Person?* and *Emergence: Is the Whole More Than Its Parts?*)
-* **Some say it's verbal:** Perhaps the debate is just about how to use the word "exist." (See *Definitions: Are You Just Arguing About Words?*)
+* **Persons:** The question becomes urgent when asked about **you**. Are you one thing, or many? (See [*What Is a Person?*](/reading/metaphysics/what-is-a-person/) and [*Emergence: Is the Whole More Than Its Parts?*](/reading/metaphysics/emergence/))
+* **Some say it's verbal:** Perhaps the debate is just about how to use the word "exist." (See [*Definitions: Are You Just Arguing About Words?*](/reading/the-toolbox/arguing-about-words/))
 
 ### Reflection
 *When do separate things become one thing? Think of a team, a band, a family. When did they become "one"?*

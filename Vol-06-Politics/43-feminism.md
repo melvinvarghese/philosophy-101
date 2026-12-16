@@ -20,10 +20,10 @@ permalink: "/reading/politics/feminism/"
 **Key ideas:**
 * **Equality before the law.** (See *The Rule of Law*.)
 * **Gender roles are partly social:** Many expectations about men and women are learned, not fixed. (See *Essence*.)
-* **The personal is political:** Issues like housework, care and safety at home are matters of justice, not just private life. (See *The Ethics of Care*.)
+* **The personal is political:** Issues like housework, care and safety at home are matters of justice, not just private life. (See [*The Ethics of Care*](/reading/ethics/ethics-of-care/).)
 
 **Debates within and around feminism:**
-Feminists disagree with each other about many issues, and critics question some feminist claims. Like any big tradition, it contains many views. (See *How to Disagree Well*.)
+Feminists disagree with each other about many issues, and critics question some feminist claims. Like any big tradition, it contains many views. (See [*How to Disagree Well*](/reading/the-toolbox/how-to-disagree-well/).)
 
 **Why it matters:**
 Questions about fairness between the sexes touch nearly everyone's life.

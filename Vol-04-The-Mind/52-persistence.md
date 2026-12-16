@@ -14,9 +14,9 @@ Two people start learning the guitar. One quits after a month. The other is stil
 **What helps people persist:**
 * **Purpose:** Knowing why something matters to you. (See *Vocation*.)
 * **Interest:** Enjoying the activity itself, not just results. (See *Flow*.)
-* **Habits:** Making practice automatic, so it doesn't rely on willpower every day. (See *Habits* and *Is Willpower a Muscle That Gets Tired?*)
-* **Belief in growth:** Seeing ability as something that develops with effort. (See *The Joy of Being a Beginner*.)
-* **Support:** People who encourage you. (See *Choosing Your Friends, Choosing Your Life*.)
+* **Habits:** Making practice automatic, so it doesn't rely on willpower every day. (See *Habits* and [*Is Willpower a Muscle That Gets Tired?*](/reading/the-mind/is-willpower-limited/))
+* **Belief in growth:** Seeing ability as something that develops with effort. (See [*The Joy of Being a Beginner*](/reading/meaning-of-life/being-a-beginner/).)
+* **Support:** People who encourage you. (See [*Choosing Your Friends, Choosing Your Life*](/reading/meaning-of-life/choosing-friends/).)
 
 **"Grit":**
 Psychologist Angela Duckworth popularized the idea of **grit**: passion and perseverance for long-term goals. Later research has debated how distinct grit is from conscientiousness and how much it predicts success.

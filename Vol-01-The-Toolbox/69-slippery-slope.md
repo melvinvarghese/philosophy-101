@@ -17,16 +17,16 @@ This is a **slippery slope** argument: allowing one thing will lead, step by ste
 A slippery slope argument fails when:
 * The steps aren't actually likely to follow from each other.
 * There's no reason we couldn't stop partway.
-* The extreme outcome is used to scare rather than reason. (See *Logical Fallacies*.)
+* The extreme outcome is used to scare rather than reason. (See [*Logical Fallacies*](/reading/the-toolbox/logical-fallacies/).)
 
 **When slopes really are slippery:**
 Not every slope argument is bad. Sometimes one change really does make the next more likely:
-* **Precedent:** Legal decisions build on earlier ones. (See *How Should Judges Read the Law?*)
-* **Habits:** Small dishonesties can make bigger ones easier. (See *Is It Wrong to Break a Small Rule?*)
-* **Normalization:** What once seemed shocking can become ordinary. (See the debates in *Should People Be Allowed to Choose When They Die?*)
+* **Precedent:** Legal decisions build on earlier ones. (See [*How Should Judges Read the Law?*](/reading/philosophy-of-law/how-judges-read-the-law/))
+* **Habits:** Small dishonesties can make bigger ones easier. (See [*Is It Wrong to Break a Small Rule?*](/reading/ethics/small-rules/))
+* **Normalization:** What once seemed shocking can become ordinary. (See the debates in [*Should People Be Allowed to Choose When They Die?*](/reading/ethics/euthanasia/))
 
 **The vagueness connection:**
-Slippery slopes often rely on vagueness: if there's no sharp line, how can we stop? But lack of a sharp line doesn't mean no line. Day and night blend at dusk, yet noon and midnight are clearly different. (See *The Paradox of the Heap: When Do Grains Become a Pile?*)
+Slippery slopes often rely on vagueness: if there's no sharp line, how can we stop? But lack of a sharp line doesn't mean no line. Day and night blend at dusk, yet noon and midnight are clearly different. (See [*The Paradox of the Heap: When Do Grains Become a Pile?*](/reading/the-toolbox/the-paradox-of-the-heap/))
 
 **How to evaluate one:**
 1. What exactly are the steps?

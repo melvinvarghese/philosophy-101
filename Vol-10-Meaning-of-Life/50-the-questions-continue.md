@@ -15,7 +15,7 @@ That's not a trick. It's the nature of philosophy.
 
 **Why philosophy keeps asking:**
 * **Big questions are hard.** What is a good life? What is real? What can we know? Brilliant people have disagreed for thousands of years.
-* **Answers are personal too.** Some questions can only be answered by how you live. (See *Writing Your Own Philosophy of Life*.)
+* **Answers are personal too.** Some questions can only be answered by how you live. (See [*Writing Your Own Philosophy of Life*](/reading/meaning-of-life/your-own-philosophy/).)
 * **Questions keep us humble and curious.** (See *Intellectual Humility* and *Curiosity*.)
 
 **Russell's point:**
@@ -26,7 +26,7 @@ The poet John Keats praised the ability to remain "in uncertainties, mysteries, 
 
 **How to keep asking:**
 * Keep a notebook of questions, not just answers.
-* Talk with people who see things differently. (See *How to Disagree Well*.)
+* Talk with people who see things differently. (See [*How to Disagree Well*](/reading/the-toolbox/how-to-disagree-well/).)
 * Return to old questions as you change; you'll answer them differently at different ages. (See *Growing Older*.)
 * Read the originals when you're ready. (See *How to Read Philosophy*.)
 

@@ -20,7 +20,7 @@ Personal identity follows **consciousness and memory**, not the body. You are th
 
 **The problems:**
 * **Forgetting:** Thomas Reid imagined a brave officer who remembers being flogged as a boy, and an old general who remembers being the officer but not the boy. By Locke's rule, the general is the officer and the officer is the boy, but the general isn't the boy. That's contradictory.
-* **False memories:** You can "remember" things that never happened. (See *Memory: Can You Trust Your Own Past?*)
+* **False memories:** You can "remember" things that never happened. (See [*Memory: Can You Trust Your Own Past?*](/reading/epistemology/can-you-trust-memory/))
 * **Duplicates:** If memories could be copied into two bodies, which one would be you? (See *The Teleporter*.)
 
 **Animalism:**

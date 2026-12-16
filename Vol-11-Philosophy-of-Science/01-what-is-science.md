@@ -21,12 +21,12 @@ Science is a way of learning about the natural world by:
 * **Sharing results** so others can check and repeat them.
 
 **What makes it special:**
-* **It corrects itself.** Scientists are human and make mistakes, but the system is designed to catch them over time. (See *Learning from Mistakes*.)
+* **It corrects itself.** Scientists are human and make mistakes, but the system is designed to catch them over time. (See [*Learning from Mistakes*](/reading/epistemology/learning-from-mistakes/).)
 * **It's public.** A result only counts if others can see how it was reached.
 * **It's humble about certainty.** Even well-established theories stay open to revision. (See *Falsifiability*.)
 
 **What it's not:**
-Science isn't a list of facts to memorize. It's not just "whatever scientists say." And it's not the only way to understand life: questions of value, meaning and beauty need other tools. (See *Is Science Value-Free?*)
+Science isn't a list of facts to memorize. It's not just "whatever scientists say." And it's not the only way to understand life: questions of value, meaning and beauty need other tools. (See [*Is Science Value-Free?*](/reading/epistemology/is-science-value-free/))
 
 **Big questions in this volume:**
 * How do observations turn into theories?

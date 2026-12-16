@@ -26,7 +26,7 @@ Leibniz asked: if God had placed the entire universe three feet to the left, wou
 Einstein's relativity combined space and time into **spacetime** and showed it can bend and stretch. Mass curves spacetime, and that curvature is gravity. Space isn't a passive stage; it takes part in the play. (See *What Is Time?*)
 
 **And "empty" space?**
-Modern physics says even a perfect vacuum is never truly empty: it's filled with fields and fleeting fluctuations. "Nothing" turns out to be complicated. (See *Why Is There Something Rather Than Nothing?*)
+Modern physics says even a perfect vacuum is never truly empty: it's filled with fields and fleeting fluctuations. "Nothing" turns out to be complicated. (See [*Why Is There Something Rather Than Nothing?*](/reading/metaphysics/something-rather-than-nothing/))
 
 ### Reflection
 *Look at the space between two objects near you. Is it "something" or "nothing"? What would you need to know to decide?*

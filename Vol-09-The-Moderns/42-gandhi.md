@@ -27,7 +27,7 @@ He spun his own cloth, lived simply and urged self-reliance, influenced by Tolst
 Martin Luther King Jr., Nelson Mandela and many others drew on his methods.
 
 **Complexities:**
-Historians also discuss his more troubling views and actions, including early statements about Black South Africans. Like other exemplars, he can inspire without being beyond criticism. (See *Learning Goodness from Good People*.)
+Historians also discuss his more troubling views and actions, including early statements about Black South Africans. Like other exemplars, he can inspire without being beyond criticism. (See [*Learning Goodness from Good People*](/reading/ethics/learning-from-good-people/).)
 
 ### Reflection
 *Is there an injustice you could resist without hatred? What would "holding firmly to truth" look like in that situation?*

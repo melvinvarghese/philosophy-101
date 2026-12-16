@@ -19,16 +19,16 @@ Do you go back?
 * "Nobody will ever know."
 
 **Why many say give it back:**
-* **It's not yours:** Keeping money you know isn't yours is a form of taking. (See *Is It Ever Right to Steal?*)
-* **Who pays:** Often the cashier, not the company, must cover the shortfall from wages. (See *Fairness: I Cut, You Choose*.)
-* **Character:** Small honest acts build the kind of person you are. Aristotle said we become just by doing just acts. (See *Virtue Ethics: Be a Good Person*.)
-* **The Ring of Gyges:** Would you behave differently if you could be seen? (See *The Ring of Gyges: Would You Be Good If No One Could See?*)
+* **It's not yours:** Keeping money you know isn't yours is a form of taking. (See [*Is It Ever Right to Steal?*](/reading/ethics/is-it-ever-right-to-steal/))
+* **Who pays:** Often the cashier, not the company, must cover the shortfall from wages. (See [*Fairness: I Cut, You Choose*](/reading/ethics/fairness/).)
+* **Character:** Small honest acts build the kind of person you are. Aristotle said we become just by doing just acts. (See [*Virtue Ethics: Be a Good Person*](/reading/ethics/virtue-ethics/).)
+* **The Ring of Gyges:** Would you behave differently if you could be seen? (See [*The Ring of Gyges: Would You Be Good If No One Could See?*](/reading/ethics/the-ring-of-gyges/))
 
 **The big company question:**
-Does it matter whether the victim is a person or a corporation? Some argue harm to an impersonal entity matters less. Others say honesty isn't about the size of the victim. (See *Can a Company Be Morally Responsible?*)
+Does it matter whether the victim is a person or a corporation? Some argue harm to an impersonal entity matters less. Others say honesty isn't about the size of the victim. (See [*Can a Company Be Morally Responsible?*](/reading/ethics/can-companies-be-moral/))
 
 **Small things, big habits:**
-Ethics is often less about dramatic dilemmas and more about everyday moments like this. (See *Is It Wrong to Break a Small Rule?* and *Integrity: The Same Person When No One Is Watching*.)
+Ethics is often less about dramatic dilemmas and more about everyday moments like this. (See [*Is It Wrong to Break a Small Rule?*](/reading/ethics/small-rules/) and [*Integrity: The Same Person When No One Is Watching*](/reading/ethics/integrity/).)
 
 **Lost wallets:**
 In a large 2019 study, researchers "lost" thousands of wallets in cities around the world. Surprisingly, wallets containing more money were returned **more** often, suggesting many people care about honesty more than we might expect.

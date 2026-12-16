@@ -11,7 +11,7 @@ permalink: "/reading/aesthetics/color-and-emotion/"
 
 A room painted deep red feels different from one painted pale blue. We call colors "warm" and "cool," "loud" and "soft." We feel "blue" when sad and "see red" when angry.
 
-How can a color, a wavelength of light, carry a feeling? (See *Do Colors Exist?*)
+How can a color, a wavelength of light, carry a feeling? (See [*Do Colors Exist?*](/reading/metaphysics/do-colors-exist/))
 
 **Goethe's theory of colors:**
 The poet Goethe (1810) studied how colors *feel*, not just how they work physically. He described yellow as cheerful and warm, blue as cool and drawing us into the distance. Physicists rejected parts of his science, but artists loved his attention to experience.
@@ -25,7 +25,7 @@ The painter Wassily Kandinsky believed colors work directly on the soul, like mu
 * **Personal:** a color may carry memories only you have. (See *Nostalgia*.)
 
 **Color in art and life:**
-Painters, filmmakers and designers use color to guide feeling. (See *What Can Film Do That Other Arts Can't?*) Even this website gives each volume its own color.
+Painters, filmmakers and designers use color to guide feeling. (See [*What Can Film Do That Other Arts Can't?*](/reading/aesthetics/what-film-does/)) Even this website gives each volume its own color.
 
 ### Reflection
 *What color do you associate most strongly with a particular feeling or memory? Where do you think that association came from?*

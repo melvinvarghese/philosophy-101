@@ -29,12 +29,12 @@ In the 1920s, major light-bulb makers agreed to limit bulb life to about 1,000 h
 * **Safety:** Old devices without updates can be security risks.
 
 **The criticism:**
-* **Honesty:** Hiding a short lifespan from buyers is a kind of deception. (See *Lying vs. Misleading*.)
-* **Waste:** Millions of tonnes of electronic waste pile up each year, often shipped to poorer countries. (See *Climate Change: Who Should Pay?*)
-* **Ownership:** If you can't repair or update what you bought, do you really own it? (See *Do You Own What You Buy? The Right to Repair*.)
+* **Honesty:** Hiding a short lifespan from buyers is a kind of deception. (See [*Lying vs. Misleading*](/reading/philosophy-of-language/lying-vs-misleading/).)
+* **Waste:** Millions of tonnes of electronic waste pile up each year, often shipped to poorer countries. (See [*Climate Change: Who Should Pay?*](/reading/politics/climate-justice/))
+* **Ownership:** If you can't repair or update what you bought, do you really own it? (See [*Do You Own What You Buy? The Right to Repair*](/reading/philosophy-of-technology/right-to-repair/).)
 
 **The deeper question:**
-Heidegger worried that technology turns everything into a resource to be used up. A throwaway culture may teach us to treat objects, and perhaps people, as disposable. (See *Heidegger: When Everything Becomes a Resource*.)
+Heidegger worried that technology turns everything into a resource to be used up. A throwaway culture may teach us to treat objects, and perhaps people, as disposable. (See [*Heidegger: When Everything Becomes a Resource*](/reading/philosophy-of-technology/heidegger-on-technology/).)
 
 **What's changing:**
 The European Union now requires a common charging port for phones and is pushing for replaceable batteries. India has adopted a similar common-charger rule.

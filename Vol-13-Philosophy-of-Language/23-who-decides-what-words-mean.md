@@ -29,14 +29,14 @@ Some languages have official bodies, like the Académie française for French, w
 * "Nice" once meant "foolish" or "ignorant."
 * "Awful" once meant "full of awe."
 * Shakespeare invented or popularized many words still used today.
-(See *What Does It Mean to Mean Something?*)
+(See [*What Does It Mean to Mean Something?*](/reading/philosophy-of-language/what-is-meaning/))
 
 **Why rules still matter:**
-* **Clarity:** Shared standards help people understand each other, especially in law, science and formal writing. (See *Ambiguity: When Words Mean Two Things*.)
+* **Clarity:** Shared standards help people understand each other, especially in law, science and formal writing. (See [*Ambiguity: When Words Mean Two Things*](/reading/philosophy-of-language/ambiguity/).)
 * **Context:** Different settings call for different registers: texting a friend vs. writing a job application.
 
 **Power and "correctness":**
-What counts as "proper" often reflects the speech of the powerful. Dialects of less powerful groups have been unfairly labeled "incorrect." (See *Who Gets Believed? Epistemic Injustice*.)
+What counts as "proper" often reflects the speech of the powerful. Dialects of less powerful groups have been unfairly labeled "incorrect." (See [*Who Gets Believed? Epistemic Injustice*](/reading/epistemology/who-gets-believed/).)
 
 ### Reflection
 *Is there a word or phrase whose new meaning annoys you? Is it actually causing confusion, or just change?*

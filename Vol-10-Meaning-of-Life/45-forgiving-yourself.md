@@ -19,14 +19,14 @@ Like forgiving others, it means letting go of ongoing resentment, here directed 
 **What it isn't:**
 * **Excusing yourself:** "It wasn't really my fault" when it was.
 * **Forgetting:** The lesson should stay.
-* **Skipping repair:** If you harmed someone, self-forgiveness doesn't replace apologizing or making amends. (See *What Makes a Real Apology?*)
+* **Skipping repair:** If you harmed someone, self-forgiveness doesn't replace apologizing or making amends. (See [*What Makes a Real Apology?*](/reading/ethics/apologies/))
 
 **When is it deserved?**
 Philosophers suggest self-forgiveness is most fitting when you have:
 1. **Honestly acknowledged** what you did. (See *Self-Deception*.)
 2. **Felt appropriate remorse**, not endless shame. (See *Shame and Guilt*.)
 3. **Tried to repair** the harm where possible.
-4. **Committed to change.** (See *Learning From Mistakes*.)
+4. **Committed to change.** (See [*Learning From Mistakes*](/reading/epistemology/learning-from-mistakes/).)
 
 **Why it matters:**
 Endless self-punishment rarely helps anyone. It can trap you in the past and even make you less able to do good now. (See *Regret*.)

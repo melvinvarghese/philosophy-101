@@ -18,17 +18,17 @@ The psychologist Philip Tetlock spent about two decades collecting thousands of 
 Borrowing an image from the philosopher Isaiah Berlin, Tetlock found:
 * **Hedgehogs**, who know "one big thing" and fit everything into one theory, tended to predict worse, especially the famous, confident ones.
 * **Foxes**, who know "many little things," draw on many sources and adjust their views, tended to predict better.
-(See *Isaiah Berlin: Many Goods, No Perfect Answer*.)
+(See [*Isaiah Berlin: Many Goods, No Perfect Answer*](/reading/the-moderns/isaiah-berlin/).)
 
 **Superforecasters:**
 In later research, Tetlock's team found ordinary volunteers who predicted world events remarkably well. Their habits:
-* Thinking in **probabilities**, not certainties. (See *Thinking in Probabilities: How Sure Should You Be?*)
-* Starting with **base rates**. (See *Base Rates: The Number Everyone Forgets*.)
+* Thinking in **probabilities**, not certainties. (See [*Thinking in Probabilities: How Sure Should You Be?*](/reading/epistemology/thinking-in-probabilities/))
+* Starting with **base rates**. (See [*Base Rates: The Number Everyone Forgets*](/reading/the-toolbox/base-rates/).)
 * **Updating** often as new information arrives.
-* Being open-minded and **keeping score** of their mistakes. (See *Keep a Decision Journal*.)
+* Being open-minded and **keeping score** of their mistakes. (See [*Keep a Decision Journal*](/reading/the-toolbox/decision-journal/).)
 
 **Limits of prediction:**
-* Some systems are chaotic: small changes have huge effects. (See *The Butterfly Effect: Tiny Causes, Huge Results*.)
+* Some systems are chaotic: small changes have huge effects. (See [*The Butterfly Effect: Tiny Causes, Huge Results*](/reading/metaphysics/the-butterfly-effect/).)
 * Rare, surprising events can upend everything.
 
 **What this means:**

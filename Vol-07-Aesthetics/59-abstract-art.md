@@ -17,16 +17,16 @@ Some viewers are moved to tears. Others think: "My child could do that."
 Art that doesn't try to represent recognizable things. It uses color, shape, line and texture for their own sake.
 
 **Why artists turned abstract:**
-* **Photography:** Once cameras could capture reality, painting was freed to explore other things. (See *Can a Photograph Be Art?*)
-* **Music as a model:** Wassily Kandinsky, often called one of the first abstract painters, compared colors to musical notes. Music moves us without depicting anything; why not painting? (See *Why Does Music Move Us?*)
+* **Photography:** Once cameras could capture reality, painting was freed to explore other things. (See [*Can a Photograph Be Art?*](/reading/aesthetics/can-photography-be-art/))
+* **Music as a model:** Wassily Kandinsky, often called one of the first abstract painters, compared colors to musical notes. Music moves us without depicting anything; why not painting? (See [*Why Does Music Move Us?*](/reading/aesthetics/why-music-moves-us/))
 * **Spiritual aims:** Kandinsky, Hilma af Klint and Piet Mondrian sought to express inner or spiritual realities beyond appearances.
 * **Emotion and action:** Jackson Pollock's drip paintings record the energy of their making.
 
 **Mark Rothko:**
-Rothko said he was interested in expressing basic human emotions like tragedy and ecstasy. Many people report powerful feelings before his paintings. (See *The Sublime: Beauty that Terrifies*.)
+Rothko said he was interested in expressing basic human emotions like tragedy and ecstasy. Many people report powerful feelings before his paintings. (See [*The Sublime: Beauty that Terrifies*](/reading/aesthetics/the-sublime/).)
 
 **"My child could do that":**
-* Maybe, physically. But could they choose **these** colors, proportions and scale, after years of searching? (See *Is a Child's Drawing Art?*)
+* Maybe, physically. But could they choose **these** colors, proportions and scale, after years of searching? (See [*Is a Child's Drawing Art?*](/reading/aesthetics/childrens-art/))
 * The value may lie in the ideas and the history, not just the skill.
 
 **How to look at abstract art:**

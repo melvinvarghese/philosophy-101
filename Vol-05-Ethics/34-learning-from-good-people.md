@@ -25,7 +25,7 @@ If you want to know the right thing to do, Aristotle said, ask what a person of 
 
 **The worries:**
 * Admired people can have hidden flaws.
-* Admiration can be biased by charisma or fame. (See *Is Beauty Only Skin-Deep?*)
+* Admiration can be biased by charisma or fame. (See [*Is Beauty Only Skin-Deep?*](/reading/aesthetics/beauty-in-people/))
 * Copying someone's actions isn't the same as understanding why they were good.
 
 **The healthy way:**

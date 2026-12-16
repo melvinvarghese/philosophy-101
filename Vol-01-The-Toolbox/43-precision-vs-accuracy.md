@@ -20,7 +20,7 @@ A very precise number can create false confidence. "Our new product will increas
 
 **Common traps:**
 * **False precision:** Reporting more detail than the evidence supports. "The universe will end in 10,342,000,000 years."
-* **Measuring the wrong thing precisely:** A perfectly measured number that doesn't capture what matters. (See *The Map Is Not the Territory*.)
+* **Measuring the wrong thing precisely:** A perfectly measured number that doesn't capture what matters. (See [*The Map Is Not the Territory*](/reading/the-toolbox/map-and-territory/).)
 * **Mistaking consistency for truth:** A scale that's always 2 kg off gives very consistent, very wrong readings.
 
 **Better habits:**

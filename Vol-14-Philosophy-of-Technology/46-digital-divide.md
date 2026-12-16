@@ -20,21 +20,21 @@ This is the **digital divide**: the gap between those with access to digital tec
 
 **Why it matters:**
 As more of life moves online, lacking access means being cut off from:
-* **Education.** (See *What Is School For?*)
+* **Education.** (See [*What Is School For?*](/reading/politics/what-is-school-for/))
 * **Jobs and banking.**
-* **Government services and voting information.** (See *Democracy: Why Let Everyone Vote?*)
+* **Government services and voting information.** (See [*Democracy: Why Let Everyone Vote?*](/reading/politics/democracy/))
 * **Health information and telemedicine.**
 
 **Justice questions:**
-* Is internet access a **right**, like clean water or education? Some countries and the United Nations have discussed access as connected to human rights. (See *Human Rights: Where Do They Come From?*)
-* Who should pay to close the gap: governments, companies, or users? (See *The Welfare State: Safety Net or Hammock?*)
-* Does technology widen existing inequalities, or reduce them? (See *Equality: Equal in What?*)
+* Is internet access a **right**, like clean water or education? Some countries and the United Nations have discussed access as connected to human rights. (See [*Human Rights: Where Do They Come From?*](/reading/politics/human-rights/))
+* Who should pay to close the gap: governments, companies, or users? (See [*The Welfare State: Safety Net or Hammock?*](/reading/politics/welfare-state/))
+* Does technology widen existing inequalities, or reduce them? (See [*Equality: Equal in What?*](/reading/politics/equality/))
 
 **Beyond access:**
-Older people, people with disabilities and those speaking minority languages may find digital services hard to use, even with access. Good design includes everyone. (See *Smart Cities: Efficient or Watched?*)
+Older people, people with disabilities and those speaking minority languages may find digital services hard to use, even with access. Good design includes everyone. (See [*Smart Cities: Efficient or Watched?*](/reading/philosophy-of-technology/smart-cities/))
 
 **Capabilities:**
-Amartya Sen's capability approach asks what people can actually do. Digital access increasingly shapes those capabilities. (See *Amartya Sen: Development as Freedom*.)
+Amartya Sen's capability approach asks what people can actually do. Digital access increasingly shapes those capabilities. (See [*Amartya Sen: Development as Freedom*](/reading/the-moderns/amartya-sen/).)
 
 ### Reflection
 *If your internet disappeared for a month, what would you be unable to do? What does that say about access as a right?*

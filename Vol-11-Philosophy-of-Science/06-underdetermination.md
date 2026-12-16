@@ -17,14 +17,14 @@ Science faces this problem at a much larger scale.
 Evidence is said to **underdetermine** theory when more than one theory fits all the available evidence. Data alone doesn't tell you which to accept.
 
 **A historical example:**
-For decades, astronomers could explain the movements of planets using either Ptolemy's Earth-centered system (with its complicated circles on circles) or Copernicus's Sun-centered system. Early on, both made similarly accurate predictions. (See *Ptolemy: Being Wrong Brilliantly*.)
+For decades, astronomers could explain the movements of planets using either Ptolemy's Earth-centered system (with its complicated circles on circles) or Copernicus's Sun-centered system. Early on, both made similarly accurate predictions. (See [*Ptolemy: Being Wrong Brilliantly*](/reading/the-ancients/ptolemy/).)
 
 **Duhem and Quine:**
 The physicist Pierre Duhem and the philosopher W.V.O. Quine pointed out that we never test a single hypothesis alone. Every test relies on background assumptions: that the equipment works, that other laws hold. When a prediction fails, you can always blame one of these instead of the main theory.
 
 **So how do scientists choose?**
 Beyond fitting the data, they weigh **theoretical virtues**:
-* **Simplicity:** Fewer assumptions. (See *Mental Razors: Occam and Hanlon*.)
+* **Simplicity:** Fewer assumptions. (See [*Mental Razors: Occam and Hanlon*](/reading/the-toolbox/razors-occam-hanlon/).)
 * **Scope:** Explains more kinds of things.
 * **Fruitfulness:** Leads to new discoveries.
 * **Coherence:** Fits with other well-established knowledge.

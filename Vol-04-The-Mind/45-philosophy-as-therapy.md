@@ -17,12 +17,12 @@ Epicurus is reported to have said that philosophy which doesn't relieve human su
 
 **Ancient therapies:**
 * **Stoics:** Distress comes from our judgments about events. Change the judgment, and the feeling changes. (See *Epictetus*.)
-* **Epicureans:** Fear of death and the gods causes needless suffering; correct the false beliefs behind them. (See *Death: Should We Fear It?*)
+* **Epicureans:** Fear of death and the gods causes needless suffering; correct the false beliefs behind them. (See [*Death: Should We Fear It?*](/reading/meaning-of-life/death/))
 * **Skeptics:** Suspending judgment brings peace of mind. (See *Pyrrho and the Skeptics*.)
 * **Buddhism:** Craving causes suffering; understanding and practice can release it. (See *Eastern Wisdom*.)
 
 **The modern connection:**
-Albert Ellis and Aaron Beck, founders of approaches that led to **cognitive behavioural therapy (CBT)**, acknowledged the influence of Stoic ideas. CBT helps people notice unhelpful thoughts ("I always fail") and test them against evidence. (See *Thinking About Thinking*.)
+Albert Ellis and Aaron Beck, founders of approaches that led to **cognitive behavioural therapy (CBT)**, acknowledged the influence of Stoic ideas. CBT helps people notice unhelpful thoughts ("I always fail") and test them against evidence. (See [*Thinking About Thinking*](/reading/the-toolbox/thinking-about-thinking/).)
 
 **Philosophical practices that help many people:**
 * Distinguish what you can control from what you can't. (See *Stoicism*.)

@@ -17,13 +17,13 @@ So is "international law" really law?
 * **Treaties:** Agreements between states, like those on trade, climate or the law of the sea.
 * **Customary law:** Practices states follow because they believe they're legally required, like diplomatic immunity.
 * **Institutions:** The United Nations, the International Court of Justice and the International Criminal Court.
-* **Human rights law:** Rules about how states must treat people. (See *Human Rights: Where Do They Come From?*)
+* **Human rights law:** Rules about how states must treat people. (See [*Human Rights: Where Do They Come From?*](/reading/politics/human-rights/))
 
 **The skeptic's view:**
-John Austin argued law requires a sovereign who issues commands backed by threats. Since there's no global sovereign, international law is only "positive morality," not true law. (See *What Is Law?*)
+John Austin argued law requires a sovereign who issues commands backed by threats. Since there's no global sovereign, international law is only "positive morality," not true law. (See [*What Is Law?*](/reading/philosophy-of-law/what-is-law/))
 
 **H.L.A. Hart's reply:**
-Hart argued international law lacks some features of developed legal systems, but states still treat its rules as binding standards, argue about them in legal terms, and criticize violations. (See *Legal Positivism: Law Is What Is Posited*.)
+Hart argued international law lacks some features of developed legal systems, but states still treat its rules as binding standards, argue about them in legal terms, and criticize violations. (See [*Legal Positivism: Law Is What Is Posited*](/reading/philosophy-of-law/legal-positivism/).)
 
 **Why states comply (usually):**
 * **Reputation and reciprocity:** Breaking treaties makes others less willing to cooperate.
@@ -31,7 +31,7 @@ Hart argued international law lacks some features of developed legal systems, bu
 * **Domestic pressure:** Citizens and courts may demand compliance.
 
 **The hard cases:**
-Powerful states sometimes ignore international law, especially in war. (See *The Melian Dialogue: The Strong Do What They Can*.) Yet even violators usually claim to be following it, which suggests its norms carry real weight.
+Powerful states sometimes ignore international law, especially in war. (See [*The Melian Dialogue: The Strong Do What They Can*](/reading/the-ancients/the-melian-dialogue/).) Yet even violators usually claim to be following it, which suggests its norms carry real weight.
 
 ### Reflection
 *Why do you think countries follow rules no one can force them to obey? Are those the same reasons you follow rules?*

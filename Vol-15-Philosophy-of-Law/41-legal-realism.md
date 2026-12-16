@@ -17,19 +17,19 @@ In the early twentieth century, American thinkers like Oliver Wendell Holmes Jr.
 Holmes famously wrote that the prophecies of what the courts will do in fact are what he meant by the law. He also wrote that the life of the law has not been logic; it has been experience.
 
 **Key ideas:**
-* **Rules don't decide cases alone:** Legal rules are often vague or conflicting, so judges must choose. (See *How Should Judges Read the Law?*)
-* **Judges are human:** Their backgrounds, values and politics influence decisions. (See *Motivated Reasoning: Thinking Like a Lawyer for Yourself*.)
+* **Rules don't decide cases alone:** Legal rules are often vague or conflicting, so judges must choose. (See [*How Should Judges Read the Law?*](/reading/philosophy-of-law/how-judges-read-the-law/))
+* **Judges are human:** Their backgrounds, values and politics influence decisions. (See [*Motivated Reasoning: Thinking Like a Lawyer for Yourself*](/reading/the-toolbox/motivated-reasoning/).)
 * **Study outcomes:** Lawyers should predict what judges will do, using facts about judges and society, not just doctrine.
 
 **Influence:**
-Realism helped inspire empirical study of courts, and later movements like critical legal studies, which argued law often serves the powerful. (See *Power: Who Really Has It?*)
+Realism helped inspire empirical study of courts, and later movements like critical legal studies, which argued law often serves the powerful. (See [*Power: Who Really Has It?*](/reading/politics/power/))
 
 **Criticisms:**
-* **Hart's reply:** Most legal questions are easy and settled by rules. Hard cases are the exception. (See *Legal Positivism: Law Is What Is Posited*.)
+* **Hart's reply:** Most legal questions are easy and settled by rules. Hard cases are the exception. (See [*Legal Positivism: Law Is What Is Posited*](/reading/philosophy-of-law/legal-positivism/).)
 * **Self-undermining:** If law is only prediction, what does a judge consult when deciding? Not a prediction of themselves.
 
 **The lasting lesson:**
-Paying attention to the human side of judging helps us design fairer systems. (See *Should Algorithms Help Judges Decide?*)
+Paying attention to the human side of judging helps us design fairer systems. (See [*Should Algorithms Help Judges Decide?*](/reading/philosophy-of-law/ai-judges/))
 
 ### Reflection
 *When someone in authority made a decision about you, how much do you think the rules mattered, and how much the person?*

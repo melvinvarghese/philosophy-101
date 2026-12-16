@@ -14,13 +14,13 @@ permalink: "/reading/epistemology/scientific-consensus/"
 Sometimes consensus is strong evidence. Sometimes experts have all been wrong together. How can a non-expert tell the difference?
 
 **Why consensus usually matters:**
-* Experts have studied the evidence far more than most of us can. (See *Testimony: Why Trust Experts?*)
+* Experts have studied the evidence far more than most of us can. (See [*Testimony: Why Trust Experts?*](/reading/epistemology/trusting-experts/))
 * In science, ideas are constantly challenged. Consensus that survives that challenge is hard-won.
-* When many **independent** lines of evidence agree, error is less likely. (See *Can Crowds Be Wise?*)
+* When many **independent** lines of evidence agree, error is less likely. (See [*Can Crowds Be Wise?*](/reading/epistemology/wisdom-of-crowds/))
 
 **When to be more careful:**
 * **Is it real consensus** or just loud voices? Who actually agrees, and about what exactly?
-* **Is it within their expertise?** (See *Logical Fallacies*: appeal to authority.)
+* **Is it within their expertise?** (See [*Logical Fallacies*](/reading/the-toolbox/logical-fallacies/): appeal to authority.)
 * **Is there independence,** or did everyone copy one early study? (See *The Replication Crisis*.)
 * **Are there strong incentives** pushing toward one answer?
 

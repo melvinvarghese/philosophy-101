@@ -17,22 +17,22 @@ So what's the harm?
 Presenting someone else's words, ideas or work as your own, without credit.
 
 **Why it's wrong:**
-* **Deception:** The core wrong is lying. You're telling readers or teachers, "I made this," and it's false. (See *Is Lying Ever Okay?*)
-* **Unfairness:** Others who did honest work are judged against you. (See *Fairness: I Cut, You Choose*.)
+* **Deception:** The core wrong is lying. You're telling readers or teachers, "I made this," and it's false. (See [*Is Lying Ever Okay?*](/reading/ethics/is-lying-ever-okay/))
+* **Unfairness:** Others who did honest work are judged against you. (See [*Fairness: I Cut, You Choose*](/reading/ethics/fairness/).)
 * **Theft of credit:** The original creator loses recognition they earned.
-* **Self-harm:** In learning, the point is to develop your own thinking. Copying robs you of that. (See *Is Cheating in a Game Really Wrong?*)
+* **Self-harm:** In learning, the point is to develop your own thinking. Copying robs you of that. (See [*Is Cheating in a Game Really Wrong?*](/reading/ethics/cheating-in-games/))
 
 **Gray areas:**
 * **Common knowledge:** You don't need to cite that water boils at 100°C at sea level.
-* **Influence:** Every writer is shaped by what they've read. When does inspiration become copying? (See *Originality: Is Anything Truly New?*)
+* **Influence:** Every writer is shaped by what they've read. When does inspiration become copying? (See [*Originality: Is Anything Truly New?*](/reading/aesthetics/originality/))
 * **Cultural differences:** Some traditions treated copying masters as a mark of respect and learning.
 * **Self-plagiarism:** Reusing your own old work without saying so.
 
 **AI and plagiarism:**
-If you submit text written by an AI as your own, is that plagiarism? Many schools treat it that way, because the deception is the same: claiming work you didn't do. (See *Can a Machine Make Art?*)
+If you submit text written by an AI as your own, is that plagiarism? Many schools treat it that way, because the deception is the same: claiming work you didn't do. (See [*Can a Machine Make Art?*](/reading/aesthetics/can-machines-make-art/))
 
 **The positive side:**
-Citing sources isn't just avoiding punishment. It joins a conversation, shows others where to look, and honors those whose work helped you. (See *Go to the Source: Primary vs. Secondary*.)
+Citing sources isn't just avoiding punishment. It joins a conversation, shows others where to look, and honors those whose work helped you. (See [*Go to the Source: Primary vs. Secondary*](/reading/epistemology/primary-sources/).)
 
 ### Reflection
 *Have you ever been tempted to copy work? What would you have lost, besides the risk of getting caught?*

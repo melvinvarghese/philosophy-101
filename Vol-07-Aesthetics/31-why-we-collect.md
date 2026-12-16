@@ -24,7 +24,7 @@ Why?
 The philosopher Walter Benjamin, himself a book collector, wrote that collectors rescue objects from being merely useful or merely for sale. In the collection, each object becomes special, almost magical.
 
 **The shadow side:**
-* **Never enough:** Collections can become endless chasing. (See *How Much Is Enough?*)
+* **Never enough:** Collections can become endless chasing. (See [*How Much Is Enough?*](/reading/meaning-of-life/enough/))
 * **Possession vs. enjoyment:** Owning things can replace actually experiencing them.
 
 **Collecting without owning:**

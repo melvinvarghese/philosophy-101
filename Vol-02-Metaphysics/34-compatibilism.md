@@ -9,7 +9,7 @@ permalink: "/reading/metaphysics/compatibilism/"
 
 # Compatibilism: Free Will Without Magic
 
-If every event has a cause, including every thought in your brain, how can you be free? (See *Free Will: Do You Have a Choice?*)
+If every event has a cause, including every thought in your brain, how can you be free? (See [*Free Will: Do You Have a Choice?*](/reading/metaphysics/determinism-vs-free-will/))
 
 Many people assume we must pick: either determinism is true and freedom is an illusion, or we have some magical power to escape cause and effect.
 

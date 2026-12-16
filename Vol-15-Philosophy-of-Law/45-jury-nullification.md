@@ -14,16 +14,16 @@ A defendant clearly broke a law. But the jury believes the law is unjust, or the
 This is **jury nullification**: a jury acquitting despite the evidence, because of conscience.
 
 **Historical examples:**
-* In 1670, London jurors acquitted the Quakers William Penn and William Mead of unlawful assembly, against the judge's wishes. The jurors were imprisoned, but a higher court ruled jurors couldn't be punished for their verdict. (See *Civil Disobedience: When Can You Break the Law?*)
-* In the 1850s, some northern US juries refused to convict people accused of helping enslaved people escape under the Fugitive Slave Act. (See *Is an Unjust Law Still a Law?*)
+* In 1670, London jurors acquitted the Quakers William Penn and William Mead of unlawful assembly, against the judge's wishes. The jurors were imprisoned, but a higher court ruled jurors couldn't be punished for their verdict. (See [*Civil Disobedience: When Can You Break the Law?*](/reading/politics/civil-disobedience/))
+* In the 1850s, some northern US juries refused to convict people accused of helping enslaved people escape under the Fugitive Slave Act. (See [*Is an Unjust Law Still a Law?*](/reading/philosophy-of-law/unjust-law/))
 
 **The case for:**
-* **A check on unjust laws:** Juries represent the community's conscience against harsh or oppressive laws. (See *Natural Law: A Higher Standard*.)
-* **Mercy:** Juries can avoid disproportionate punishment. (See *Mercy: Can Justice Ever Be Too Strict?*)
+* **A check on unjust laws:** Juries represent the community's conscience against harsh or oppressive laws. (See [*Natural Law: A Higher Standard*](/reading/philosophy-of-law/natural-law/).)
+* **Mercy:** Juries can avoid disproportionate punishment. (See [*Mercy: Can Justice Ever Be Too Strict?*](/reading/philosophy-of-law/mercy-and-pardons/))
 
 **The case against:**
-* **Lawlessness:** Juries may also refuse to convict out of prejudice. In the US South, some all-white juries acquitted white defendants who had committed violence against Black people. (See *Equal Before the Law: Promise and Reality*.)
-* **Inconsistency:** The same act might be punished in one court and not another. (See *The Rule of Law: Why No One Is Above It*.)
+* **Lawlessness:** Juries may also refuse to convict out of prejudice. In the US South, some all-white juries acquitted white defendants who had committed violence against Black people. (See [*Equal Before the Law: Promise and Reality*](/reading/philosophy-of-law/equality-before-the-law/).)
+* **Inconsistency:** The same act might be punished in one court and not another. (See [*The Rule of Law: Why No One Is Above It*](/reading/politics/rule-of-law/).)
 * **Democracy:** Laws should be changed by legislatures, not ignored by twelve people.
 
 **The legal status:**

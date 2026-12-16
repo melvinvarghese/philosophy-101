@@ -24,7 +24,7 @@ She criticized the idea that humans should "control nature." That attitude, she 
 In *The Sense of Wonder*, Carson urged adults to share nature with children. She believed people protect what they love, and love what they've come to wonder at. (See *Wonder* and *Awe*.)
 
 **Her legacy:**
-*Silent Spring* is often credited with helping inspire the modern environmental movement and new environmental laws. Philosophers built on her vision to develop environmental ethics: asking what we owe to animals, ecosystems and future generations. (See *What Do We Owe Future Generations?*)
+*Silent Spring* is often credited with helping inspire the modern environmental movement and new environmental laws. Philosophers built on her vision to develop environmental ethics: asking what we owe to animals, ecosystems and future generations. (See [*What Do We Owe Future Generations?*](/reading/ethics/future-generations/))
 
 **Courage:**
 She wrote while seriously ill with cancer, and died two years after the book appeared.

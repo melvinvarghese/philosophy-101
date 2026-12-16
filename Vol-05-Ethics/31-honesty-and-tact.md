@@ -16,7 +16,7 @@ A friend shows you a painting they're proud of. You think it's bad. What do you 
 * "I love the colors. Have you thought about the composition here?" (tactful truth)
 
 **The case for straight honesty:**
-* People deserve the truth to make good decisions. (See *Is Lying Ever Okay?*)
+* People deserve the truth to make good decisions. (See [*Is Lying Ever Okay?*](/reading/ethics/is-lying-ever-okay/))
 * Comfortable lies can stop people improving.
 * Honesty builds deep trust: if you only ever hear praise, praise means nothing.
 

@@ -22,7 +22,7 @@ Countries that industrialized early have released a large share of historical em
 **The puzzles:**
 * **Past generations:** Most historical emissions were made by people now dead, many unaware of the harm. Is it fair to charge their descendants?
 * **Development:** Poorer countries argue they deserve the chance to grow, as rich countries did.
-* **Future people:** Those who'll suffer most aren't born yet. (See *What Do We Owe Future Generations?*)
+* **Future people:** Those who'll suffer most aren't born yet. (See [*What Do We Owe Future Generations?*](/reading/ethics/future-generations/))
 * **The free-rider problem:** Every country benefits if others cut emissions, so each is tempted to wait.
 
 **The individual question:**

@@ -14,14 +14,14 @@ You see someone kick a puppy, and instantly feel it's wrong. You didn't reason y
 **Built in?**
 * Some researchers have found that babies under a year old seem to prefer puppets that help others over puppets that hinder them (though not every lab has replicated this cleanly; see *The Replication Crisis*).
 * Many animals show signs of fairness, empathy and cooperation. (See *Fairness* and *Animal Minds*.)
-* Evolution may have favored groups whose members cooperated, cared for each other and punished cheaters. (See *Darwin's Dangerous Idea*.)
+* Evolution may have favored groups whose members cooperated, cared for each other and punished cheaters. (See [*Darwin's Dangerous Idea*](/reading/the-moderns/darwin-and-philosophy/).)
 
 **Learned?**
 * Moral rules vary hugely across cultures and eras. (See *Moral Relativism*.)
 * Children learn morality from family, stories, religion and example.
 
 **Both:**
-Psychologist Jonathan Haidt compares the moral mind to a tongue with several taste receptors: care, fairness, loyalty, authority, sanctity and liberty. Everyone has them, but cultures emphasize different ones. (See *Is It Wrong If No One Gets Hurt?*)
+Psychologist Jonathan Haidt compares the moral mind to a tongue with several taste receptors: care, fairness, loyalty, authority, sanctity and liberty. Everyone has them, but cultures emphasize different ones. (See [*Is It Wrong If No One Gets Hurt?*](/reading/ethics/victimless-wrongs/))
 
 **Feeling first, reasons later?**
 Haidt argues we often judge first, by gut, and find reasons afterwards, like a lawyer defending a client. (Compare *Do You Know Your Own Mind?*) Hume would agree: morality rests on sentiment. (See *David Hume*.)

@@ -21,7 +21,7 @@ permalink: "/reading/the-toolbox/analogies/"
 **How they mislead:**
 An analogy is only as good as the similarities that *matter*.
 * "A country's budget is like a household budget, so it should never borrow." But governments can print currency, tax and borrow over decades. The comparison breaks where it counts.
-* "The brain is like a computer." Useful in some ways, misleading in others. (See *Is Your Mind a Computer?*)
+* "The brain is like a computer." Useful in some ways, misleading in others. (See [*Is Your Mind a Computer?*](/reading/the-mind/is-the-mind-a-computer/))
 
 **How to test an analogy:**
 1. **List the similarities.** Which are relevant to the conclusion?

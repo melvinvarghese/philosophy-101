@@ -15,21 +15,21 @@ What makes someone holy?
 
 **Different ideals:**
 * **Christian saints:** people of heroic virtue, sometimes martyrs, whose lives reflect God's love.
-* **Sufi saints:** "friends of God" who have drawn near to the divine. (See *Rumi: The Poet of Longing*.)
-* **Bodhisattvas:** beings of great compassion. (See *Religion Without a Creator God?*)
-* **Confucian sages:** people of perfected humaneness and wisdom. (See *Confucius: Becoming a Good Person Among Others*.)
-* **Hindu sadhus and sants:** renunciants and devotional poets. (See *Kabir: The Weaver Poet*.)
+* **Sufi saints:** "friends of God" who have drawn near to the divine. (See [*Rumi: The Poet of Longing*](/reading/the-ancients/rumi/).)
+* **Bodhisattvas:** beings of great compassion. (See [*Religion Without a Creator God?*](/reading/philosophy-of-religion/buddhism-without-god/))
+* **Confucian sages:** people of perfected humaneness and wisdom. (See [*Confucius: Becoming a Good Person Among Others*](/reading/the-ancients/confucius/).)
+* **Hindu sadhus and sants:** renunciants and devotional poets. (See [*Kabir: The Weaver Poet*](/reading/the-ancients/kabir/).)
 
 **What they share:**
 Often: compassion, humility, simplicity, inner peace, and courage to live by their values.
 
 **Philosophical questions:**
-* **Beyond duty:** Saints often do more than morality requires. Is that admirable, or required of all? (See *Heroes and Saints: Going Beyond Duty*.)
-* **Would you want to be one?** Susan Wolf worried a perfectly moral life might miss other goods. (See *Would You Want to Be a Moral Saint?*)
-* **Learning by example:** Many ethical traditions teach that we become good by imitating good people. (See *Learning Goodness from Good People*.)
+* **Beyond duty:** Saints often do more than morality requires. Is that admirable, or required of all? (See [*Heroes and Saints: Going Beyond Duty*](/reading/ethics/beyond-duty/).)
+* **Would you want to be one?** Susan Wolf worried a perfectly moral life might miss other goods. (See [*Would You Want to Be a Moral Saint?*](/reading/ethics/moral-saints/))
+* **Learning by example:** Many ethical traditions teach that we become good by imitating good people. (See [*Learning Goodness from Good People*](/reading/ethics/learning-from-good-people/).)
 
 **Ordinary holiness:**
-Some traditions stress that holiness can be found in everyday life: caring for family, doing simple work well, being kind. (See *Meaning in Small Things*.)
+Some traditions stress that holiness can be found in everyday life: caring for family, doing simple work well, being kind. (See [*Meaning in Small Things*](/reading/meaning-of-life/small-things/).)
 
 ### Reflection
 *Who is the most genuinely good person you've known? What made them that way?*

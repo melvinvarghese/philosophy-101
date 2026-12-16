@@ -31,9 +31,9 @@ When someone seems to break a maxim, we look for a hidden meaning that would mak
 * "How was the date?" "Well, the restaurant was nice." Ouch.
 
 **Why it matters:**
-* **Misunderstandings:** People can technically tell the truth while misleading. (See *Lying vs. Misleading*.)
-* **Machines:** Computers and AI struggle with implied meaning. (See *Can Machines Understand Language?*)
-* **Kindness:** Implicature lets us say hard things gently. (See *Brutal Honesty or Kind Tact?*)
+* **Misunderstandings:** People can technically tell the truth while misleading. (See [*Lying vs. Misleading*](/reading/philosophy-of-language/lying-vs-misleading/).)
+* **Machines:** Computers and AI struggle with implied meaning. (See [*Can Machines Understand Language?*](/reading/philosophy-of-language/can-machines-understand-language/))
+* **Kindness:** Implicature lets us say hard things gently. (See [*Brutal Honesty or Kind Tact?*](/reading/ethics/honesty-and-tact/))
 
 ### Reflection
 *Think of a recent conversation where someone meant more than they said. How did you know?*

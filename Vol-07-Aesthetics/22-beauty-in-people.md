@@ -17,7 +17,7 @@ So what is human beauty, and does it matter?
 Some features (symmetry, clear skin, signs of health) are widely found attractive across cultures. Evolutionary psychologists suggest they signal health. Fashions add layers that change from era to era.
 
 **Beauty as more than surface:**
-* **Plato:** Physical beauty is only the first step on a ladder leading to beauty of character, ideas and finally Beauty itself. (See *What Is Love?*)
+* **Plato:** Physical beauty is only the first step on a ladder leading to beauty of character, ideas and finally Beauty itself. (See [*What Is Love?*](/reading/meaning-of-life/what-is-love/))
 * **Character shows:** Over time, people we love often look more beautiful to us; people we dislike, less. Kindness and warmth seem to change how a face appears.
 * **Aging:** Wrinkles and grey hair can carry the beauty of a life lived. (See *Wabi-Sabi*.)
 

@@ -14,7 +14,7 @@ You're reading, and suddenly realize you've read the same paragraph three times 
 It happens all the time. Is it a problem?
 
 **The case against:**
-* A study by Matthew Killingsworth and Daniel Gilbert found people's minds wandered during a large share of their waking moments, and they tended to be less happy when it did. (See *Living in the Present*.)
+* A study by Matthew Killingsworth and Daniel Gilbert found people's minds wandered during a large share of their waking moments, and they tended to be less happy when it did. (See [*Living in the Present*](/reading/meaning-of-life/living-in-the-present/).)
 * Wandering minds make mistakes and miss what's in front of them. (See *Attention*.)
 * Rumination, endlessly replaying worries, can feed anxiety and low mood. (See *Anxiety*.)
 

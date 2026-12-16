@@ -22,15 +22,15 @@ In her 1982 essay "Moral Saints," the philosopher Susan Wolf argued that a **mor
 She wrote that she was glad neither she nor those she cared about were moral saints.
 
 **Her point:**
-Morality is enormously important, but it isn't the **only** thing that makes a life good. There are other values: excellence, beauty, love, fun. (See *Isaiah Berlin: Many Goods, No Perfect Answer*.)
+Morality is enormously important, but it isn't the **only** thing that makes a life good. There are other values: excellence, beauty, love, fun. (See [*Isaiah Berlin: Many Goods, No Perfect Answer*](/reading/the-moderns/isaiah-berlin/).)
 
 **Objections:**
 * **What about real saints?** People like Gandhi or Mother Teresa had strong personalities. Maybe Wolf's picture of a saint is a caricature.
-* **The drowning child:** Peter Singer argues we're much too comfortable; most of us could do far more good without becoming bland. (See *Peter Singer and the Drowning Child*.)
-* **Virtue ethics:** For Aristotle, being good includes enjoying life well, so there's no conflict. (See *Virtue Ethics: Be a Good Person*.)
+* **The drowning child:** Peter Singer argues we're much too comfortable; most of us could do far more good without becoming bland. (See [*Peter Singer and the Drowning Child*](/reading/ethics/the-drowning-child/).)
+* **Virtue ethics:** For Aristotle, being good includes enjoying life well, so there's no conflict. (See [*Virtue Ethics: Be a Good Person*](/reading/ethics/virtue-ethics/).)
 
 **The balance:**
-How much should morality demand? Enough to take real sacrifices, but leave room for a full human life? (See *Heroes and Saints: Going Beyond Duty* and *Effective Altruism: Doing the Most Good*.)
+How much should morality demand? Enough to take real sacrifices, but leave room for a full human life? (See [*Heroes and Saints: Going Beyond Duty*](/reading/ethics/beyond-duty/) and [*Effective Altruism: Doing the Most Good*](/reading/ethics/effective-altruism/).)
 
 ### Reflection
 *Would you want your best friend to be a moral saint? What would you want them to keep for themselves?*

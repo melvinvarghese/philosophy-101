@@ -16,7 +16,7 @@ It's a powerful idea. But where do these rights come from?
 **Possible sources:**
 * **God:** Rights are given by a Creator. ("Endowed by their Creator with certain unalienable rights," says the American Declaration of Independence.)
 * **Nature and reason:** Locke and natural-law thinkers argued that reason shows us rights that belong to humans by nature.
-* **Human dignity:** Kant's idea that every person must be treated as an end, never merely as a means. (See *Is Lying Ever Okay?*)
+* **Human dignity:** Kant's idea that every person must be treated as an end, never merely as a means. (See [*Is Lying Ever Okay?*](/reading/ethics/is-lying-ever-okay/))
 * **Agreement:** Rights are what societies agree to protect, written into laws and treaties.
 
 **The skeptics:**

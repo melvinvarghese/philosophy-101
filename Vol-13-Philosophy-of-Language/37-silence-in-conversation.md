@@ -18,24 +18,24 @@ Silence in conversation can mean:
 * **Disagreement or discomfort** (an awkward pause).
 * **Respect** (a moment of silence for the dead).
 * **Refusal** ("I'm not answering that").
-* **Agreement:** An old legal maxim says silence gives consent, though modern law and ethics treat this with great caution. (See *Consent: What Makes a Yes Real?*)
+* **Agreement:** An old legal maxim says silence gives consent, though modern law and ethics treat this with great caution. (See [*Consent: What Makes a Yes Real?*](/reading/ethics/consent/))
 * **Intimacy:** Comfortable silence between close friends.
-(See *Saying More Than You Say*.)
+(See [*Saying More Than You Say*](/reading/philosophy-of-language/implicature/).)
 
 **Cultural differences:**
-Comfort with silence varies across cultures. In some, a pause before answering shows thoughtfulness; in others, it seems awkward or evasive. Such differences can cause misunderstandings. (See *Politeness: Why We Don't Say What We Mean*.)
+Comfort with silence varies across cultures. In some, a pause before answering shows thoughtfulness; in others, it seems awkward or evasive. Such differences can cause misunderstandings. (See [*Politeness: Why We Don't Say What We Mean*](/reading/philosophy-of-language/politeness/).)
 
 **The right to remain silent:**
-In many legal systems, an accused person can refuse to answer questions, and silence shouldn't be treated as guilt. (See *The Right to Remain Silent*.)
+In many legal systems, an accused person can refuse to answer questions, and silence shouldn't be treated as guilt. (See [*The Right to Remain Silent*](/reading/philosophy-of-law/right-to-silence/).)
 
 **Silencing:**
-Some philosophers, like Rae Langton, discuss how people can be **silenced**: not just prevented from speaking, but prevented from being heard or taken seriously. (See *Who Gets Believed? Epistemic Injustice*.)
+Some philosophers, like Rae Langton, discuss how people can be **silenced**: not just prevented from speaking, but prevented from being heard or taken seriously. (See [*Who Gets Believed? Epistemic Injustice*](/reading/epistemology/who-gets-believed/).)
 
 **Wittgenstein's ending:**
-Wittgenstein's early book ends: whereof one cannot speak, thereof one must be silent. Some things, he suggested, lie beyond words. (See *Wittgenstein: The Limits of Language*.)
+Wittgenstein's early book ends: whereof one cannot speak, thereof one must be silent. Some things, he suggested, lie beyond words. (See [*Wittgenstein: The Limits of Language*](/reading/the-moderns/wittgenstein/).)
 
 **Contemplative silence:**
-Many spiritual traditions value silence as a path to insight. (See *Meditation: What Happens When You Watch Your Mind?*)
+Many spiritual traditions value silence as a path to insight. (See [*Meditation: What Happens When You Watch Your Mind?*](/reading/the-mind/meditation/))
 
 ### Reflection
 *When was a silence more meaningful to you than anything that could have been said?*

@@ -28,7 +28,7 @@ Totals or percentages? Per person or overall? Adjusted for inflation? (See *Prec
 Real data often has error bars or ranges. A single neat line can hide how uncertain the numbers are. (See *Thinking in Probabilities*.)
 
 **5. Does the chart imply causation?**
-Two lines moving together don't prove one caused the other. (See *Correlation Is Not Causation*.)
+Two lines moving together don't prove one caused the other. (See [*Correlation Is Not Causation*](/reading/the-toolbox/correlation-and-causation/).)
 
 **Other tricks:**
 * 3D charts that distort sizes.
@@ -36,7 +36,7 @@ Two lines moving together don't prove one caused the other. (See *Correlation Is
 * Missing labels or sources.
 
 **The habit:**
-Before you react to a chart, read the axes, labels and source. Then ask what a fair version of the chart would show. (See *How to Read the News Without Being Fooled*.)
+Before you react to a chart, read the axes, labels and source. Then ask what a fair version of the chart would show. (See [*How to Read the News Without Being Fooled*](/reading/the-toolbox/reading-the-news/).)
 
 ### Reflection
 *Find a chart in today's news or social media. Check its axis and time range. Does it tell the story it seems to?*

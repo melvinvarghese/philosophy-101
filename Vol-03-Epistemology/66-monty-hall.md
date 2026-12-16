@@ -30,10 +30,10 @@ You pick one. The host opens 98 of the other doors, all goats, leaving one. Woul
 In 1990, Marilyn vos Savant answered this puzzle in her magazine column, saying switch. She received thousands of letters, including from people with mathematics PhDs, insisting she was wrong. She was right; simulations confirm it.
 
 **What it teaches:**
-* **Intuition about probability is unreliable.** (See *Thinking in Probabilities: How Sure Should You Be?*)
+* **Intuition about probability is unreliable.** (See [*Thinking in Probabilities: How Sure Should You Be?*](/reading/epistemology/thinking-in-probabilities/))
 * **Information matters:** The host's knowledge changes the situation. If he opened a door at random, the answer would differ.
-* **Expertise doesn't immunize:** Even experts can be confidently wrong. (See *Knowing How Much You Know*.)
-* **Test it:** When in doubt, run the experiment. (See *Why Experiments Need a Control Group*.)
+* **Expertise doesn't immunize:** Even experts can be confidently wrong. (See [*Knowing How Much You Know*](/reading/epistemology/dunning-kruger/).)
+* **Test it:** When in doubt, run the experiment. (See [*Why Experiments Need a Control Group*](/reading/philosophy-of-science/experiments/).)
 
 ### Reflection
 *Can you think of a decision where your gut feeling about the odds might be wrong? How could you check?*

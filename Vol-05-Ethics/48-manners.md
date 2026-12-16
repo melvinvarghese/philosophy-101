@@ -20,7 +20,7 @@ Many rules of etiquette vary by culture and era: how to greet, what to wear, how
 But many manners express something deeper:
 * **Respect:** Not interrupting shows you think the other person's words matter. (See *Martin Buber*.)
 * **Consideration:** Holding a door, saying thank you, keeping noise down acknowledge that others have needs too.
-* **Small kindnesses:** Life is full of small encounters; manners make them gentler. (See *Is Kindness a Weakness?*)
+* **Small kindnesses:** Life is full of small encounters; manners make them gentler. (See [*Is Kindness a Weakness?*](/reading/ethics/is-kindness-weakness/))
 
 **Confucius on ritual:**
 Confucius taught that **li** (proper conduct and courtesy) shapes character. Practicing respectful forms helps us become respectful people. (See *Confucius* and *Habits*.)
